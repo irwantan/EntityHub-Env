@@ -1,6 +1,7 @@
 import { Router, type IRouter } from "express";
 import { AssistantChatBody, AssistantChatResponse } from "@workspace/api-zod";
 import { APIError } from "openai";
+import { db, assistantChatLogsTable } from "@workspace/db";
 import { openai, CHAT_MODEL } from "../lib/openai-client";
 
 const router: IRouter = Router();
@@ -57,6 +58,15 @@ router.post("/assistant/chat", async (req, res, next) => {
     const reply =
       completion.choices[0]?.message?.content?.trim() ??
       "Maaf, terjadi kendala saat memproses pertanyaan kamu. Silakan hubungi kami langsung via WhatsApp di 081381925599.";
+
+    const lastUserMessage = [...body.messages].reverse().find((m) => m.role === "user");
+    if (lastUserMessage) {
+      db.insert(assistantChatLogsTable)
+        .values({ question: lastUserMessage.content, answer: reply })
+        .catch((err) => {
+          req.log.error({ err }, "Failed to log assistant chat");
+        });
+    }
 
     const data = AssistantChatResponse.parse({ reply });
     res.json(data);
