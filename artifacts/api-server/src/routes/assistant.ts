@@ -1,7 +1,7 @@
 import { Router, type IRouter } from "express";
 import { AssistantChatBody, AssistantChatResponse } from "@workspace/api-zod";
 import { APIError } from "openai";
-import { openai } from "../lib/openai-client";
+import { openai, CHAT_MODEL } from "../lib/openai-client";
 
 const router: IRouter = Router();
 
@@ -42,7 +42,7 @@ router.post("/assistant/chat", async (req, res, next) => {
     const body = AssistantChatBody.parse(req.body);
 
     const completion = await openai.chat.completions.create({
-      model: "gpt-4o-mini",
+      model: CHAT_MODEL,
       messages: [
         { role: "system", content: SYSTEM_PROMPT },
         ...body.messages.map((m: { role: "user" | "assistant"; content: string }) => ({
