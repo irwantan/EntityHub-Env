@@ -2,6 +2,7 @@ import React, { useEffect, useState, useRef } from "react";
 import { Network, Cpu, Smartphone, ChevronDown, Mail, Phone, ArrowRight, Quote, Languages, ExternalLink } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { cn } from "@/lib/utils";
+import { ChatWidget } from "@/components/chat-widget";
 import emuscabScreenshot from "@assets/screenshots/emuscab_entityhub_web_id.png";
 
 type Lang = "id" | "en";
@@ -594,6 +595,8 @@ export default function Home() {
         </section>
 
       </div>
+
+      <ChatWidget lang={lang} />
     </div>
   );
 }

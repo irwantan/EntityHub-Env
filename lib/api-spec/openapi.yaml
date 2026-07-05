@@ -10,6 +10,8 @@ servers:
 tags:
   - name: health
     description: Health operations
+  - name: assistant
+    description: Entity Hub AI assistant operations
 paths:
   /healthz:
     get:
@@ -24,6 +26,25 @@ paths:
             application/json:
               schema:
                 $ref: "#/components/schemas/HealthStatus"
+  /assistant/chat:
+    post:
+      operationId: assistantChat
+      tags: [assistant]
+      summary: Send a message to the Entity Hub AI assistant
+      description: Sends conversation history to the assistant and returns its reply, scoped to Entity Hub services topics only
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: "#/components/schemas/AssistantChatRequestBody"
+      responses:
+        "200":
+          description: Assistant reply
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/AssistantChatReply"
 components:
   schemas:
     HealthStatus:
@@ -33,4 +54,35 @@ components:
           type: string
       required:
         - status
+    AssistantChatMessage:
+      type: object
+      properties:
+        role:
+          type: string
+          enum: [user, assistant]
+        content:
+          type: string
+          minLength: 1
+          maxLength: 4000
+      required:
+        - role
+        - content
+    AssistantChatRequestBody:
+      type: object
+      properties:
+        messages:
+          type: array
+          items:
+            $ref: "#/components/schemas/AssistantChatMessage"
+          minItems: 1
+          maxItems: 20
+      required:
+        - messages
+    AssistantChatReply:
+      type: object
+      properties:
+        reply:
+          type: string
+      required:
+        - reply
 
