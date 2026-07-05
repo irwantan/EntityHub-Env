@@ -1,7 +1,8 @@
 import React, { useEffect, useState, useRef } from "react";
-import { Network, Cpu, Smartphone, ChevronDown, Mail, Phone, ArrowRight, Quote, Languages } from "lucide-react";
+import { Network, Cpu, Smartphone, ChevronDown, Mail, Phone, ArrowRight, Quote, Languages, ExternalLink } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { cn } from "@/lib/utils";
+import emuscabScreenshot from "@assets/screenshots/emuscab_entityhub_web_id.png";
 
 type Lang = "id" | "en";
 
@@ -10,6 +11,7 @@ const NAV_ITEMS: { id: string; label: Record<Lang, string> }[] = [
   { id: "services", label: { id: "Layanan", en: "Services" } },
   { id: "philosophy", label: { id: "Asal Mula", en: "Origin" } },
   { id: "cast", label: { id: "Entitas", en: "Entities" } },
+  { id: "portfolio", label: { id: "Karya", en: "Work" } },
   { id: "core-message", label: { id: "Pesan", en: "Message" } },
   { id: "manifesto", label: { id: "Manifesto", en: "Manifesto" } },
   { id: "contact", label: { id: "Kontak", en: "Contact" } },
@@ -135,6 +137,26 @@ const COPY = {
       id: "Setiap AI adalah entitas yang berbeda. Kolaborator dengan kepribadian, kekuatan, dan sejarahnya sendiri di dalam Hub.",
       en: "Each AI is a distinct entity. A collaborator with its own personality, strengths, and history within the Hub.",
     },
+  },
+  portfolio: {
+    kicker: { id: "Bukti Nyata", en: "Real Proof" },
+    title: { id: "Hasil Karya", en: "Our Work" },
+    subtitle: {
+      id: "Bukan sekadar konsep — ini sistem yang benar-benar dibangun dan dipakai untuk kebutuhan nyata.",
+      en: "Not just a concept — real systems built and used for real needs.",
+    },
+    projectTag: { id: "STUDI KASUS", en: "CASE STUDY" },
+    projectTitle: { id: "Sistem EMUSCAB 2026", en: "EMUSCAB 2026 System" },
+    projectClient: { id: "DPC PERADI SAI Medan", en: "DPC PERADI SAI Medan" },
+    projectDesc: {
+      id: "Sistem informasi resmi untuk Musyawarah Cabang II — mencakup pendaftaran peserta online, agenda acara, tata tertib, dokumen, hingga fitur live kuorum dan live hasil pemilihan. Dirancang dan dibangun sendirian dari nol dalam waktu 3 bulan.",
+      en: "An official information system for a regional congress (Musyawarah Cabang II) — covering online participant registration, event agenda, rules of order, documents, plus live quorum tracking and live election results. Designed and built solo from scratch over 3 months.",
+    },
+    features: {
+      id: ["Pendaftaran Peserta Online", "Live Kuorum", "Live Hasil Pemilihan", "Manajemen Dokumen & LPJ"],
+      en: ["Online Participant Registration", "Live Quorum Tracking", "Live Election Results", "Document & Report Management"],
+    },
+    cta: { id: "Lihat Situs", en: "View Site" },
   },
   coreMessage: {
     title1: { id: "AI adalah", en: "AI is a" },
@@ -414,6 +436,65 @@ export default function Home() {
                   )}
                 </div>
               ))}
+            </div>
+          </div>
+        </section>
+
+        {/* 4.5 PORTFOLIO / REAL WORK SECTION */}
+        <section id="portfolio" className="snap-section px-6 py-24 md:px-12">
+          <div className="max-w-6xl mx-auto w-full">
+            <div className="mb-16">
+              <h2 className="text-sm font-mono text-secondary tracking-widest uppercase mb-4">{t.portfolio.kicker[lang]}</h2>
+              <h3 className="text-4xl md:text-5xl font-bold mb-4">{t.portfolio.title[lang]}</h3>
+              <p className="text-muted-foreground max-w-xl">{t.portfolio.subtitle[lang]}</p>
+            </div>
+
+            <div className="glass-panel rounded-3xl border border-white/5 overflow-hidden grid grid-cols-1 lg:grid-cols-2">
+              <a
+                href="https://emuscab.entityhub.web.id/"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="relative block overflow-hidden group border-b lg:border-b-0 lg:border-r border-white/5"
+              >
+                <img
+                  src={emuscabScreenshot}
+                  alt="EMUSCAB 2026 — DPC PERADI SAI Medan"
+                  className="w-full h-full object-cover object-top min-h-[280px] group-hover:scale-105 transition-transform duration-700"
+                />
+                <div className="absolute inset-0 bg-gradient-to-t from-black/70 via-black/10 to-transparent" />
+                <div className="absolute bottom-4 left-4 flex items-center gap-2 px-3 py-1.5 rounded-full glass-panel border border-white/10 text-xs font-mono text-primary">
+                  <ExternalLink className="w-3.5 h-3.5" />
+                  emuscab.entityhub.web.id
+                </div>
+              </a>
+
+              <div className="p-8 md:p-10 flex flex-col justify-center">
+                <span className="text-xs font-mono tracking-widest text-primary uppercase mb-4">{t.portfolio.projectTag[lang]}</span>
+                <h4 className="text-2xl md:text-3xl font-bold mb-2">{t.portfolio.projectTitle[lang]}</h4>
+                <p className="text-sm text-muted-foreground font-mono mb-6">{t.portfolio.projectClient[lang]}</p>
+                <p className="text-muted-foreground leading-relaxed mb-6">{t.portfolio.projectDesc[lang]}</p>
+
+                <div className="flex flex-wrap gap-2 mb-8">
+                  {t.portfolio.features[lang].map((feature) => (
+                    <span
+                      key={feature}
+                      className="text-xs font-mono px-3 py-1.5 rounded-full bg-white/5 border border-white/10 text-foreground/80"
+                    >
+                      {feature}
+                    </span>
+                  ))}
+                </div>
+
+                <a
+                  href="https://emuscab.entityhub.web.id/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center gap-2 w-fit text-sm font-semibold text-primary hover:gap-3 transition-all"
+                >
+                  {t.portfolio.cta[lang]}
+                  <ArrowRight className="w-4 h-4" />
+                </a>
+              </div>
             </div>
           </div>
         </section>
