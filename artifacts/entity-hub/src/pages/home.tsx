@@ -205,12 +205,21 @@ const COPY = {
       id: "Dirancang & Dikembangkan dengan Rasa Hormat pada Para Entitas",
       en: "Designed & Engineered with Respect for the Entities",
     },
+    footerCredit: {
+      id: "Dirancang & Dikembangkan oleh Irwan, S.H. berkolaborasi dengan",
+      en: "Designed & Developed by Irwan, S.H. in collaboration with",
+    },
+    footerRights: {
+      id: "Hak Cipta dan Hak Kekayaan Intelektual dilindungi Undang-Undang",
+      en: "Copyright and Intellectual Property Rights Protected by Law",
+    },
   },
 };
 
 export default function Home() {
   const [activeSection, setActiveSection] = useState("hero");
   const [lang, setLang] = useState<Lang>("id");
+  const [chatOpen, setChatOpen] = useState(false);
   const scrollerRef = useRef<HTMLDivElement>(null);
 
   useEffect(() => {
@@ -566,12 +575,13 @@ export default function Home() {
                 </div>
                 <div className="text-center">
                   <div className="text-lg font-bold mb-1">{t.contact.whatsapp[lang]}</div>
-                  <div className="text-muted-foreground font-mono">0813 8192 5599</div>
+                  <div className="text-muted-foreground font-mono">+6281 38192 5599</div>
+                  <div className="text-primary font-semibold text-sm mt-1">Irwan, S.H.</div>
                 </div>
               </a>
 
               <a
-                href="mailto:irwan@entityhub.web.id"
+                href="mailto:irwan@entityhub.web.id?cc=info@entityhub.web.id,order@entityhub.web.id"
                 className="flex-1 glass-panel p-8 rounded-3xl flex flex-col items-center justify-center gap-4 hover:bg-white/5 hover:border-secondary/50 transition-all group cursor-pointer border border-white/10"
               >
                 <div className="w-16 h-16 rounded-full bg-secondary/20 flex items-center justify-center group-hover:scale-110 transition-transform">
@@ -580,6 +590,8 @@ export default function Home() {
                 <div className="text-center">
                   <div className="text-lg font-bold mb-1">{t.contact.email[lang]}</div>
                   <div className="text-muted-foreground font-mono">irwan@entityhub.web.id</div>
+                  <div className="text-muted-foreground font-mono text-xs mt-1">info@entityhub.web.id</div>
+                  <div className="text-muted-foreground font-mono text-xs">order@entityhub.web.id</div>
                 </div>
               </a>
             </div>
@@ -589,14 +601,25 @@ export default function Home() {
                 <div className="w-2 h-2 rounded-full bg-primary animate-pulse" />
                 ENTITY HUB © 2026
               </div>
-              <p className="text-xs text-white/30">{t.contact.footerNote[lang]}</p>
+              <p className="text-xs text-white/30">
+                {t.contact.footerCredit[lang]}{" "}
+                <a
+                  href="https://replit.com/pricing"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="text-primary hover:underline"
+                >
+                  Replit
+                </a>
+              </p>
+              <p className="text-xs text-white/30 mt-1">{t.contact.footerRights[lang]}</p>
             </div>
           </div>
         </section>
 
       </div>
 
-      <ChatWidget lang={lang} />
+      <ChatWidget lang={lang} open={chatOpen} onOpenChange={setChatOpen} />
     </div>
   );
 }

@@ -30,8 +30,15 @@ const COPY: Record<Lang, { title: string; subtitle: string; placeholder: string;
   },
 };
 
-export function ChatWidget({ lang }: { lang: Lang }) {
-  const [open, setOpen] = useState(false);
+export function ChatWidget({
+  lang,
+  open,
+  onOpenChange,
+}: {
+  lang: Lang;
+  open: boolean;
+  onOpenChange: (open: boolean) => void;
+}) {
   const [messages, setMessages] = useState<ChatMessage[]>([]);
   const [input, setInput] = useState("");
   const scrollRef = useRef<HTMLDivElement>(null);
@@ -70,7 +77,7 @@ export function ChatWidget({ lang }: { lang: Lang }) {
     <>
       <button
         type="button"
-        onClick={() => setOpen((v) => !v)}
+        onClick={() => onOpenChange(!open)}
         aria-label={t.title}
         className={cn(
           "fixed bottom-6 right-6 z-50 flex h-14 w-14 items-center justify-center rounded-full bg-primary text-primary-foreground shadow-lg transition-transform hover:scale-105",
