@@ -1,0 +1,114 @@
+{
+  "_catatan": [
+    "Mapping halaman buku → CDR page + sisi (kiri/kanan)",
+    "WAJIB diverifikasi dari PDF tiap katern — tidak bisa diasumsikan sequential",
+    "Halaman cover/kosong (n_boxes_rekog=0) otomatis ter-skip di extractor",
+    "null = tidak ada halaman di sisi itu (halaman ganjil di akhir katern)",
+    "Katern 1–5 sudah selesai manual — tidak perlu di sini",
+    "Isi field 'kiri' dan 'kanan' dengan nama file PNG (misal: '187.png')"
+  ],
+  "KATERN 6": {
+    "_halaman_range": "123–146",
+    "_catatan": "Pola mapping perlu diverifikasi dari PDF KATERN 6",
+    "cdr_pages": [
+      {"page": 1,  "kiri": "123.png", "kanan": "124.png"},
+      {"page": 2,  "kiri": "125.png", "kanan": "126.png"},
+      {"page": 3,  "kiri": "127.png", "kanan": "128.png"},
+      {"page": 4,  "kiri": "129.png", "kanan": "130.png"},
+      {"page": 5,  "kiri": "131.png", "kanan": "132.png"},
+      {"page": 6,  "kiri": "133.png", "kanan": "134.png"},
+      {"page": 7,  "kiri": "135.png", "kanan": "136.png"},
+      {"page": 8,  "kiri": "137.png", "kanan": "138.png"},
+      {"page": 9,  "kiri": "139.png", "kanan": "140.png"},
+      {"page": 10, "kiri": "141.png", "kanan": "142.png"},
+      {"page": 11, "kiri": "143.png", "kanan": "144.png"},
+      {"page": 12, "kiri": "145.png", "kanan": "146.png"}
+    ]
+  },
+  "KATERN 7": {
+    "_halaman_range": "147–170",
+    "_catatan": "Pola mapping perlu diverifikasi dari PDF KATERN 7",
+    "cdr_pages": [
+      {"page": 1,  "kiri": "147.png", "kanan": "148.png"},
+      {"page": 2,  "kiri": "149.png", "kanan": "150.png"},
+      {"page": 3,  "kiri": "152.png", "kanan": "153.png"},
+      {"page": 4,  "kiri": "154.png", "kanan": "155.png"},
+      {"page": 5,  "kiri": "156.png", "kanan": "157.png"},
+      {"page": 6,  "kiri": "158.png", "kanan": "159.png"},
+      {"page": 7,  "kiri": "161.png", "kanan": null},
+      {"page": 8,  "kiri": "164.png", "kanan": "165.png"},
+      {"page": 9,  "kiri": "166.png", "kanan": "167.png"},
+      {"page": 10, "kiri": "168.png", "kanan": "169.png"},
+      {"page": 11, "kiri": "170.png", "kanan": null}
+    ]
+  },
+  "KATERN 8": {
+    "_halaman_range": "171–194",
+    "_catatan": "PERLU VERIFIKASI dari PDF katern — isi mapping sesuai urutan fisik CDR",
+    "cdr_pages": [
+      {"page": 1,  "kiri": "171.png", "kanan": "172.png"},
+      {"page": 2,  "kiri": "174.png", "kanan": "175.png"},
+      {"page": 3,  "kiri": "176.png", "kanan": "177.png"},
+      {"page": 4,  "kiri": "178.png", "kanan": "179.png"},
+      {"page": 5,  "kiri": "180.png", "kanan": "181.png"},
+      {"page": 6,  "kiri": "182.png", "kanan": "184.png"},
+      {"page": 7,  "kiri": "185.png", "kanan": "186.png"},
+      {"page": 8,  "kiri": "187.png", "kanan": "188.png"},
+      {"page": 9,  "kiri": "189.png", "kanan": "190.png"},
+      {"page": 10, "kiri": "191.png", "kanan": "192.png"},
+      {"page": 11, "kiri": "193.png", "kanan": "194.png"}
+    ]
+  },
+  "KATERN 9": {
+    "_halaman_range": "187–218",
+    "_catatan": "PERLU VERIFIKASI — K9 paling padat (187–218, 107 box/halaman)",
+    "cdr_pages": [
+      {"page": 1,  "kiri": "195.png", "kanan": "196.png"},
+      {"page": 2,  "kiri": "198.png", "kanan": "200.png"},
+      {"page": 3,  "kiri": "201.png", "kanan": "202.png"},
+      {"page": 4,  "kiri": "203.png", "kanan": "204.png"},
+      {"page": 5,  "kiri": "205.png", "kanan": "206.png"},
+      {"page": 6,  "kiri": "207.png", "kanan": "208.png"},
+      {"page": 7,  "kiri": "209.png", "kanan": "210.png"},
+      {"page": 8,  "kiri": "211.png", "kanan": "212.png"},
+      {"page": 9,  "kiri": "213.png", "kanan": "214.png"},
+      {"page": 10, "kiri": "215.png", "kanan": "216.png"},
+      {"page": 11, "kiri": "217.png", "kanan": "218.png"}
+    ]
+  },
+  "KATERN 10": {
+    "_halaman_range": "219–242",
+    "_catatan": "PERLU VERIFIKASI — 220.png FAIL/corrupt, skip otomatis",
+    "cdr_pages": [
+      {"page": 1,  "kiri": "219.png", "kanan": "220.png"},
+      {"page": 2,  "kiri": "221.png", "kanan": "222.png"},
+      {"page": 3,  "kiri": "224.png", "kanan": "225.png"},
+      {"page": 4,  "kiri": "226.png", "kanan": "227.png"},
+      {"page": 5,  "kiri": "228.png", "kanan": "229.png"},
+      {"page": 6,  "kiri": "230.png", "kanan": "231.png"},
+      {"page": 7,  "kiri": "232.png", "kanan": "233.png"},
+      {"page": 8,  "kiri": "234.png", "kanan": "235.png"},
+      {"page": 9,  "kiri": "236.png", "kanan": "237.png"},
+      {"page": 10, "kiri": "238.png", "kanan": "239.png"},
+      {"page": 11, "kiri": "240.png", "kanan": "241.png"},
+      {"page": 12, "kiri": "242.png", "kanan": null}
+    ]
+  },
+  "_template_katern": {
+    "_catatan": "Copy-paste template ini untuk K11–K28, isi sesuai PDF katern",
+    "cdr_pages": [
+      {"page": 1,  "kiri": "XXX.png", "kanan": "XXX.png"},
+      {"page": 2,  "kiri": "XXX.png", "kanan": "XXX.png"},
+      {"page": 3,  "kiri": "XXX.png", "kanan": "XXX.png"},
+      {"page": 4,  "kiri": "XXX.png", "kanan": "XXX.png"},
+      {"page": 5,  "kiri": "XXX.png", "kanan": "XXX.png"},
+      {"page": 6,  "kiri": "XXX.png", "kanan": "XXX.png"},
+      {"page": 7,  "kiri": "XXX.png", "kanan": "XXX.png"},
+      {"page": 8,  "kiri": "XXX.png", "kanan": "XXX.png"},
+      {"page": 9,  "kiri": "XXX.png", "kanan": "XXX.png"},
+      {"page": 10, "kiri": "XXX.png", "kanan": "XXX.png"},
+      {"page": 11, "kiri": "XXX.png", "kanan": "XXX.png"},
+      {"page": 12, "kiri": "XXX.png", "kanan": null}
+    ]
+  }
+}

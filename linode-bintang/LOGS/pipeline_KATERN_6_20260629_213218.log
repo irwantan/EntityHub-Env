@@ -1,0 +1,127 @@
+[21:32:18][INFO]   24 halaman ditemukan
+[21:32:18][INFO]   [S1] 123.png: OK: 203 kontur hanzi, black_ratio=0.088
+[21:32:18][INFO]   OCR: 123.png
+[21:32:22][INFO]     → 79 deteksi
+[21:32:22][INFO]   [S3] pinyin=60 fix=21 check=0
+[21:32:23][INFO]   [S4] masked 60 box pinyin
+[21:32:23][INFO]   [S5] OK: loss=0.8% (125→124 kontur)
+[21:32:23][INFO]   [S1] 124.png: OK: 212 kontur hanzi, black_ratio=0.095
+[21:32:24][INFO]   OCR: 124.png
+[21:32:26][INFO]     → 82 deteksi
+[21:32:26][INFO]   [S3] pinyin=67 fix=32 check=0
+[21:32:28][INFO]   [S4] masked 67 box pinyin
+[21:32:28][INFO]   [S5] OK: loss=3.4% (134→125 kontur)
+[21:32:28][INFO]   [S1] 125.png: OK: 164 kontur hanzi, black_ratio=0.078
+[21:32:28][INFO]   OCR: 125.png
+[21:32:31][INFO]     → 74 deteksi
+[21:32:31][INFO]     Qwen koreksi 3 kata needs_check: ['bi', '.xiang', 'zhan']
+[21:32:41][WARN]   Qwen error: Error code: 401 - {'error': {'message': 'Incorrect API key provided. For details, see: https://help.aliyun.com/zh/model-studio/error-code#apikey-error', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}, 'request_id': '3f9035e4-2544-9fd0-a10e-9d7840fbeb03'}
+[21:32:41][INFO]   [S3] pinyin=59 fix=13 check=3
+[21:32:42][INFO]   [S4] masked 59 box pinyin
+[21:32:43][INFO]   [S5] OK: loss=0.6% (112→112 kontur)
+[21:32:43][INFO]   [S1] 126.png: OK: 199 kontur hanzi, black_ratio=0.079
+[21:32:43][INFO]   OCR: 126.png
+[21:32:46][INFO]     → 87 deteksi
+[21:32:46][INFO]     Qwen koreksi 4 kata needs_check: ['zhuang', 'zhuang', 'zhuang', 'zhuang']
+[21:32:49][WARN]   Qwen error: Error code: 401 - {'error': {'message': 'Incorrect API key provided. For details, see: https://help.aliyun.com/zh/model-studio/error-code#apikey-error', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}, 'request_id': '16d5cc48-a160-900c-af3f-a6442effeb72'}
+[21:32:49][INFO]   [S3] pinyin=68 fix=25 check=4
+[21:32:51][INFO]   [S4] masked 68 box pinyin
+[21:32:51][INFO]   [S5] OK: loss=0.6% (127→127 kontur)
+[21:32:51][INFO]   [S1] 127.png: OK: 266 kontur hanzi, black_ratio=0.096
+[21:32:52][INFO]   OCR: 127.png
+[21:32:54][INFO]     → 89 deteksi
+[21:32:54][INFO]     Qwen koreksi 2 kata needs_check: ['gdu', 'fG']
+[21:32:56][WARN]   Qwen error: Error code: 401 - {'error': {'message': 'Incorrect API key provided. For details, see: https://help.aliyun.com/zh/model-studio/error-code#apikey-error', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}, 'request_id': '8b30278e-d828-9886-a370-3826fb3dcbcc'}
+[21:32:56][INFO]   [S3] pinyin=62 fix=39 check=2
+[21:32:57][INFO]   [S4] masked 62 box pinyin
+[21:32:58][INFO]   [S5] OK: loss=1.5% (148→143 kontur)
+[21:32:58][INFO]   [S1] 128.png: OK: 222 kontur hanzi, black_ratio=0.086
+[21:32:58][INFO]   OCR: 128.png
+[21:33:05][INFO]     → 98 deteksi
+[21:33:05][INFO]     Qwen koreksi 5 kata needs_check: ['qi', 'tong', 'tong', 'tong', 'zhung']
+[21:33:09][WARN]   Qwen error: Error code: 401 - {'error': {'message': 'Incorrect API key provided. For details, see: https://help.aliyun.com/zh/model-studio/error-code#apikey-error', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}, 'request_id': '0eee660e-2a76-9100-ad64-0f8d12bf5a92'}
+[21:33:09][INFO]   [S3] pinyin=69 fix=23 check=5
+[21:33:10][INFO]   [S4] masked 69 box pinyin
+[21:33:11][INFO]   [S5] OK: loss=4.2% (139→127 kontur)
+[21:33:11][INFO]   [S1] 129.png: OK: 236 kontur hanzi, black_ratio=0.096
+[21:33:11][INFO]   OCR: 129.png
+[21:33:14][INFO]     → 87 deteksi
+[21:33:14][INFO]     Qwen koreksi 9 kata needs_check: ['hai', '.xY', 'zhan', 'tong', 'xio', 'you', 'tong', 'huan', 'XY']
+[21:33:18][WARN]   Qwen error: Error code: 401 - {'error': {'message': 'Incorrect API key provided. For details, see: https://help.aliyun.com/zh/model-studio/error-code#apikey-error', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}, 'request_id': '73b5bc0c-7f58-9ded-b67f-6bebff09451f'}
+[21:33:18][INFO]   [S3] pinyin=73 fix=19 check=9
+[21:33:19][INFO]   [S4] masked 73 box pinyin
+[21:33:20][INFO]   [S5] OK: loss=3.9% (152→139 kontur)
+[21:33:20][INFO]   [S1] 130.png: OK: 203 kontur hanzi, black_ratio=0.080
+[21:33:20][INFO]   OCR: 130.png
+[21:33:23][INFO]     → 70 deteksi
+[21:33:23][INFO]     Qwen koreksi 9 kata needs_check: ['yr', 'kai.', 'jia', 'yuan', 'bai', 'ding', 'ia', 'shng', 'yuan']
+[21:33:27][WARN]   Qwen error: Error code: 401 - {'error': {'message': 'Incorrect API key provided. For details, see: https://help.aliyun.com/zh/model-studio/error-code#apikey-error', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}, 'request_id': '9dec636d-d39b-9ae9-a200-f96bce78247e'}
+[21:33:27][INFO]   [S3] pinyin=51 fix=17 check=9
+[21:33:28][INFO]   [S4] masked 51 box pinyin
+[21:33:29][INFO]   [S5] OK: loss=2.5% (131→129 kontur)
+[21:33:29][INFO]   [S1] 131.png: OK: 19 kontur hanzi, black_ratio=0.088
+[21:33:29][INFO]   OCR: 131.png
+[21:33:29][INFO]     → 8 deteksi
+[21:33:29][INFO]   [S3] pinyin=6 fix=0 check=0
+[21:33:30][INFO]   [S4] masked 6 box pinyin
+[21:33:30][INFO]   [S5] OK: loss=3.6% (13→12 kontur)
+[21:33:30][INFO]   [S1] 132.png: OK: 50 kontur hanzi, black_ratio=0.153
+[21:33:30][INFO]   OCR: 132.png
+[21:33:32][INFO]     → 2 deteksi
+[21:33:32][INFO]   [S3] pinyin=0 fix=0 check=0
+[21:33:33][INFO]   [S4] masked 0 box pinyin
+[21:33:34][INFO]   [S5] OK: loss=0.0% (47→47 kontur)
+[21:33:34][INFO]   [S1] 133.png: OK: 221 kontur hanzi, black_ratio=0.099
+[21:33:35][INFO]   OCR: 133.png
+[21:33:37][INFO]     → 70 deteksi
+[21:33:37][INFO]     Qwen koreksi 2 kata needs_check: ['zhi', 'gdu']
+[21:33:39][WARN]   Qwen error: Error code: 401 - {'error': {'message': 'Incorrect API key provided. For details, see: https://help.aliyun.com/zh/model-studio/error-code#apikey-error', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}, 'request_id': '2babf4f7-e801-9b09-af47-af3eca558e3d'}
+[21:33:39][INFO]   [S3] pinyin=49 fix=17 check=2
+[21:33:40][INFO]   [S4] masked 49 box pinyin
+[21:33:41][INFO]   [S5] OK: loss=2.1% (143→135 kontur)
+[21:33:41][INFO]   [S1] 134.png: OK: 209 kontur hanzi, black_ratio=0.090
+[21:33:41][INFO]   OCR: 134.png
+[21:33:44][INFO]     → 76 deteksi
+[21:33:44][INFO]     Qwen koreksi 5 kata needs_check: ['bi', 'shuδ', 'zhi', '.hai', '.xi']
+[21:33:52][WARN]   Qwen error: Error code: 401 - {'error': {'message': 'Incorrect API key provided. For details, see: https://help.aliyun.com/zh/model-studio/error-code#apikey-error', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}, 'request_id': '617508dd-da46-98db-9fb1-0ac87c8182f2'}
+[21:33:52][INFO]   [S3] pinyin=58 fix=21 check=5
+[21:33:54][INFO]   [S4] masked 58 box pinyin
+[21:33:54][INFO]   [S5] OK: loss=1.6% (126→123 kontur)
+[21:33:54][INFO]   [S1] 135.png: OK: 175 kontur hanzi, black_ratio=0.085
+[21:33:55][INFO]   OCR: 135.png
+[21:33:57][INFO]     → 71 deteksi
+[21:33:57][INFO]     Qwen koreksi 2 kata needs_check: ['deng', 'zai']
+[21:34:01][WARN]   Qwen error: Error code: 401 - {'error': {'message': 'Incorrect API key provided. For details, see: https://help.aliyun.com/zh/model-studio/error-code#apikey-error', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}, 'request_id': 'c3105206-03c7-9773-8bd1-d867cb733a57'}
+[21:34:01][INFO]   [S3] pinyin=57 fix=15 check=2
+[21:34:02][INFO]   [S4] masked 57 box pinyin
+[21:34:02][INFO]   [S5] OK: loss=1.4% (113→111 kontur)
+[21:34:03][INFO]   [S1] 136.png: OK: 267 kontur hanzi, black_ratio=0.107
+[21:34:03][INFO]   OCR: 136.png
+[21:34:06][INFO]     → 85 deteksi
+[21:34:06][INFO]     Qwen koreksi 6 kata needs_check: ['ti', '.kuai', 'lai', 'yGn', '.xi', 'you']
+[21:34:08][WARN]   Qwen error: Error code: 401 - {'error': {'message': 'Incorrect API key provided. For details, see: https://help.aliyun.com/zh/model-studio/error-code#apikey-error', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}, 'request_id': 'b0a2dc84-023c-93c9-9840-acf4c5628749'}
+[21:34:08][INFO]   [S3] pinyin=67 fix=27 check=6
+[21:34:09][INFO]   [S4] masked 67 box pinyin
+[21:34:10][INFO]   [S5] OK: loss=1.4% (140→136 kontur)
+[21:34:10][INFO]   [S1] 137.png: OK: 219 kontur hanzi, black_ratio=0.089
+[21:34:10][INFO]   OCR: 137.png
+[21:34:14][INFO]     → 80 deteksi
+[21:34:14][INFO]     Qwen koreksi 3 kata needs_check: ['zang', 'shi', 'zang']
+[21:34:17][WARN]   Qwen error: Error code: 401 - {'error': {'message': 'Incorrect API key provided. For details, see: https://help.aliyun.com/zh/model-studio/error-code#apikey-error', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}, 'request_id': 'dea4568b-df61-98ea-b032-bed1054b44f3'}
+[21:34:17][INFO]   [S3] pinyin=64 fix=23 check=3
+[21:34:18][INFO]   [S4] masked 64 box pinyin
+[21:34:18][INFO]   [S5] OK: loss=2.8% (123→115 kontur)
+[21:34:19][INFO]   [S1] 138.png: OK: 209 kontur hanzi, black_ratio=0.094
+[21:34:19][INFO]   OCR: 138.png
+[21:34:21][INFO]     → 79 deteksi
+[21:34:21][INFO]     Qwen koreksi 9 kata needs_check: ['chuang', 'chuang', 'chuang', 'liG', 'gdu', 'chuang', 'zai', 'chuang', 'ji']
+[21:34:25][WARN]   Qwen error: Error code: 401 - {'error': {'message': 'Incorrect API key provided. For details, see: https://help.aliyun.com/zh/model-studio/error-code#apikey-error', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}, 'request_id': '6f6d007d-20b1-906a-9f32-762abbbcee4b'}
+[21:34:25][INFO]   [S3] pinyin=58 fix=23 check=9
+[21:34:26][INFO]   [S4] masked 58 box pinyin
+[21:34:26][ERROR]   [S5] !! FAILSAFE ERROR: ERROR: loss=6.3% (147→130 kontur)
+[21:34:27][INFO]   [S1] 139.png: OK: 226 kontur hanzi, black_ratio=0.097
+[21:34:27][INFO]   OCR: 139.png
+[21:34:30][INFO]     → 100 deteksi
+[21:34:30][INFO]     Qwen koreksi 2 kata needs_check: ['gdu', 'ri']
+[21:34:36][WARN]   Qwen error: Error code: 401 - {'error': {'message': 'Incorrect API key provided. For details, see: https://help.aliyun.com/zh/model-studio/error-code#apikey-error', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}, 'request_id': '056aadb0-6dfd-975a-8e26-db9d233fb848'}
+[21:34:36][INFO]   [S3] pinyin=85 fix=26 check=2

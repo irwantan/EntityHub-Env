@@ -1,0 +1,4 @@
+Traceback (most recent call last):
+  File "/root/PROJECT-15/test_surya.py", line 5, in <module>
+    from surya.recognition import batch_recognition
+ImportError: cannot import name 'batch_recognition' from 'surya.recognition' (/root/PROJECT-15/venv/lib/python3.12/site-packages/surya/recognition/__init__.py)

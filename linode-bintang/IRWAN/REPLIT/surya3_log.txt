@@ -1,0 +1,7 @@
+Load gambar...
+Ukuran: (3232, 2212)
+Load models...
+Traceback (most recent call last):
+  File "/root/PROJECT-15/test_surya3.py", line 12, in <module>
+    from surya.ocr import run_ocr
+ModuleNotFoundError: No module named 'surya.ocr'

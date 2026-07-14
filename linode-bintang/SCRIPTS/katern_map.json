@@ -1,0 +1,1667 @@
+{
+  "_catatan": [
+    "Mapping halaman buku → CDR page + sisi (kiri/kanan)",
+    "Auto-generated oleh build_katern_map.py pada 2026-06-29 07:22",
+    "PERIKSA: halaman yang ditandai [FALLBACK] perlu verifikasi manual dari PDF",
+    "null = tidak ada halaman di sisi itu (halaman tunggal di akhir katern)",
+    "Katern 1–5 sudah selesai manual — tidak dimasukkan di sini"
+  ],
+  "KATERN 6": {
+    "_halaman_range": "123–146",
+    "_catatan": "Dibuat otomatis dari PDF (KATERN 6.pdf) — 2026-06-29 07:22",
+    "cdr_pages": [
+      {
+        "page": 1,
+        "kiri": "131.png",
+        "kanan": "138.png"
+      },
+      {
+        "page": 2,
+        "kiri": "137.png",
+        "kanan": "132.png"
+      },
+      {
+        "page": 3,
+        "kiri": "133.png",
+        "kanan": "136.png"
+      },
+      {
+        "page": 4,
+        "kiri": "135.png",
+        "kanan": "134.png"
+      },
+      {
+        "page": 5,
+        "kiri": "129.png",
+        "kanan": "140.png"
+      },
+      {
+        "page": 6,
+        "kiri": "139.png",
+        "kanan": "130.png"
+      },
+      {
+        "page": 7,
+        "kiri": "141.png",
+        "kanan": "128.png"
+      },
+      {
+        "page": 8,
+        "kiri": "127.png",
+        "kanan": "142.png"
+      },
+      {
+        "page": 9,
+        "kiri": "143.png",
+        "kanan": "126.png"
+      },
+      {
+        "page": 10,
+        "kiri": "125.png",
+        "kanan": "144.png"
+      },
+      {
+        "page": 11,
+        "kiri": "145.png",
+        "kanan": "124.png"
+      },
+      {
+        "page": 12,
+        "kiri": "123.png",
+        "kanan": "146.png"
+      }
+    ]
+  },
+  "KATERN 7": {
+    "_halaman_range": "1–999",
+    "_catatan": "Dibuat otomatis dari PDF (KATERN 7.pdf) — 2026-06-29 07:22",
+    "cdr_pages": [
+      {
+        "page": 1,
+        "kiri": "167.png",
+        "kanan": "150.png"
+      },
+      {
+        "page": 2,
+        "kiri": "149.png",
+        "kanan": "168.png"
+      },
+      {
+        "page": 3,
+        "kiri": "165.png",
+        "kanan": "152.png"
+      },
+      {
+        "page": 4,
+        "kiri": null,
+        "kanan": "166.png"
+      },
+      {
+        "page": 5,
+        "kiri": null,
+        "kanan": "154.png"
+      },
+      {
+        "page": 6,
+        "kiri": "153.png",
+        "kanan": "164.png"
+      },
+      {
+        "page": 7,
+        "kiri": "161.png",
+        "kanan": "156.png"
+      },
+      {
+        "page": 8,
+        "kiri": "155.png",
+        "kanan": null
+      },
+      {
+        "page": 9,
+        "kiri": "157.png",
+        "kanan": null
+      },
+      {
+        "page": 10,
+        "kiri": "159.png",
+        "kanan": "158.png"
+      },
+      {
+        "page": 11,
+        "kiri": "147.png",
+        "kanan": "170.png"
+      },
+      {
+        "page": 12,
+        "kiri": "169.png",
+        "kanan": "148.png"
+      },
+      {
+        "page": 13,
+        "kiri": "1.png",
+        "kanan": "2.png"
+      },
+      {
+        "page": 14,
+        "kiri": "998.png",
+        "kanan": "999.png"
+      }
+    ]
+  },
+  "KATERN 8": {
+    "_halaman_range": "1–194",
+    "_catatan": "Dibuat otomatis dari PDF (KATERN 8.pdf) — 2026-06-29 07:22",
+    "cdr_pages": [
+      {
+        "page": 1,
+        "kiri": null,
+        "kanan": "182.png"
+      },
+      {
+        "page": 2,
+        "kiri": "181.png",
+        "kanan": "184.png"
+      },
+      {
+        "page": 3,
+        "kiri": "187.png",
+        "kanan": "178.png"
+      },
+      {
+        "page": 4,
+        "kiri": "177.png",
+        "kanan": "188.png"
+      },
+      {
+        "page": 5,
+        "kiri": "179.png",
+        "kanan": "186.png"
+      },
+      {
+        "page": 6,
+        "kiri": "185.png",
+        "kanan": "180.png"
+      },
+      {
+        "page": 7,
+        "kiri": "175.png",
+        "kanan": "190.png"
+      },
+      {
+        "page": 8,
+        "kiri": "189.png",
+        "kanan": "176.png"
+      },
+      {
+        "page": 9,
+        "kiri": null,
+        "kanan": "192.png"
+      },
+      {
+        "page": 10,
+        "kiri": "191.png",
+        "kanan": "174.png"
+      },
+      {
+        "page": 11,
+        "kiri": "171.png",
+        "kanan": "194.png"
+      },
+      {
+        "page": 12,
+        "kiri": "193.png",
+        "kanan": "172.png"
+      },
+      {
+        "page": 13,
+        "kiri": "1.png",
+        "kanan": "2.png"
+      }
+    ]
+  },
+  "KATERN 9": {
+    "_halaman_range": "0–218",
+    "_catatan": "Dibuat otomatis dari PDF (KATERN 9.pdf) — 2026-06-29 07:22",
+    "cdr_pages": [
+      {
+        "page": 1,
+        "kiri": "195.png",
+        "kanan": "218.png"
+      },
+      {
+        "page": 2,
+        "kiri": "217.png",
+        "kanan": "196.png"
+      },
+      {
+        "page": 3,
+        "kiri": "203.png",
+        "kanan": "210.png"
+      },
+      {
+        "page": 4,
+        "kiri": "209.png",
+        "kanan": "204.png"
+      },
+      {
+        "page": 5,
+        "kiri": "205.png",
+        "kanan": "208.png"
+      },
+      {
+        "page": 6,
+        "kiri": "207.png",
+        "kanan": "206.png"
+      },
+      {
+        "page": 7,
+        "kiri": "201.png",
+        "kanan": "212.png"
+      },
+      {
+        "page": 8,
+        "kiri": "211.png",
+        "kanan": "202.png"
+      },
+      {
+        "page": 9,
+        "kiri": null,
+        "kanan": "214.png"
+      },
+      {
+        "page": 10,
+        "kiri": "213.png",
+        "kanan": "200.png"
+      },
+      {
+        "page": 11,
+        "kiri": "187.png",
+        "kanan": "216.png"
+      },
+      {
+        "page": 12,
+        "kiri": "215.png",
+        "kanan": "198.png"
+      },
+      {
+        "page": 13,
+        "kiri": "0.png",
+        "kanan": null
+      }
+    ]
+  },
+  "KATERN 10": {
+    "_halaman_range": "0–242",
+    "_catatan": "Dibuat otomatis dari PDF (KATERN 10.pdf) — 2026-06-29 07:22",
+    "cdr_pages": [
+      {
+        "page": 1,
+        "kiri": "229.png",
+        "kanan": "232.png"
+      },
+      {
+        "page": 2,
+        "kiri": "231.png",
+        "kanan": "230.png"
+      },
+      {
+        "page": 3,
+        "kiri": "219.png",
+        "kanan": "242.png"
+      },
+      {
+        "page": 4,
+        "kiri": "241.png",
+        "kanan": "220.png"
+      },
+      {
+        "page": 5,
+        "kiri": "227.png",
+        "kanan": "234.png"
+      },
+      {
+        "page": 6,
+        "kiri": "233.png",
+        "kanan": "228.png"
+      },
+      {
+        "page": 7,
+        "kiri": null,
+        "kanan": "238.png"
+      },
+      {
+        "page": 8,
+        "kiri": "237.png",
+        "kanan": "224.png"
+      },
+      {
+        "page": 9,
+        "kiri": "225.png",
+        "kanan": "236.png"
+      },
+      {
+        "page": 10,
+        "kiri": "235.png",
+        "kanan": "226.png"
+      },
+      {
+        "page": 11,
+        "kiri": "221.png",
+        "kanan": "240.png"
+      },
+      {
+        "page": 12,
+        "kiri": "239.png",
+        "kanan": "222.png"
+      },
+      {
+        "page": 13,
+        "kiri": "0.png",
+        "kanan": null
+      }
+    ]
+  },
+  "KATERN 11": {
+    "_halaman_range": "1–265",
+    "_catatan": "Dibuat otomatis dari PDF (KATERN 11.pdf) — 2026-06-29 07:22",
+    "cdr_pages": [
+      {
+        "page": 1,
+        "kiri": "265.png",
+        "kanan": "244.png"
+      },
+      {
+        "page": 2,
+        "kiri": "263.png",
+        "kanan": "246.png"
+      },
+      {
+        "page": 3,
+        "kiri": "245.png",
+        "kanan": "264.png"
+      },
+      {
+        "page": 4,
+        "kiri": "261.png",
+        "kanan": "248.png"
+      },
+      {
+        "page": 5,
+        "kiri": "247.png",
+        "kanan": "262.png"
+      },
+      {
+        "page": 6,
+        "kiri": "257.png",
+        "kanan": "252.png"
+      },
+      {
+        "page": 7,
+        "kiri": "251.png",
+        "kanan": "258.png"
+      },
+      {
+        "page": 8,
+        "kiri": "255.png",
+        "kanan": "254.png"
+      },
+      {
+        "page": 9,
+        "kiri": "253.png",
+        "kanan": null
+      },
+      {
+        "page": 10,
+        "kiri": "259.png",
+        "kanan": "250.png"
+      },
+      {
+        "page": 11,
+        "kiri": "249.png",
+        "kanan": "260.png"
+      },
+      {
+        "page": 12,
+        "kiri": "1.png",
+        "kanan": "2.png"
+      },
+      {
+        "page": 13,
+        "kiri": "3.png",
+        "kanan": null
+      }
+    ]
+  },
+  "KATERN 12": {
+    "_halaman_range": "0–999",
+    "_catatan": "Dibuat otomatis dari PDF (KATERN 12.pdf) — 2026-06-29 07:22",
+    "cdr_pages": [
+      {
+        "page": 1,
+        "kiri": "277.png",
+        "kanan": "280.png"
+      },
+      {
+        "page": 2,
+        "kiri": "287.png",
+        "kanan": "270.png"
+      },
+      {
+        "page": 3,
+        "kiri": "289.png",
+        "kanan": null
+      },
+      {
+        "page": 4,
+        "kiri": "267.png",
+        "kanan": "290.png"
+      },
+      {
+        "page": 5,
+        "kiri": "275.png",
+        "kanan": "282.png"
+      },
+      {
+        "page": 6,
+        "kiri": "281.png",
+        "kanan": "276.png"
+      },
+      {
+        "page": 7,
+        "kiri": "285.png",
+        "kanan": "272.png"
+      },
+      {
+        "page": 8,
+        "kiri": "271.png",
+        "kanan": "286.png"
+      },
+      {
+        "page": 9,
+        "kiri": "283.png",
+        "kanan": "274.png"
+      },
+      {
+        "page": 10,
+        "kiri": null,
+        "kanan": "284.png"
+      },
+      {
+        "page": 11,
+        "kiri": "0.png",
+        "kanan": "1.png"
+      },
+      {
+        "page": 12,
+        "kiri": "14.png",
+        "kanan": "999.png"
+      }
+    ]
+  },
+  "KATERN 13": {
+    "_halaman_range": "1–313",
+    "_catatan": "Dibuat otomatis dari PDF (KATERN 13.pdf) — 2026-06-29 07:22",
+    "cdr_pages": [
+      {
+        "page": 1,
+        "kiri": "309.png",
+        "kanan": "296.png"
+      },
+      {
+        "page": 2,
+        "kiri": "295.png",
+        "kanan": "310.png"
+      },
+      {
+        "page": 3,
+        "kiri": "313.png",
+        "kanan": "292.png"
+      },
+      {
+        "page": 4,
+        "kiri": "311.png",
+        "kanan": "294.png"
+      },
+      {
+        "page": 5,
+        "kiri": "293.png",
+        "kanan": "312.png"
+      },
+      {
+        "page": 6,
+        "kiri": "303.png",
+        "kanan": "302.png"
+      },
+      {
+        "page": 7,
+        "kiri": "301.png",
+        "kanan": "304.png"
+      },
+      {
+        "page": 8,
+        "kiri": null,
+        "kanan": "308.png"
+      },
+      {
+        "page": 9,
+        "kiri": "307.png",
+        "kanan": "298.png"
+      },
+      {
+        "page": 10,
+        "kiri": "299.png",
+        "kanan": null
+      },
+      {
+        "page": 11,
+        "kiri": "305.png",
+        "kanan": "300.png"
+      },
+      {
+        "page": 12,
+        "kiri": "1.png",
+        "kanan": "2.png"
+      }
+    ]
+  },
+  "KATERN 14": {
+    "_halaman_range": "315–338",
+    "_catatan": "Dibuat otomatis dari PDF (KATERN 14.pdf) — 2026-06-29 07:22",
+    "cdr_pages": [
+      {
+        "page": 1,
+        "kiri": "315.png",
+        "kanan": "338.png"
+      },
+      {
+        "page": 2,
+        "kiri": "337.png",
+        "kanan": "316.png"
+      },
+      {
+        "page": 3,
+        "kiri": "317.png",
+        "kanan": "336.png"
+      },
+      {
+        "page": 4,
+        "kiri": "335.png",
+        "kanan": "318.png"
+      },
+      {
+        "page": 5,
+        "kiri": "319.png",
+        "kanan": "334.png"
+      },
+      {
+        "page": 6,
+        "kiri": "333.png",
+        "kanan": "320.png"
+      },
+      {
+        "page": 7,
+        "kiri": "321.png",
+        "kanan": "332.png"
+      },
+      {
+        "page": 8,
+        "kiri": "331.png",
+        "kanan": "322.png"
+      },
+      {
+        "page": 9,
+        "kiri": "323.png",
+        "kanan": "330.png"
+      },
+      {
+        "page": 10,
+        "kiri": "329.png",
+        "kanan": "324.png"
+      },
+      {
+        "page": 11,
+        "kiri": "325.png",
+        "kanan": "328.png"
+      },
+      {
+        "page": 12,
+        "kiri": "327.png",
+        "kanan": "326.png"
+      }
+    ]
+  },
+  "KATERN 15": {
+    "_halaman_range": "339–362",
+    "_catatan": "Dibuat otomatis dari PDF (KATERN 15.pdf) — 2026-06-29 07:22",
+    "cdr_pages": [
+      {
+        "page": 1,
+        "kiri": "339.png",
+        "kanan": "362.png"
+      },
+      {
+        "page": 2,
+        "kiri": "361.png",
+        "kanan": "340.png"
+      },
+      {
+        "page": 3,
+        "kiri": "341.png",
+        "kanan": "360.png"
+      },
+      {
+        "page": 4,
+        "kiri": "359.png",
+        "kanan": "342.png"
+      },
+      {
+        "page": 5,
+        "kiri": "343.png",
+        "kanan": "358.png"
+      },
+      {
+        "page": 6,
+        "kiri": "357.png",
+        "kanan": "344.png"
+      },
+      {
+        "page": 7,
+        "kiri": "345.png",
+        "kanan": "356.png"
+      },
+      {
+        "page": 8,
+        "kiri": "355.png",
+        "kanan": "346.png"
+      },
+      {
+        "page": 9,
+        "kiri": "347.png",
+        "kanan": "354.png"
+      },
+      {
+        "page": 10,
+        "kiri": "353.png",
+        "kanan": "348.png"
+      },
+      {
+        "page": 11,
+        "kiri": "349.png",
+        "kanan": "352.png"
+      },
+      {
+        "page": 12,
+        "kiri": "351.png",
+        "kanan": "350.png"
+      }
+    ]
+  },
+  "KATERN 16": {
+    "_halaman_range": "0–386",
+    "_catatan": "Dibuat otomatis dari PDF (KATERN 16.pdf) — 2026-06-29 07:22",
+    "cdr_pages": [
+      {
+        "page": 1,
+        "kiri": "363.png",
+        "kanan": "386.png"
+      },
+      {
+        "page": 2,
+        "kiri": "385.png",
+        "kanan": "364.png"
+      },
+      {
+        "page": 3,
+        "kiri": "365.png",
+        "kanan": "384.png"
+      },
+      {
+        "page": 4,
+        "kiri": null,
+        "kanan": "366.png"
+      },
+      {
+        "page": 5,
+        "kiri": "367.png",
+        "kanan": null
+      },
+      {
+        "page": 6,
+        "kiri": "381.png",
+        "kanan": "368.png"
+      },
+      {
+        "page": 7,
+        "kiri": "369.png",
+        "kanan": null
+      },
+      {
+        "page": 8,
+        "kiri": "379.png",
+        "kanan": "370.png"
+      },
+      {
+        "page": 9,
+        "kiri": null,
+        "kanan": "378.png"
+      },
+      {
+        "page": 10,
+        "kiri": "377.png",
+        "kanan": "372.png"
+      },
+      {
+        "page": 11,
+        "kiri": "373.png",
+        "kanan": "376.png"
+      },
+      {
+        "page": 12,
+        "kiri": "375.png",
+        "kanan": "374.png"
+      },
+      {
+        "page": 13,
+        "kiri": "0.png",
+        "kanan": "1.png"
+      }
+    ]
+  },
+  "KATERN 17": {
+    "_halaman_range": "0–409",
+    "_catatan": "Dibuat otomatis dari PDF (KATERN 17.pdf) — 2026-06-29 07:22",
+    "cdr_pages": [
+      {
+        "page": 1,
+        "kiri": "387.png",
+        "kanan": null
+      },
+      {
+        "page": 2,
+        "kiri": "409.png",
+        "kanan": "388.png"
+      },
+      {
+        "page": 3,
+        "kiri": "389.png",
+        "kanan": "408.png"
+      },
+      {
+        "page": 4,
+        "kiri": "407.png",
+        "kanan": "390.png"
+      },
+      {
+        "page": 5,
+        "kiri": "391.png",
+        "kanan": "406.png"
+      },
+      {
+        "page": 6,
+        "kiri": "405.png",
+        "kanan": null
+      },
+      {
+        "page": 7,
+        "kiri": "393.png",
+        "kanan": "404.png"
+      },
+      {
+        "page": 8,
+        "kiri": "403.png",
+        "kanan": "394.png"
+      },
+      {
+        "page": 9,
+        "kiri": "395.png",
+        "kanan": "402.png"
+      },
+      {
+        "page": 10,
+        "kiri": "401.png",
+        "kanan": "396.png"
+      },
+      {
+        "page": 11,
+        "kiri": "397.png",
+        "kanan": "400.png"
+      },
+      {
+        "page": 12,
+        "kiri": "399.png",
+        "kanan": "398.png"
+      },
+      {
+        "page": 13,
+        "kiri": "0.png",
+        "kanan": "1.png"
+      }
+    ]
+  },
+  "KATERN 18": {
+    "_halaman_range": "0–434",
+    "_catatan": "Dibuat otomatis dari PDF (KATERN 18.pdf) — 2026-06-29 07:22",
+    "cdr_pages": [
+      {
+        "page": 1,
+        "kiri": "411.png",
+        "kanan": "434.png"
+      },
+      {
+        "page": 2,
+        "kiri": "433.png",
+        "kanan": "412.png"
+      },
+      {
+        "page": 3,
+        "kiri": "413.png",
+        "kanan": "432.png"
+      },
+      {
+        "page": 4,
+        "kiri": "431.png",
+        "kanan": "414.png"
+      },
+      {
+        "page": 5,
+        "kiri": "415.png",
+        "kanan": "430.png"
+      },
+      {
+        "page": 6,
+        "kiri": "429.png",
+        "kanan": "416.png"
+      },
+      {
+        "page": 7,
+        "kiri": "417.png",
+        "kanan": null
+      },
+      {
+        "page": 8,
+        "kiri": "427.png",
+        "kanan": "418.png"
+      },
+      {
+        "page": 9,
+        "kiri": "419.png",
+        "kanan": "426.png"
+      },
+      {
+        "page": 10,
+        "kiri": "425.png",
+        "kanan": "420.png"
+      },
+      {
+        "page": 11,
+        "kiri": "421.png",
+        "kanan": "424.png"
+      },
+      {
+        "page": 12,
+        "kiri": "423.png",
+        "kanan": "422.png"
+      },
+      {
+        "page": 13,
+        "kiri": "0.png",
+        "kanan": null
+      }
+    ]
+  },
+  "KATERN 19": {
+    "_halaman_range": "0–458",
+    "_catatan": "Dibuat otomatis dari PDF (KATERN 19.pdf) — 2026-06-29 07:22",
+    "cdr_pages": [
+      {
+        "page": 1,
+        "kiri": "435.png",
+        "kanan": "458.png"
+      },
+      {
+        "page": 2,
+        "kiri": "457.png",
+        "kanan": "436.png"
+      },
+      {
+        "page": 3,
+        "kiri": null,
+        "kanan": "456.png"
+      },
+      {
+        "page": 4,
+        "kiri": null,
+        "kanan": "438.png"
+      },
+      {
+        "page": 5,
+        "kiri": "439.png",
+        "kanan": "454.png"
+      },
+      {
+        "page": 6,
+        "kiri": "453.png",
+        "kanan": "440.png"
+      },
+      {
+        "page": 7,
+        "kiri": "441.png",
+        "kanan": "452.png"
+      },
+      {
+        "page": 8,
+        "kiri": "451.png",
+        "kanan": "442.png"
+      },
+      {
+        "page": 9,
+        "kiri": "443.png",
+        "kanan": "450.png"
+      },
+      {
+        "page": 10,
+        "kiri": "449.png",
+        "kanan": "444.png"
+      },
+      {
+        "page": 11,
+        "kiri": "445.png",
+        "kanan": "448.png"
+      },
+      {
+        "page": 12,
+        "kiri": "447.png",
+        "kanan": "446.png"
+      },
+      {
+        "page": 13,
+        "kiri": "0.png",
+        "kanan": "1.png"
+      }
+    ]
+  },
+  "KATERN 20": {
+    "_halaman_range": "0–482",
+    "_catatan": "Dibuat otomatis dari PDF (KATERN 20.pdf) — 2026-06-29 07:22",
+    "cdr_pages": [
+      {
+        "page": 1,
+        "kiri": "459.png",
+        "kanan": "482.png"
+      },
+      {
+        "page": 2,
+        "kiri": "481.png",
+        "kanan": "460.png"
+      },
+      {
+        "page": 3,
+        "kiri": "461.png",
+        "kanan": "480.png"
+      },
+      {
+        "page": 4,
+        "kiri": "479.png",
+        "kanan": "462.png"
+      },
+      {
+        "page": 5,
+        "kiri": "463.png",
+        "kanan": "478.png"
+      },
+      {
+        "page": 6,
+        "kiri": "477.png",
+        "kanan": null
+      },
+      {
+        "page": 7,
+        "kiri": "465.png",
+        "kanan": "476.png"
+      },
+      {
+        "page": 8,
+        "kiri": "475.png",
+        "kanan": "466.png"
+      },
+      {
+        "page": 9,
+        "kiri": "467.png",
+        "kanan": "474.png"
+      },
+      {
+        "page": 10,
+        "kiri": null,
+        "kanan": "468.png"
+      },
+      {
+        "page": 11,
+        "kiri": "469.png",
+        "kanan": "472.png"
+      },
+      {
+        "page": 12,
+        "kiri": "471.png",
+        "kanan": "470.png"
+      },
+      {
+        "page": 13,
+        "kiri": "0.png",
+        "kanan": null
+      }
+    ]
+  },
+  "KATERN 21": {
+    "_halaman_range": "1–506",
+    "_catatan": "Dibuat otomatis dari PDF (KATERN 21.pdf) — 2026-06-29 07:22",
+    "cdr_pages": [
+      {
+        "page": 1,
+        "kiri": "483.png",
+        "kanan": "506.png"
+      },
+      {
+        "page": 2,
+        "kiri": "505.png",
+        "kanan": null
+      },
+      {
+        "page": 3,
+        "kiri": "485.png",
+        "kanan": "504.png"
+      },
+      {
+        "page": 4,
+        "kiri": "503.png",
+        "kanan": "486.png"
+      },
+      {
+        "page": 5,
+        "kiri": "487.png",
+        "kanan": null
+      },
+      {
+        "page": 6,
+        "kiri": "501.png",
+        "kanan": "488.png"
+      },
+      {
+        "page": 7,
+        "kiri": "489.png",
+        "kanan": "500.png"
+      },
+      {
+        "page": 8,
+        "kiri": "499.png",
+        "kanan": "490.png"
+      },
+      {
+        "page": 9,
+        "kiri": "491.png",
+        "kanan": "498.png"
+      },
+      {
+        "page": 10,
+        "kiri": "497.png",
+        "kanan": "492.png"
+      },
+      {
+        "page": 11,
+        "kiri": null,
+        "kanan": "496.png"
+      },
+      {
+        "page": 12,
+        "kiri": "495.png",
+        "kanan": "494.png"
+      },
+      {
+        "page": 13,
+        "kiri": "1.png",
+        "kanan": "2.png"
+      },
+      {
+        "page": 14,
+        "kiri": "3.png",
+        "kanan": null
+      }
+    ]
+  },
+  "KATERN 22": {
+    "_halaman_range": "0–530",
+    "_catatan": "Dibuat otomatis dari PDF (KATERN 22.pdf) — 2026-06-29 07:22",
+    "cdr_pages": [
+      {
+        "page": 1,
+        "kiri": "507.png",
+        "kanan": "530.png"
+      },
+      {
+        "page": 2,
+        "kiri": null,
+        "kanan": "508.png"
+      },
+      {
+        "page": 3,
+        "kiri": "509.png",
+        "kanan": "528.png"
+      },
+      {
+        "page": 4,
+        "kiri": "527.png",
+        "kanan": "510.png"
+      },
+      {
+        "page": 5,
+        "kiri": null,
+        "kanan": "526.png"
+      },
+      {
+        "page": 6,
+        "kiri": "525.png",
+        "kanan": "512.png"
+      },
+      {
+        "page": 7,
+        "kiri": "513.png",
+        "kanan": "524.png"
+      },
+      {
+        "page": 8,
+        "kiri": "523.png",
+        "kanan": "514.png"
+      },
+      {
+        "page": 9,
+        "kiri": "515.png",
+        "kanan": "522.png"
+      },
+      {
+        "page": 10,
+        "kiri": "521.png",
+        "kanan": "516.png"
+      },
+      {
+        "page": 11,
+        "kiri": "517.png",
+        "kanan": null
+      },
+      {
+        "page": 12,
+        "kiri": "519.png",
+        "kanan": "518.png"
+      },
+      {
+        "page": 13,
+        "kiri": "0.png",
+        "kanan": "1.png"
+      },
+      {
+        "page": 14,
+        "kiri": "2.png",
+        "kanan": null
+      }
+    ]
+  },
+  "KATERN 23": {
+    "_halaman_range": "0–554",
+    "_catatan": "Dibuat otomatis dari PDF (KATERN 23.pdf) — 2026-06-29 07:22",
+    "cdr_pages": [
+      {
+        "page": 1,
+        "kiri": "531.png",
+        "kanan": "554.png"
+      },
+      {
+        "page": 2,
+        "kiri": "553.png",
+        "kanan": "532.png"
+      },
+      {
+        "page": 3,
+        "kiri": "533.png",
+        "kanan": "552.png"
+      },
+      {
+        "page": 4,
+        "kiri": "551.png",
+        "kanan": "534.png"
+      },
+      {
+        "page": 5,
+        "kiri": "535.png",
+        "kanan": "550.png"
+      },
+      {
+        "page": 6,
+        "kiri": "549.png",
+        "kanan": "536.png"
+      },
+      {
+        "page": 7,
+        "kiri": "537.png",
+        "kanan": null
+      },
+      {
+        "page": 8,
+        "kiri": "547.png",
+        "kanan": "538.png"
+      },
+      {
+        "page": 9,
+        "kiri": "539.png",
+        "kanan": "546.png"
+      },
+      {
+        "page": 10,
+        "kiri": "545.png",
+        "kanan": "540.png"
+      },
+      {
+        "page": 11,
+        "kiri": "541.png",
+        "kanan": "544.png"
+      },
+      {
+        "page": 12,
+        "kiri": "543.png",
+        "kanan": "542.png"
+      },
+      {
+        "page": 13,
+        "kiri": "0.png",
+        "kanan": null
+      }
+    ]
+  },
+  "KATERN 24": {
+    "_halaman_range": "555–578",
+    "_catatan": "Dibuat otomatis dari PDF (KATERN 24.pdf) — 2026-06-29 07:22",
+    "cdr_pages": [
+      {
+        "page": 1,
+        "kiri": "555.png",
+        "kanan": "578.png"
+      },
+      {
+        "page": 2,
+        "kiri": "577.png",
+        "kanan": "556.png"
+      },
+      {
+        "page": 3,
+        "kiri": "557.png",
+        "kanan": "576.png"
+      },
+      {
+        "page": 4,
+        "kiri": "575.png",
+        "kanan": "558.png"
+      },
+      {
+        "page": 5,
+        "kiri": "559.png",
+        "kanan": "574.png"
+      },
+      {
+        "page": 6,
+        "kiri": "573.png",
+        "kanan": "560.png"
+      },
+      {
+        "page": 7,
+        "kiri": "561.png",
+        "kanan": "572.png"
+      },
+      {
+        "page": 8,
+        "kiri": "571.png",
+        "kanan": "562.png"
+      },
+      {
+        "page": 9,
+        "kiri": "563.png",
+        "kanan": "570.png"
+      },
+      {
+        "page": 10,
+        "kiri": "569.png",
+        "kanan": null
+      },
+      {
+        "page": 11,
+        "kiri": "565.png",
+        "kanan": "568.png"
+      },
+      {
+        "page": 12,
+        "kiri": "567.png",
+        "kanan": "566.png"
+      }
+    ]
+  },
+  "KATERN 25": {
+    "_halaman_range": "0–602",
+    "_catatan": "Dibuat otomatis dari PDF (KATERN 25.pdf) — 2026-06-29 07:22",
+    "cdr_pages": [
+      {
+        "page": 1,
+        "kiri": null,
+        "kanan": "602.png"
+      },
+      {
+        "page": 2,
+        "kiri": "601.png",
+        "kanan": "580.png"
+      },
+      {
+        "page": 3,
+        "kiri": "581.png",
+        "kanan": "600.png"
+      },
+      {
+        "page": 4,
+        "kiri": null,
+        "kanan": "582.png"
+      },
+      {
+        "page": 5,
+        "kiri": "583.png",
+        "kanan": "598.png"
+      },
+      {
+        "page": 6,
+        "kiri": "597.png",
+        "kanan": "584.png"
+      },
+      {
+        "page": 7,
+        "kiri": "585.png",
+        "kanan": "596.png"
+      },
+      {
+        "page": 8,
+        "kiri": "595.png",
+        "kanan": "586.png"
+      },
+      {
+        "page": 9,
+        "kiri": "587.png",
+        "kanan": "594.png"
+      },
+      {
+        "page": 10,
+        "kiri": "593.png",
+        "kanan": "588.png"
+      },
+      {
+        "page": 11,
+        "kiri": "589.png",
+        "kanan": "592.png"
+      },
+      {
+        "page": 12,
+        "kiri": "591.png",
+        "kanan": null
+      },
+      {
+        "page": 13,
+        "kiri": "0.png",
+        "kanan": "1.png"
+      },
+      {
+        "page": 14,
+        "kiri": "3.png",
+        "kanan": null
+      }
+    ]
+  },
+  "KATERN 26": {
+    "_halaman_range": "0–625",
+    "_catatan": "Dibuat otomatis dari PDF (KATERN 26.pdf) — 2026-06-29 07:22",
+    "cdr_pages": [
+      {
+        "page": 1,
+        "kiri": "603.png",
+        "kanan": null
+      },
+      {
+        "page": 2,
+        "kiri": "625.png",
+        "kanan": "604.png"
+      },
+      {
+        "page": 3,
+        "kiri": "605.png",
+        "kanan": "624.png"
+      },
+      {
+        "page": 4,
+        "kiri": "623.png",
+        "kanan": "606.png"
+      },
+      {
+        "page": 5,
+        "kiri": "607.png",
+        "kanan": "622.png"
+      },
+      {
+        "page": 6,
+        "kiri": "621.png",
+        "kanan": "608.png"
+      },
+      {
+        "page": 7,
+        "kiri": "609.png",
+        "kanan": "620.png"
+      },
+      {
+        "page": 8,
+        "kiri": "619.png",
+        "kanan": "610.png"
+      },
+      {
+        "page": 9,
+        "kiri": "611.png",
+        "kanan": "618.png"
+      },
+      {
+        "page": 10,
+        "kiri": "617.png",
+        "kanan": "612.png"
+      },
+      {
+        "page": 11,
+        "kiri": "613.png",
+        "kanan": "616.png"
+      },
+      {
+        "page": 12,
+        "kiri": "615.png",
+        "kanan": "614.png"
+      },
+      {
+        "page": 13,
+        "kiri": "0.png",
+        "kanan": null
+      }
+    ]
+  },
+  "KATERN 27": {
+    "_halaman_range": "0–650",
+    "_catatan": "Dibuat otomatis dari PDF (KATERN 27.pdf) — 2026-06-29 07:22",
+    "cdr_pages": [
+      {
+        "page": 1,
+        "kiri": "627.png",
+        "kanan": "650.png"
+      },
+      {
+        "page": 2,
+        "kiri": "649.png",
+        "kanan": "628.png"
+      },
+      {
+        "page": 3,
+        "kiri": "629.png",
+        "kanan": "648.png"
+      },
+      {
+        "page": 4,
+        "kiri": "647.png",
+        "kanan": "630.png"
+      },
+      {
+        "page": 5,
+        "kiri": "631.png",
+        "kanan": "646.png"
+      },
+      {
+        "page": 6,
+        "kiri": "645.png",
+        "kanan": "632.png"
+      },
+      {
+        "page": 7,
+        "kiri": "633.png",
+        "kanan": "644.png"
+      },
+      {
+        "page": 8,
+        "kiri": "635.png",
+        "kanan": "642.png"
+      },
+      {
+        "page": 9,
+        "kiri": "641.png",
+        "kanan": "636.png"
+      },
+      {
+        "page": 10,
+        "kiri": "637.png",
+        "kanan": "640.png"
+      },
+      {
+        "page": 11,
+        "kiri": "639.png",
+        "kanan": "638.png"
+      },
+      {
+        "page": 12,
+        "kiri": "0.png",
+        "kanan": "1.png"
+      }
+    ]
+  },
+  "KATERN 28": {
+    "_halaman_range": "651–666",
+    "_catatan": "Dibuat otomatis dari PDF (KATERN 28.pdf) — 2026-06-29 07:22",
+    "cdr_pages": [
+      {
+        "page": 1,
+        "kiri": "651.png",
+        "kanan": "666.png"
+      },
+      {
+        "page": 2,
+        "kiri": "665.png",
+        "kanan": "652.png"
+      },
+      {
+        "page": 3,
+        "kiri": "653.png",
+        "kanan": "664.png"
+      },
+      {
+        "page": 4,
+        "kiri": "663.png",
+        "kanan": "654.png"
+      },
+      {
+        "page": 5,
+        "kiri": "655.png",
+        "kanan": "662.png"
+      },
+      {
+        "page": 6,
+        "kiri": "661.png",
+        "kanan": "656.png"
+      },
+      {
+        "page": 7,
+        "kiri": "657.png",
+        "kanan": "660.png"
+      },
+      {
+        "page": 8,
+        "kiri": "659.png",
+        "kanan": "658.png"
+      }
+    ]
+  },
+  "_template_katern": {
+    "_catatan": "Copy-paste template ini untuk K11–K28, isi sesuai PDF katern",
+    "cdr_pages": [
+      {
+        "page": 1,
+        "kiri": "XXX.png",
+        "kanan": "XXX.png"
+      },
+      {
+        "page": 2,
+        "kiri": "XXX.png",
+        "kanan": "XXX.png"
+      },
+      {
+        "page": 3,
+        "kiri": "XXX.png",
+        "kanan": "XXX.png"
+      },
+      {
+        "page": 4,
+        "kiri": "XXX.png",
+        "kanan": "XXX.png"
+      },
+      {
+        "page": 5,
+        "kiri": "XXX.png",
+        "kanan": "XXX.png"
+      },
+      {
+        "page": 6,
+        "kiri": "XXX.png",
+        "kanan": "XXX.png"
+      },
+      {
+        "page": 7,
+        "kiri": "XXX.png",
+        "kanan": "XXX.png"
+      },
+      {
+        "page": 8,
+        "kiri": "XXX.png",
+        "kanan": "XXX.png"
+      },
+      {
+        "page": 9,
+        "kiri": "XXX.png",
+        "kanan": "XXX.png"
+      },
+      {
+        "page": 10,
+        "kiri": "XXX.png",
+        "kanan": "XXX.png"
+      },
+      {
+        "page": 11,
+        "kiri": "XXX.png",
+        "kanan": "XXX.png"
+      },
+      {
+        "page": 12,
+        "kiri": "XXX.png",
+        "kanan": null
+      }
+    ]
+  }
+}

@@ -1,0 +1,8 @@
+Load gambar...
+Ukuran: (3232, 2212)
+Load models...
+Downloading text_detection model to /root/.cache/datalab/models/text_detection/2025_05_07:   0%|          | 0/6 [00:00<?, ?it/s]Downloading text_detection model to /root/.cache/datalab/models/text_detection/2025_05_07:  17%|█▋        | 1/6 [00:00<00:02,  2.24it/s]Downloading text_detection model to /root/.cache/datalab/models/text_detection/2025_05_07: 100%|██████████| 6/6 [00:00<00:00, 13.42it/s]
+Downloading text_recognition model to /root/.cache/datalab/models/text_recognition/2025_05_16:   0%|          | 0/10 [00:00<?, ?it/s]Downloading text_recognition model to /root/.cache/datalab/models/text_recognition/2025_05_16:  10%|█         | 1/10 [00:13<02:00, 13.42s/it]Downloading text_recognition model to /root/.cache/datalab/models/text_recognition/2025_05_16: 100%|██████████| 10/10 [00:13<00:00,  1.34s/it]
+Models loaded.
+Jalankan OCR...
+Detecting bboxes:   0%|          | 0/1 [00:00<?, ?it/s]

@@ -1,0 +1,222 @@
+[
+  {
+    "char": "5",
+    "bbox": [
+      36.86,
+      649.18,
+      41.86,
+      658.18
+    ],
+    "size": 9.0,
+    "font": "ArialMT"
+  },
+  {
+    "char": "5",
+    "bbox": [
+      41.86,
+      649.18,
+      46.87,
+      658.18
+    ],
+    "size": 9.0,
+    "font": "ArialMT"
+  },
+  {
+    "char": "3",
+    "bbox": [
+      46.87,
+      649.18,
+      51.87,
+      658.18
+    ],
+    "size": 9.0,
+    "font": "ArialMT"
+  },
+  {
+    "char": "5",
+    "bbox": [
+      1025.0,
+      649.18,
+      1030.0,
+      658.18
+    ],
+    "size": 9.0,
+    "font": "ArialMT"
+  },
+  {
+    "char": "3",
+    "bbox": [
+      1030.0,
+      649.18,
+      1035.01,
+      658.18
+    ],
+    "size": 9.0,
+    "font": "ArialMT"
+  },
+  {
+    "char": "2",
+    "bbox": [
+      1035.01,
+      649.18,
+      1040.01,
+      658.18
+    ],
+    "size": 9.0,
+    "font": "ArialMT"
+  },
+  {
+    "char": "佛",
+    "bbox": [
+      36.78,
+      151.55,
+      51.78,
+      166.55
+    ],
+    "size": 15.0,
+    "font": "DFLiKaiShu-Md-HKSCSP-U"
+  },
+  {
+    "char": "說",
+    "bbox": [
+      36.78,
+      166.55,
+      51.78,
+      181.55
+    ],
+    "size": 15.0,
+    "font": "DFLiKaiShu-Md-HKSCSP-U"
+  },
+  {
+    "char": "佛",
+    "bbox": [
+      36.78,
+      181.55,
+      51.78,
+      196.55
+    ],
+    "size": 15.0,
+    "font": "DFLiKaiShu-Md-HKSCSP-U"
+  },
+  {
+    "char": "名",
+    "bbox": [
+      36.78,
+      196.55,
+      51.78,
+      211.55
+    ],
+    "size": 15.0,
+    "font": "DFLiKaiShu-Md-HKSCSP-U"
+  },
+  {
+    "char": "經",
+    "bbox": [
+      36.78,
+      211.55,
+      51.78,
+      226.55
+    ],
+    "size": 15.0,
+    "font": "DFLiKaiShu-Md-HKSCSP-U"
+  },
+  {
+    "char": "卷",
+    "bbox": [
+      36.78,
+      241.55,
+      51.78,
+      256.55
+    ],
+    "size": 15.0,
+    "font": "DFLiKaiShu-Md-HKSCSP-U"
+  },
+  {
+    "char": "五",
+    "bbox": [
+      36.78,
+      256.55,
+      51.78,
+      271.55
+    ],
+    "size": 15.0,
+    "font": "DFLiKaiShu-Md-HKSCSP-U"
+  },
+  {
+    "char": "佛",
+    "bbox": [
+      1024.84,
+      151.55,
+      1039.84,
+      166.55
+    ],
+    "size": 15.0,
+    "font": "DFLiKaiShu-Md-HKSCSP-U"
+  },
+  {
+    "char": "說",
+    "bbox": [
+      1024.84,
+      166.55,
+      1039.84,
+      181.55
+    ],
+    "size": 15.0,
+    "font": "DFLiKaiShu-Md-HKSCSP-U"
+  },
+  {
+    "char": "佛",
+    "bbox": [
+      1024.84,
+      181.55,
+      1039.84,
+      196.55
+    ],
+    "size": 15.0,
+    "font": "DFLiKaiShu-Md-HKSCSP-U"
+  },
+  {
+    "char": "名",
+    "bbox": [
+      1024.84,
+      196.55,
+      1039.84,
+      211.55
+    ],
+    "size": 15.0,
+    "font": "DFLiKaiShu-Md-HKSCSP-U"
+  },
+  {
+    "char": "經",
+    "bbox": [
+      1024.84,
+      211.55,
+      1039.84,
+      226.55
+    ],
+    "size": 15.0,
+    "font": "DFLiKaiShu-Md-HKSCSP-U"
+  },
+  {
+    "char": "卷",
+    "bbox": [
+      1024.84,
+      241.55,
+      1039.84,
+      256.55
+    ],
+    "size": 15.0,
+    "font": "DFLiKaiShu-Md-HKSCSP-U"
+  },
+  {
+    "char": "五",
+    "bbox": [
+      1024.84,
+      256.55,
+      1039.84,
+      271.55
+    ],
+    "size": 15.0,
+    "font": "DFLiKaiShu-Md-HKSCSP-U"
+  }
+]

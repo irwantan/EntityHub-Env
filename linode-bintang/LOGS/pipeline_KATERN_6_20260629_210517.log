@@ -1,0 +1,79 @@
+[21:05:17][INFO]   24 halaman ditemukan
+[21:05:17][INFO]   [S1] 123.png: OK: 203 kontur hanzi, black_ratio=0.088
+[21:05:17][WARN]   [S2] SKIP: TENCENT_SECRET_ID/KEY tidak diset
+[21:05:17][WARN]   [S2] tidak ada data OCR untuk 123.png
+[21:05:17][INFO]   [S1] 124.png: OK: 212 kontur hanzi, black_ratio=0.095
+[21:05:18][WARN]   [S2] SKIP: TENCENT_SECRET_ID/KEY tidak diset
+[21:05:18][WARN]   [S2] tidak ada data OCR untuk 124.png
+[21:05:18][INFO]   [S1] 125.png: OK: 164 kontur hanzi, black_ratio=0.078
+[21:05:18][WARN]   [S2] SKIP: TENCENT_SECRET_ID/KEY tidak diset
+[21:05:18][WARN]   [S2] tidak ada data OCR untuk 125.png
+[21:05:18][INFO]   [S1] 126.png: OK: 199 kontur hanzi, black_ratio=0.079
+[21:05:18][WARN]   [S2] SKIP: TENCENT_SECRET_ID/KEY tidak diset
+[21:05:18][WARN]   [S2] tidak ada data OCR untuk 126.png
+[21:05:19][INFO]   [S1] 127.png: OK: 266 kontur hanzi, black_ratio=0.096
+[21:05:19][WARN]   [S2] SKIP: TENCENT_SECRET_ID/KEY tidak diset
+[21:05:19][WARN]   [S2] tidak ada data OCR untuk 127.png
+[21:05:19][INFO]   [S1] 128.png: OK: 222 kontur hanzi, black_ratio=0.086
+[21:05:19][WARN]   [S2] SKIP: TENCENT_SECRET_ID/KEY tidak diset
+[21:05:19][WARN]   [S2] tidak ada data OCR untuk 128.png
+[21:05:20][INFO]   [S1] 129.png: OK: 236 kontur hanzi, black_ratio=0.096
+[21:05:20][WARN]   [S2] SKIP: TENCENT_SECRET_ID/KEY tidak diset
+[21:05:20][WARN]   [S2] tidak ada data OCR untuk 129.png
+[21:05:20][INFO]   [S1] 130.png: OK: 203 kontur hanzi, black_ratio=0.080
+[21:05:20][WARN]   [S2] SKIP: TENCENT_SECRET_ID/KEY tidak diset
+[21:05:20][WARN]   [S2] tidak ada data OCR untuk 130.png
+[21:05:20][INFO]   [S1] 131.png: OK: 19 kontur hanzi, black_ratio=0.088
+[21:05:20][WARN]   [S2] SKIP: TENCENT_SECRET_ID/KEY tidak diset
+[21:05:20][WARN]   [S2] tidak ada data OCR untuk 131.png
+[21:05:21][INFO]   [S1] 132.png: OK: 50 kontur hanzi, black_ratio=0.153
+[21:05:21][WARN]   [S2] SKIP: TENCENT_SECRET_ID/KEY tidak diset
+[21:05:21][WARN]   [S2] tidak ada data OCR untuk 132.png
+[21:05:21][INFO]   [S1] 133.png: OK: 221 kontur hanzi, black_ratio=0.099
+[21:05:21][WARN]   [S2] SKIP: TENCENT_SECRET_ID/KEY tidak diset
+[21:05:21][WARN]   [S2] tidak ada data OCR untuk 133.png
+[21:05:21][INFO]   [S1] 134.png: OK: 209 kontur hanzi, black_ratio=0.090
+[21:05:22][WARN]   [S2] SKIP: TENCENT_SECRET_ID/KEY tidak diset
+[21:05:22][WARN]   [S2] tidak ada data OCR untuk 134.png
+[21:05:22][INFO]   [S1] 135.png: OK: 175 kontur hanzi, black_ratio=0.085
+[21:05:22][WARN]   [S2] SKIP: TENCENT_SECRET_ID/KEY tidak diset
+[21:05:22][WARN]   [S2] tidak ada data OCR untuk 135.png
+[21:05:22][INFO]   [S1] 136.png: OK: 267 kontur hanzi, black_ratio=0.107
+[21:05:22][WARN]   [S2] SKIP: TENCENT_SECRET_ID/KEY tidak diset
+[21:05:22][WARN]   [S2] tidak ada data OCR untuk 136.png
+[21:05:23][INFO]   [S1] 137.png: OK: 219 kontur hanzi, black_ratio=0.089
+[21:05:23][WARN]   [S2] SKIP: TENCENT_SECRET_ID/KEY tidak diset
+[21:05:23][WARN]   [S2] tidak ada data OCR untuk 137.png
+[21:05:23][INFO]   [S1] 138.png: OK: 209 kontur hanzi, black_ratio=0.094
+[21:05:23][WARN]   [S2] SKIP: TENCENT_SECRET_ID/KEY tidak diset
+[21:05:23][WARN]   [S2] tidak ada data OCR untuk 138.png
+[21:05:23][INFO]   [S1] 139.png: OK: 226 kontur hanzi, black_ratio=0.097
+[21:05:24][WARN]   [S2] SKIP: TENCENT_SECRET_ID/KEY tidak diset
+[21:05:24][WARN]   [S2] tidak ada data OCR untuk 139.png
+[21:05:24][INFO]   [S1] 140.png: OK: 225 kontur hanzi, black_ratio=0.088
+[21:05:24][WARN]   [S2] SKIP: TENCENT_SECRET_ID/KEY tidak diset
+[21:05:24][WARN]   [S2] tidak ada data OCR untuk 140.png
+[21:05:24][INFO]   [S1] 141.png: OK: 109 kontur hanzi, black_ratio=0.179
+[21:05:25][WARN]   [S2] SKIP: TENCENT_SECRET_ID/KEY tidak diset
+[21:05:25][WARN]   [S2] tidak ada data OCR untuk 141.png
+[21:05:25][INFO]   [S1] 142.png: OK: 268 kontur hanzi, black_ratio=0.103
+[21:05:25][WARN]   [S2] SKIP: TENCENT_SECRET_ID/KEY tidak diset
+[21:05:25][WARN]   [S2] tidak ada data OCR untuk 142.png
+[21:05:25][INFO]   [S1] 143.png: OK: 241 kontur hanzi, black_ratio=0.097
+[21:05:25][WARN]   [S2] SKIP: TENCENT_SECRET_ID/KEY tidak diset
+[21:05:25][WARN]   [S2] tidak ada data OCR untuk 143.png
+[21:05:26][INFO]   [S1] 144.png: OK: 254 kontur hanzi, black_ratio=0.100
+[21:05:26][WARN]   [S2] SKIP: TENCENT_SECRET_ID/KEY tidak diset
+[21:05:26][WARN]   [S2] tidak ada data OCR untuk 144.png
+[21:05:26][INFO]   [S1] 145.png: OK: 251 kontur hanzi, black_ratio=0.092
+[21:05:26][WARN]   [S2] SKIP: TENCENT_SECRET_ID/KEY tidak diset
+[21:05:26][WARN]   [S2] tidak ada data OCR untuk 145.png
+[21:05:27][INFO]   [S1] 146.png: OK: 208 kontur hanzi, black_ratio=0.087
+[21:05:27][WARN]   [S2] SKIP: TENCENT_SECRET_ID/KEY tidak diset
+[21:05:27][WARN]   [S2] tidak ada data OCR untuk 146.png
+[21:05:27][WARN]   VBA PNG: tidak ada PNG di D:\PROJECT-15\OUTPUT\TENCENT\03_PNG_CLEAN\KATERN 6
+[21:05:27][WARN]   VBA Pinyin: tidak ada JSON di D:\PROJECT-15\OUTPUT\TENCENT\02_PINYIN_FIXED\KATERN 6
+[21:05:27][INFO] 
+  RINGKASAN KATERN 6:
+[21:05:27][INFO]     Halaman: 24 | Proses: 0 | Skip: 0
+[21:05:27][INFO]     Pinyin total: 0 | Perlu cek: 0

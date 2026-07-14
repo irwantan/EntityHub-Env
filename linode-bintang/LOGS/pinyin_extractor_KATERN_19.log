@@ -1,0 +1,481 @@
+[2026-06-22 19:52:18][INFO] Katern 'KATERN 19': 24 halaman
+[2026-06-22 19:52:18][INFO] AWS Rekognition OK
+[2026-06-22 19:52:19][INFO] 
+[1/24] 000.png
+[2026-06-22 19:52:20][INFO]   Full image: 2 detections → 0 boxes
+[2026-06-22 19:52:20][INFO]   Jumlah <= 150, split region...
+[2026-06-22 19:52:22][INFO]   Split: 1 atas + 0 bawah → 1 after dedup
+[2026-06-22 19:52:22][INFO]   Rekognition: 1 kotak
+[2026-06-22 19:52:22][INFO]   OpenCV: 166 kontur
+[2026-06-22 19:52:22][INFO]   Ganti dengan OpenCV global: 166 kotak
+[2026-06-22 19:52:22][INFO]   Qwen qwen3-vl-235b-a22b-instruct (utama)
+[2026-06-22 19:52:30][WARN]   Error: Error code: 403 - {'error': {'message': 'The free tier of the model has been exhausted. If you wish to continue access the model on a paid basis, please disable the "use free tier only" mode in the management console.', 'id': 'cc1dcbe1-c219-9a5f-9e65-28a08f03f662', 'type': 'insufficient_quota', 'code': 'insufficient_quota'}}
+[2026-06-22 19:52:30][INFO]   Qwen qwen3-vl-30b-a3b-instruct (cadangan1)
+[2026-06-22 19:52:44][WARN]   jumlah kotak (166) > jumlah teks (63)
+[2026-06-22 19:52:44][WARN]   Koreksi nonsensical ditemukan: ['KOREKSI_SAMA (before==after): sān (sān)', 'KOREKSI_SAMA (before==after): jìng (jìng)', 'KOREKSI_SAMA (before==after): wáng (wáng)', 'KOREKSI_SAMA (before==after): fó (fó)', 'KOREKSI_SAMA (before==after): zhí (zhí)', 'KOREKSI_SAMA (before==after): fú (fú)', 'KOREKSI_SAMA (before==after): rào (rào)', 'KOREKSI_SAMA (before==after): líng (líng)', 'KOREKSI_SAMA (before==after): xū (xū)', 'KOREKSI_SAMA (before==after): fàn (fàn)', 'KOREKSI_SAMA (before==after): jiàn (jiàn)', 'KOREKSI_SAMA (before==after): wēi (wēi)', 'KOREKSI_SAMA (before==after): dé (dé)', 'KOREKSI_SAMA (before==after): xiàng (xiàng)', 'KOREKSI_SAMA (before==after): zuò (zuò)', 'KOREKSI_SAMA (before==after): lǐ (lǐ)', 'KOREKSI_SAMA (before==after): shēng (shēng)', 'KOREKSI_SAMA (before==after): kōng (kōng)', 'KOREKSI_SAMA (before==after): chén (chén)', 'KOREKSI_SAMA (before==after): shí (shí)', 'KOREKSI_SAMA (before==after): bā (bā)', 'KOREKSI_SAMA (before==after): biàn (biàn)', 'KOREKSI_SAMA (before==after): rán (rán)', 'KOREKSI_SAMA (before==after): fù (fù)', 'KOREKSI_SAMA (before==after): wèi (wèi)', 'KOREKSI_SAMA (before==after): shuō (shuō)', 'KOREKSI_SAMA (before==after): fǎ (fǎ)']
+[2026-06-22 19:52:44][INFO]   Output: D:\PROJECT-15\OUTPUT\PINYIN_JSON_REPLIT\KATERN 19\000.json | pinyin=63 null=0
+[2026-06-22 19:52:44][INFO] 
+[2/24] 001.png
+[2026-06-22 19:52:46][INFO]   Full image: 2 detections → 0 boxes
+[2026-06-22 19:52:46][INFO]   Jumlah <= 150, split region...
+[2026-06-22 19:52:47][INFO]   Split: 1 atas + 0 bawah → 1 after dedup
+[2026-06-22 19:52:47][INFO]   Rekognition: 1 kotak
+[2026-06-22 19:52:47][INFO]   OpenCV: 205 kontur
+[2026-06-22 19:52:47][INFO]   Ganti dengan OpenCV global: 205 kotak
+[2026-06-22 19:52:47][INFO]   Qwen qwen3-vl-235b-a22b-instruct (utama)
+[2026-06-22 19:52:54][WARN]   Error: Error code: 403 - {'error': {'message': 'The free tier of the model has been exhausted. If you wish to continue access the model on a paid basis, please disable the "use free tier only" mode in the management console.', 'id': '8f1c5463-fa26-9212-8493-94109d836df8', 'type': 'insufficient_quota', 'code': 'insufficient_quota'}}
+[2026-06-22 19:52:54][INFO]   Qwen qwen3-vl-30b-a3b-instruct (cadangan1)
+[2026-06-22 19:53:19][WARN]   jumlah kotak (205) > jumlah teks (42)
+[2026-06-22 19:53:19][INFO]   Output: D:\PROJECT-15\OUTPUT\PINYIN_JSON_REPLIT\KATERN 19\001.json | pinyin=42 null=0
+[2026-06-22 19:53:19][INFO] 
+[3/24] 435.png
+[2026-06-22 19:53:22][INFO]   Full image: 196 detections → 67 boxes
+[2026-06-22 19:53:22][INFO]   Jumlah <= 150, split region...
+[2026-06-22 19:53:25][INFO]   Split: 50 atas + 35 bawah → 78 after dedup
+[2026-06-22 19:53:25][INFO]   Rekognition: 78 kotak
+[2026-06-22 19:53:25][INFO]   Qwen qwen3-vl-235b-a22b-instruct (utama)
+[2026-06-22 19:53:27][WARN]   Error: Error code: 403 - {'error': {'message': 'The free tier of the model has been exhausted. If you wish to continue access the model on a paid basis, please disable the "use free tier only" mode in the management console.', 'id': '50aa7124-bddf-9712-b899-dbff15f1ef20', 'type': 'insufficient_quota', 'code': 'insufficient_quota'}}
+[2026-06-22 19:53:27][INFO]   Qwen qwen3-vl-30b-a3b-instruct (cadangan1)
+[2026-06-22 19:53:35][INFO]   Gap 1 box, memulai retry bertarget...
+[2026-06-22 19:53:36][INFO]   Retry region y>=2993 (70%): 24 det → 1 baru
+[2026-06-22 19:53:36][INFO]   Retry berhasil: +1 box baru
+[2026-06-22 19:53:36][INFO]   Merge 1:1 (79)
+[2026-06-22 19:53:36][INFO]   Output: D:\PROJECT-15\OUTPUT\PINYIN_JSON_REPLIT\KATERN 19\435.json | pinyin=79 null=0
+[2026-06-22 19:53:36][INFO] 
+[4/24] 436.png
+[2026-06-22 19:53:38][INFO]   Full image: 199 detections → 74 boxes
+[2026-06-22 19:53:38][INFO]   Jumlah <= 150, split region...
+[2026-06-22 19:53:41][INFO]   Split: 47 atas + 41 bawah → 79 after dedup
+[2026-06-22 19:53:41][INFO]   Rekognition: 79 kotak
+[2026-06-22 19:53:41][INFO]   Qwen qwen3-vl-235b-a22b-instruct (utama)
+[2026-06-22 19:53:43][WARN]   Error: Error code: 403 - {'error': {'message': 'The free tier of the model has been exhausted. If you wish to continue access the model on a paid basis, please disable the "use free tier only" mode in the management console.', 'id': 'dbee143f-57a8-986d-bbcf-a0cff9a0d603', 'type': 'insufficient_quota', 'code': 'insufficient_quota'}}
+[2026-06-22 19:53:43][INFO]   Qwen qwen3-vl-30b-a3b-instruct (cadangan1)
+[2026-06-22 19:53:50][WARN]   jumlah kotak (79) > jumlah teks (78)
+[2026-06-22 19:53:50][WARN]   Koreksi nonsensical ditemukan: ['KOREKSI_SAMA (before==after): gài (gài)', 'KOREKSI_SAMA (before==after): shī (shī)', 'KOREKSI_SAMA (before==after): zǐ (zǐ)', 'KOREKSI_SAMA (before==after): qīng (qīng)', 'KOREKSI_SAMA (before==after): jìng (jìng)', 'KOREKSI_SAMA (before==after): xíng (xíng)', 'KOREKSI_SAMA (before==after): chēng (chēng)', 'KOREKSI_SAMA (before==after): shèng (shèng)', 'KOREKSI_SAMA (before==after): pǔ (pǔ)', 'KOREKSI_SAMA (before==after): guān (guān)', 'KOREKSI_SAMA (before==after): ài (ài)', 'KOREKSI_SAMA (before==after): kuài (kuài)', 'KOREKSI_SAMA (before==after): dì (dì)', 'KOREKSI_SAMA (before==after): gōng (gōng)']
+[2026-06-22 19:53:50][INFO]   Output: D:\PROJECT-15\OUTPUT\PINYIN_JSON_REPLIT\KATERN 19\436.json | pinyin=78 null=0
+[2026-06-22 19:53:50][INFO] 
+[5/24] 438.png
+[2026-06-22 19:53:53][INFO]   Full image: 200 detections → 63 boxes
+[2026-06-22 19:53:53][INFO]   Jumlah <= 150, split region...
+[2026-06-22 19:53:56][INFO]   Split: 44 atas + 37 bawah → 74 after dedup
+[2026-06-22 19:53:56][INFO]   Rekognition: 74 kotak
+[2026-06-22 19:53:56][INFO]   Qwen qwen3-vl-235b-a22b-instruct (utama)
+[2026-06-22 19:54:00][WARN]   Error: Error code: 403 - {'error': {'message': 'The free tier of the model has been exhausted. If you wish to continue access the model on a paid basis, please disable the "use free tier only" mode in the management console.', 'id': 'a7c2d258-2e00-959e-b905-2e915e526196', 'type': 'insufficient_quota', 'code': 'insufficient_quota'}}
+[2026-06-22 19:54:00][INFO]   Qwen qwen3-vl-30b-a3b-instruct (cadangan1)
+[2026-06-22 19:54:09][INFO]   Qwen qwen3-vl-flash (emergency)
+[2026-06-22 19:54:30][INFO]   Qwen qwen3-vl-flash (direct prompt)
+[2026-06-22 19:54:40][INFO]   Gap 11 box, memulai retry bertarget...
+[2026-06-22 19:54:41][INFO]   Retry region y>=2797 (70%): 42 det → 6 baru
+[2026-06-22 19:54:42][INFO]   Retry region y>=3196 (80%): 10 det → 0 baru
+[2026-06-22 19:54:43][INFO]   Retry region y>=2397 (60%): 61 det → 3 baru
+[2026-06-22 19:54:43][INFO]   OpenCV: 149 kontur
+[2026-06-22 19:54:43][INFO]   OpenCV fallback region y>=2397: 134 baru
+[2026-06-22 19:54:43][INFO]   Retry berhasil: +143 box baru
+[2026-06-22 19:54:43][WARN]   jumlah kotak (217) > jumlah teks (85)
+[2026-06-22 19:54:43][INFO]   Output: D:\PROJECT-15\OUTPUT\PINYIN_JSON_REPLIT\KATERN 19\438.json | pinyin=85 null=0
+[2026-06-22 19:54:43][INFO] 
+[6/24] 439.png
+[2026-06-22 19:54:46][INFO]   Full image: 198 detections → 54 boxes
+[2026-06-22 19:54:46][INFO]   Jumlah <= 150, split region...
+[2026-06-22 19:54:49][INFO]   Split: 48 atas + 35 bawah → 74 after dedup
+[2026-06-22 19:54:49][INFO]   Rekognition: 74 kotak
+[2026-06-22 19:54:49][INFO]   Qwen qwen3-vl-235b-a22b-instruct (utama)
+[2026-06-22 19:54:52][WARN]   Error: Error code: 403 - {'error': {'message': 'The free tier of the model has been exhausted. If you wish to continue access the model on a paid basis, please disable the "use free tier only" mode in the management console.', 'id': '404598ab-5bf6-93fc-9360-d16fc827820c', 'type': 'insufficient_quota', 'code': 'insufficient_quota'}}
+[2026-06-22 19:54:52][INFO]   Qwen qwen3-vl-30b-a3b-instruct (cadangan1)
+[2026-06-22 19:55:01][INFO]   Gap 99 box, memulai retry bertarget...
+[2026-06-22 19:55:02][INFO]   Retry region y>=2912 (70%): 39 det → 3 baru
+[2026-06-22 19:55:02][INFO]   Retry region y>=3328 (80%): 10 det → 1 baru
+[2026-06-22 19:55:04][INFO]   Retry region y>=2496 (60%): 44 det → 1 baru
+[2026-06-22 19:55:04][INFO]   OpenCV: 161 kontur
+[2026-06-22 19:55:04][INFO]   OpenCV fallback region y>=2496: 155 baru
+[2026-06-22 19:55:04][INFO]   Retry berhasil: +160 box baru
+[2026-06-22 19:55:04][WARN]   jumlah kotak (234) > jumlah teks (173)
+[2026-06-22 19:55:04][WARN]   Koreksi nonsensical ditemukan: ['KOREKSI_SAMA (before==after): chēng (chēng)', 'KOREKSI_SAMA (before==after): gōng (gōng)', 'KOREKSI_SAMA (before==after): shàng (shàng)', 'KOREKSI_SAMA (before==after): wēi (wēi)', 'KOREKSI_SAMA (before==after): jì (jì)']
+[2026-06-22 19:55:04][INFO]   Output: D:\PROJECT-15\OUTPUT\PINYIN_JSON_REPLIT\KATERN 19\439.json | pinyin=173 null=0
+[2026-06-22 19:55:04][INFO] 
+[7/24] 440.png
+[2026-06-22 19:55:06][INFO]   Full image: 200 detections → 61 boxes
+[2026-06-22 19:55:06][INFO]   Jumlah <= 150, split region...
+[2026-06-22 19:55:09][INFO]   Split: 43 atas + 40 bawah → 76 after dedup
+[2026-06-22 19:55:09][INFO]   Rekognition: 76 kotak
+[2026-06-22 19:55:09][INFO]   Qwen qwen3-vl-235b-a22b-instruct (utama)
+[2026-06-22 19:55:13][WARN]   Error: Error code: 403 - {'error': {'message': 'The free tier of the model has been exhausted. If you wish to continue access the model on a paid basis, please disable the "use free tier only" mode in the management console.', 'id': 'e76fa78d-d1c4-9066-b5d2-bc407aab58e1', 'type': 'insufficient_quota', 'code': 'insufficient_quota'}}
+[2026-06-22 19:55:13][INFO]   Qwen qwen3-vl-30b-a3b-instruct (cadangan1)
+[2026-06-22 19:55:30][WARN]   jumlah kotak (76) > jumlah teks (71)
+[2026-06-22 19:55:30][WARN]   Koreksi nonsensical ditemukan: ['KOREKSI_SAMA (before==after): tian (tian)']
+[2026-06-22 19:55:30][INFO]   Output: D:\PROJECT-15\OUTPUT\PINYIN_JSON_REPLIT\KATERN 19\440.json | pinyin=71 null=0
+[2026-06-22 19:55:30][INFO] 
+[8/24] 441.png
+[2026-06-22 19:55:33][INFO]   Full image: 200 detections → 69 boxes
+[2026-06-22 19:55:33][INFO]   Jumlah <= 150, split region...
+[2026-06-22 19:55:35][INFO]   Split: 41 atas + 33 bawah → 67 after dedup
+[2026-06-22 19:55:35][INFO]   Rekognition: 67 kotak
+[2026-06-22 19:55:35][INFO]   Qwen qwen3-vl-235b-a22b-instruct (utama)
+[2026-06-22 19:55:38][WARN]   Error: Error code: 403 - {'error': {'message': 'The free tier of the model has been exhausted. If you wish to continue access the model on a paid basis, please disable the "use free tier only" mode in the management console.', 'id': '41506707-6f66-97d0-bf9a-51497766a96c', 'type': 'insufficient_quota', 'code': 'insufficient_quota'}}
+[2026-06-22 19:55:38][INFO]   Qwen qwen3-vl-30b-a3b-instruct (cadangan1)
+[2026-06-22 19:55:43][INFO]   Gap 10 box, memulai retry bertarget...
+[2026-06-22 19:55:44][INFO]   Retry region y>=2912 (70%): 38 det → 5 baru
+[2026-06-22 19:55:44][INFO]   Retry region y>=3328 (80%): 4 det → 0 baru
+[2026-06-22 19:55:46][INFO]   Retry region y>=2496 (60%): 82 det → 5 baru
+[2026-06-22 19:55:46][INFO]   Retry berhasil: +10 box baru
+[2026-06-22 19:55:46][INFO]   Merge 1:1 (77)
+[2026-06-22 19:55:46][WARN]   Koreksi nonsensical ditemukan: ['KOREKSI_SAMA (before==after): wú (wú)']
+[2026-06-22 19:55:46][INFO]   Output: D:\PROJECT-15\OUTPUT\PINYIN_JSON_REPLIT\KATERN 19\441.json | pinyin=77 null=0
+[2026-06-22 19:55:46][INFO] 
+[9/24] 442.png
+[2026-06-22 19:55:48][INFO]   Full image: 200 detections → 58 boxes
+[2026-06-22 19:55:48][INFO]   Jumlah <= 150, split region...
+[2026-06-22 19:55:51][INFO]   Split: 38 atas + 37 bawah → 68 after dedup
+[2026-06-22 19:55:51][INFO]   Rekognition: 68 kotak
+[2026-06-22 19:55:51][INFO]   Qwen qwen3-vl-235b-a22b-instruct (utama)
+[2026-06-22 19:55:53][WARN]   Error: Error code: 403 - {'error': {'message': 'The free tier of the model has been exhausted. If you wish to continue access the model on a paid basis, please disable the "use free tier only" mode in the management console.', 'id': '29e1034c-776b-94cc-96cf-f3b801a73f65', 'type': 'insufficient_quota', 'code': 'insufficient_quota'}}
+[2026-06-22 19:55:53][INFO]   Qwen qwen3-vl-30b-a3b-instruct (cadangan1)
+[2026-06-22 19:56:03][INFO]   Gap 7 box, memulai retry bertarget...
+[2026-06-22 19:56:04][INFO]   Retry region y>=2912 (70%): 39 det → 2 baru
+[2026-06-22 19:56:05][INFO]   Retry region y>=3328 (80%): 0 det → 0 baru
+[2026-06-22 19:56:06][INFO]   Retry region y>=2496 (60%): 56 det → 2 baru
+[2026-06-22 19:56:06][INFO]   OpenCV: 136 kontur
+[2026-06-22 19:56:06][INFO]   OpenCV fallback region y>=2496: 125 baru
+[2026-06-22 19:56:06][INFO]   Retry berhasil: +129 box baru
+[2026-06-22 19:56:06][WARN]   jumlah kotak (197) > jumlah teks (75)
+[2026-06-22 19:56:06][WARN]   Koreksi nonsensical ditemukan: ['KOREKSI_SAMA (before==after): shèng (shèng)', 'KOREKSI_SAMA (before==after): shàng (shàng)', 'KOREKSI_SAMA (before==after): fó (fó)', 'KOREKSI_SAMA (before==after): ná (ná)']
+[2026-06-22 19:56:06][INFO]   Output: D:\PROJECT-15\OUTPUT\PINYIN_JSON_REPLIT\KATERN 19\442.json | pinyin=75 null=0
+[2026-06-22 19:56:06][INFO] 
+[10/24] 443.png
+[2026-06-22 19:56:09][INFO]   Full image: 200 detections → 67 boxes
+[2026-06-22 19:56:09][INFO]   Jumlah <= 150, split region...
+[2026-06-22 19:56:13][INFO]   Split: 44 atas + 37 bawah → 71 after dedup
+[2026-06-22 19:56:13][INFO]   Rekognition: 71 kotak
+[2026-06-22 19:56:13][INFO]   Qwen qwen3-vl-235b-a22b-instruct (utama)
+[2026-06-22 19:56:17][WARN]   Error: Error code: 403 - {'error': {'message': 'The free tier of the model has been exhausted. If you wish to continue access the model on a paid basis, please disable the "use free tier only" mode in the management console.', 'id': '76a8fd29-0c1d-9ef5-93ab-192b2d549b45', 'type': 'insufficient_quota', 'code': 'insufficient_quota'}}
+[2026-06-22 19:56:17][INFO]   Qwen qwen3-vl-30b-a3b-instruct (cadangan1)
+[2026-06-22 19:56:27][INFO]   Gap 17 box, memulai retry bertarget...
+[2026-06-22 19:56:28][INFO]   Retry region y>=2912 (70%): 35 det → 3 baru
+[2026-06-22 19:56:28][INFO]   Retry region y>=3328 (80%): 10 det → 0 baru
+[2026-06-22 19:56:29][INFO]   Retry region y>=2496 (60%): 68 det → 3 baru
+[2026-06-22 19:56:29][INFO]   OpenCV: 147 kontur
+[2026-06-22 19:56:29][INFO]   OpenCV fallback region y>=2496: 135 baru
+[2026-06-22 19:56:29][INFO]   Retry berhasil: +141 box baru
+[2026-06-22 19:56:29][WARN]   jumlah kotak (212) > jumlah teks (88)
+[2026-06-22 19:56:29][INFO]   Output: D:\PROJECT-15\OUTPUT\PINYIN_JSON_REPLIT\KATERN 19\443.json | pinyin=88 null=0
+[2026-06-22 19:56:29][INFO] 
+[11/24] 444.png
+[2026-06-22 19:56:32][INFO]   Full image: 199 detections → 61 boxes
+[2026-06-22 19:56:32][INFO]   Jumlah <= 150, split region...
+[2026-06-22 19:56:35][INFO]   Split: 50 atas + 38 bawah → 81 after dedup
+[2026-06-22 19:56:35][INFO]   Rekognition: 81 kotak
+[2026-06-22 19:56:35][INFO]   Qwen qwen3-vl-235b-a22b-instruct (utama)
+[2026-06-22 19:56:38][WARN]   Error: Error code: 403 - {'error': {'message': 'The free tier of the model has been exhausted. If you wish to continue access the model on a paid basis, please disable the "use free tier only" mode in the management console.', 'id': '7d03f010-16a7-98aa-8358-41a2391a2697', 'type': 'insufficient_quota', 'code': 'insufficient_quota'}}
+[2026-06-22 19:56:38][INFO]   Qwen qwen3-vl-30b-a3b-instruct (cadangan1)
+[2026-06-22 19:56:44][INFO]   Merge 1:1 (81)
+[2026-06-22 19:56:44][INFO]   Output: D:\PROJECT-15\OUTPUT\PINYIN_JSON_REPLIT\KATERN 19\444.json | pinyin=81 null=0
+[2026-06-22 19:56:44][INFO] 
+[12/24] 445.png
+[2026-06-22 19:56:46][INFO]   Full image: 194 detections → 64 boxes
+[2026-06-22 19:56:46][INFO]   Jumlah <= 150, split region...
+[2026-06-22 19:56:49][INFO]   Split: 40 atas + 29 bawah → 64 after dedup
+[2026-06-22 19:56:49][INFO]   Rekognition: 64 kotak
+[2026-06-22 19:56:49][INFO]   Qwen qwen3-vl-235b-a22b-instruct (utama)
+[2026-06-22 19:56:51][WARN]   Error: Error code: 403 - {'error': {'message': 'The free tier of the model has been exhausted. If you wish to continue access the model on a paid basis, please disable the "use free tier only" mode in the management console.', 'id': 'ec041174-01b9-984d-8fce-548659e8788c', 'type': 'insufficient_quota', 'code': 'insufficient_quota'}}
+[2026-06-22 19:56:51][INFO]   Qwen qwen3-vl-30b-a3b-instruct (cadangan1)
+[2026-06-22 19:56:59][INFO]   Gap 10 box, memulai retry bertarget...
+[2026-06-22 19:57:00][INFO]   Retry region y>=2857 (70%): 40 det → 0 baru
+[2026-06-22 19:57:00][INFO]   Retry region y>=3265 (80%): 22 det → 0 baru
+[2026-06-22 19:57:02][INFO]   Retry region y>=2449 (60%): 58 det → 2 baru
+[2026-06-22 19:57:02][INFO]   OpenCV: 119 kontur
+[2026-06-22 19:57:02][INFO]   OpenCV fallback region y>=2449: 110 baru
+[2026-06-22 19:57:02][INFO]   Retry berhasil: +112 box baru
+[2026-06-22 19:57:02][WARN]   jumlah kotak (176) > jumlah teks (74)
+[2026-06-22 19:57:02][INFO]   Output: D:\PROJECT-15\OUTPUT\PINYIN_JSON_REPLIT\KATERN 19\445.json | pinyin=74 null=0
+[2026-06-22 19:57:02][INFO] 
+[13/24] 446.png
+[2026-06-22 19:57:03][INFO]   Full image: 18 detections → 5 boxes
+[2026-06-22 19:57:03][INFO]   Jumlah <= 150, split region...
+[2026-06-22 19:57:05][INFO]   Split: 9 atas + 0 bawah → 9 after dedup
+[2026-06-22 19:57:05][INFO]   Rekognition: 9 kotak
+[2026-06-22 19:57:05][INFO]   OpenCV: 100 kontur
+[2026-06-22 19:57:05][INFO]   Ganti dengan OpenCV global: 100 kotak
+[2026-06-22 19:57:05][INFO]   Qwen qwen3-vl-235b-a22b-instruct (utama)
+[2026-06-22 19:57:08][WARN]   Error: Error code: 403 - {'error': {'message': 'The free tier of the model has been exhausted. If you wish to continue access the model on a paid basis, please disable the "use free tier only" mode in the management console.', 'id': '84683bfc-9506-9a8f-b4bc-032821a1fc56', 'type': 'insufficient_quota', 'code': 'insufficient_quota'}}
+[2026-06-22 19:57:08][INFO]   Qwen qwen3-vl-30b-a3b-instruct (cadangan1)
+[2026-06-22 19:57:14][WARN]   jumlah kotak (100) > jumlah teks (39)
+[2026-06-22 19:57:14][WARN]   Koreksi nonsensical ditemukan: ['KOREKSI_SAMA (before==after): ná (ná)', 'KOREKSI_SAMA (before==after): pú (pú)', 'KOREKSI_SAMA (before==after): sà (sà)']
+[2026-06-22 19:57:14][INFO]   Output: D:\PROJECT-15\OUTPUT\PINYIN_JSON_REPLIT\KATERN 19\446.json | pinyin=39 null=0
+[2026-06-22 19:57:14][INFO] 
+[14/24] 447.png
+[2026-06-22 19:57:16][INFO]   Full image: 194 detections → 61 boxes
+[2026-06-22 19:57:16][INFO]   Jumlah <= 150, split region...
+[2026-06-22 19:57:19][INFO]   Split: 42 atas + 33 bawah → 68 after dedup
+[2026-06-22 19:57:19][INFO]   Rekognition: 68 kotak
+[2026-06-22 19:57:19][INFO]   Qwen qwen3-vl-235b-a22b-instruct (utama)
+[2026-06-22 19:57:23][WARN]   Error: Error code: 403 - {'error': {'message': 'The free tier of the model has been exhausted. If you wish to continue access the model on a paid basis, please disable the "use free tier only" mode in the management console.', 'id': 'dca493f0-0563-9d47-b176-7a4a82e0b3d3', 'type': 'insufficient_quota', 'code': 'insufficient_quota'}}
+[2026-06-22 19:57:23][INFO]   Qwen qwen3-vl-30b-a3b-instruct (cadangan1)
+[2026-06-22 19:57:36][INFO]   Qwen qwen3-vl-flash (emergency)
+[2026-06-22 19:58:09][INFO]   Qwen qwen3-vl-flash (direct prompt)
+[2026-06-22 19:58:18][INFO]   Gap 6 box, memulai retry bertarget...
+[2026-06-22 19:58:19][INFO]   Retry region y>=2912 (70%): 31 det → 2 baru
+[2026-06-22 19:58:20][INFO]   Retry region y>=3328 (80%): 2 det → 0 baru
+[2026-06-22 19:58:21][INFO]   Retry region y>=2496 (60%): 59 det → 2 baru
+[2026-06-22 19:58:21][INFO]   OpenCV: 137 kontur
+[2026-06-22 19:58:21][INFO]   OpenCV fallback region y>=2496: 125 baru
+[2026-06-22 19:58:21][INFO]   Retry berhasil: +129 box baru
+[2026-06-22 19:58:21][WARN]   jumlah kotak (197) > jumlah teks (74)
+[2026-06-22 19:58:21][INFO]   Output: D:\PROJECT-15\OUTPUT\PINYIN_JSON_REPLIT\KATERN 19\447.json | pinyin=74 null=0
+[2026-06-22 19:58:21][INFO] 
+[15/24] 448.png
+[2026-06-22 19:58:24][INFO]   Full image: 197 detections → 63 boxes
+[2026-06-22 19:58:24][INFO]   Jumlah <= 150, split region...
+[2026-06-22 19:58:27][INFO]   Split: 47 atas + 39 bawah → 79 after dedup
+[2026-06-22 19:58:27][INFO]   Rekognition: 79 kotak
+[2026-06-22 19:58:27][INFO]   Qwen qwen3-vl-235b-a22b-instruct (utama)
+[2026-06-22 19:58:30][WARN]   Error: Error code: 403 - {'error': {'message': 'The free tier of the model has been exhausted. If you wish to continue access the model on a paid basis, please disable the "use free tier only" mode in the management console.', 'id': '195c2f32-a43b-9da7-b8cf-62e7158627df', 'type': 'insufficient_quota', 'code': 'insufficient_quota'}}
+[2026-06-22 19:58:30][INFO]   Qwen qwen3-vl-30b-a3b-instruct (cadangan1)
+[2026-06-22 19:58:37][INFO]   Gap 1 box, memulai retry bertarget...
+[2026-06-22 19:58:38][INFO]   Retry region y>=2912 (70%): 24 det → 1 baru
+[2026-06-22 19:58:38][INFO]   Retry berhasil: +1 box baru
+[2026-06-22 19:58:38][INFO]   Merge 1:1 (80)
+[2026-06-22 19:58:38][WARN]   Koreksi nonsensical ditemukan: ['KOREKSI_SAMA (before==after): shàn (shàn)', 'KOREKSI_SAMA (before==after): sī (sī)', 'KOREKSI_SAMA (before==after): wéi (wéi)', 'KOREKSI_SAMA (before==after): bù (bù)', 'KOREKSI_SAMA (before==after): kě (kě)', 'KOREKSI_SAMA (before==after): liàng (liàng)', 'KOREKSI_SAMA (before==after): dé (dé)', 'KOREKSI_SAMA (before==after): fó (fó)', 'KOREKSI_SAMA (before==after): shī (shī)', 'KOREKSI_SAMA (before==after): zǐ (zǐ)', 'KOREKSI_SAMA (before==after): bì (bì)', 'KOREKSI_SAMA (before==after): zhì (zhì)', 'KOREKSI_SAMA (before==after): pǔ (pǔ)', 'KOREKSI_SAMA (before==after): nà (nà)', 'KOREKSI_SAMA (before==after): luó (luó)', 'KOREKSI_SAMA (before==after): yán (yán)', 'KOREKSI_SAMA (before==after): gōng (gōng)', 'KOREKSI_SAMA (before==after): chēng (chēng)', 'KOREKSI_SAMA (before==after): chuàng (chuàng)', 'KOREKSI_SAMA (before==after): biān (biān)']
+[2026-06-22 19:58:38][INFO]   Output: D:\PROJECT-15\OUTPUT\PINYIN_JSON_REPLIT\KATERN 19\448.json | pinyin=80 null=0
+[2026-06-22 19:58:38][INFO] 
+[16/24] 449.png
+[2026-06-22 19:58:41][INFO]   Full image: 200 detections → 63 boxes
+[2026-06-22 19:58:41][INFO]   Jumlah <= 150, split region...
+[2026-06-22 19:58:43][INFO]   Split: 48 atas + 30 bawah → 71 after dedup
+[2026-06-22 19:58:43][INFO]   Rekognition: 71 kotak
+[2026-06-22 19:58:43][INFO]   Qwen qwen3-vl-235b-a22b-instruct (utama)
+[2026-06-22 19:58:45][WARN]   Error: Error code: 403 - {'error': {'message': 'The free tier of the model has been exhausted. If you wish to continue access the model on a paid basis, please disable the "use free tier only" mode in the management console.', 'id': '8e8ab3b3-b227-9983-a0ee-9ca18d26487c', 'type': 'insufficient_quota', 'code': 'insufficient_quota'}}
+[2026-06-22 19:58:45][INFO]   Qwen qwen3-vl-30b-a3b-instruct (cadangan1)
+[2026-06-22 19:58:52][INFO]   Gap 2 box, memulai retry bertarget...
+[2026-06-22 19:58:53][INFO]   Retry region y>=2912 (70%): 34 det → 2 baru
+[2026-06-22 19:58:53][INFO]   Retry berhasil: +2 box baru
+[2026-06-22 19:58:53][INFO]   Merge 1:1 (73)
+[2026-06-22 19:58:53][WARN]   Koreksi nonsensical ditemukan: ['KOREKSI_SAMA (before==after): shèng (shèng)', 'KOREKSI_SAMA (before==after): tiān (tiān)', 'KOREKSI_SAMA (before==after): rì (rì)', 'KOREKSI_SAMA (before==after): yuè (yuè)', 'KOREKSI_SAMA (before==after): guāng (guāng)', 'KOREKSI_SAMA (before==after): dà (dà)', 'KOREKSI_SAMA (before==after): gōng (gōng)', 'KOREKSI_SAMA (before==after): dé (dé)', 'KOREKSI_SAMA (before==after): wú (wú)', 'KOREKSI_SAMA (before==after): liàng (liàng)', 'KOREKSI_SAMA (before==after): bǎo (bǎo)', 'KOREKSI_SAMA (before==after): tóng (tóng)', 'KOREKSI_SAMA (before==after): míng (míng)', 'KOREKSI_SAMA (before==after): yì (yì)', 'KOREKSI_SAMA (before==after): jiě (jiě)', 'KOREKSI_SAMA (before==after): tuō (tuō)', 'KOREKSI_SAMA (before==after): guān (guān)', 'KOREKSI_SAMA (before==after): zhēn (zhēn)', 'KOREKSI_SAMA (before==after): bào (bào)', 'KOREKSI_SAMA (before==after): fǎ (fǎ)', 'KOREKSI_SAMA (before==after): chàng (chàng)', 'KOREKSI_SAMA (before==after): huà (huà)', 'KOREKSI_SAMA (before==after): shàn (shàn)', 'KOREKSI_SAMA (before==after): zhù (zhù)', 'KOREKSI_SAMA (before==after): wáng (wáng)']
+[2026-06-22 19:58:53][INFO]   Output: D:\PROJECT-15\OUTPUT\PINYIN_JSON_REPLIT\KATERN 19\449.json | pinyin=73 null=0
+[2026-06-22 19:58:53][INFO] 
+[17/24] 450.png
+[2026-06-22 19:58:56][INFO]   Full image: 200 detections → 61 boxes
+[2026-06-22 19:58:56][INFO]   Jumlah <= 150, split region...
+[2026-06-22 19:58:59][INFO]   Split: 40 atas + 39 bawah → 71 after dedup
+[2026-06-22 19:58:59][INFO]   Rekognition: 71 kotak
+[2026-06-22 19:58:59][INFO]   Qwen qwen3-vl-235b-a22b-instruct (utama)
+[2026-06-22 19:59:01][WARN]   Error: Error code: 403 - {'error': {'message': 'The free tier of the model has been exhausted. If you wish to continue access the model on a paid basis, please disable the "use free tier only" mode in the management console.', 'id': '1c685e06-6158-9bf1-9947-e1b61522a6df', 'type': 'insufficient_quota', 'code': 'insufficient_quota'}}
+[2026-06-22 19:59:01][INFO]   Qwen qwen3-vl-30b-a3b-instruct (cadangan1)
+[2026-06-22 19:59:12][INFO]   Gap 4 box, memulai retry bertarget...
+[2026-06-22 19:59:12][INFO]   Retry region y>=2912 (70%): 18 det → 0 baru
+[2026-06-22 19:59:13][INFO]   Retry region y>=3328 (80%): 0 det → 0 baru
+[2026-06-22 19:59:14][INFO]   Retry region y>=2496 (60%): 48 det → 1 baru
+[2026-06-22 19:59:14][INFO]   OpenCV: 127 kontur
+[2026-06-22 19:59:14][INFO]   OpenCV fallback region y>=2496: 119 baru
+[2026-06-22 19:59:14][INFO]   Retry berhasil: +120 box baru
+[2026-06-22 19:59:14][WARN]   jumlah kotak (191) > jumlah teks (75)
+[2026-06-22 19:59:14][WARN]   Koreksi nonsensical ditemukan: ['KOREKSI_SAMA (before==after): míng (míng)', 'KOREKSI_SAMA (before==after): fó (fó)', 'KOREKSI_SAMA (before==after): pǔ (pǔ)', 'KOREKSI_SAMA (before==after): xíng (xíng)', 'KOREKSI_SAMA (before==after): wú (wú)', 'KOREKSI_SAMA (before==after): liàng (liàng)', 'KOREKSI_SAMA (before==after): yǎn (yǎn)', 'KOREKSI_SAMA (before==after): shàn (shàn)', 'KOREKSI_SAMA (before==after): hù (hù)', 'KOREKSI_SAMA (before==after): bù (bù)', 'KOREKSI_SAMA (before==after): kě (kě)', 'KOREKSI_SAMA (before==after): xīn (xīn)', 'KOREKSI_SAMA (before==after): zhì (zhì)', 'KOREKSI_SAMA (before==after): yuè (yuè)', 'KOREKSI_SAMA (before==after): huǒ (huǒ)', 'KOREKSI_SAMA (before==after): jù (jù)', 'KOREKSI_SAMA (before==after): huà (huà)', 'KOREKSI_SAMA (before==after): dà (dà)', 'KOREKSI_SAMA (before==after): wēi (wēi)', 'KOREKSI_SAMA (before==after): xìn (xìn)', 'KOREKSI_SAMA (before==after): tiān (tiān)', 'KOREKSI_SAMA (before==after): chēng (chēng)', 'KOREKSI_SAMA (before==after): ài (ài)', 'KOREKSI_SAMA (before==after): jiù (jiù)', 'KOREKSI_SAMA (before==after): guāng (guāng)', 'KOREKSI_SAMA (before==after): kǒng (kǒng)', 'KOREKSI_SAMA (before==after): què (què)', 'KOREKSI_SAMA (before==after): shēng (shēng)']
+[2026-06-22 19:59:14][INFO]   Output: D:\PROJECT-15\OUTPUT\PINYIN_JSON_REPLIT\KATERN 19\450.json | pinyin=75 null=0
+[2026-06-22 19:59:14][INFO] 
+[18/24] 451.png
+[2026-06-22 19:59:17][INFO]   Full image: 199 detections → 62 boxes
+[2026-06-22 19:59:17][INFO]   Jumlah <= 150, split region...
+[2026-06-22 19:59:20][INFO]   Split: 42 atas + 38 bawah → 73 after dedup
+[2026-06-22 19:59:20][INFO]   Rekognition: 73 kotak
+[2026-06-22 19:59:20][INFO]   Qwen qwen3-vl-235b-a22b-instruct (utama)
+[2026-06-22 19:59:22][WARN]   Error: Error code: 403 - {'error': {'message': 'The free tier of the model has been exhausted. If you wish to continue access the model on a paid basis, please disable the "use free tier only" mode in the management console.', 'id': 'e22f8515-5654-9d7b-9eb7-45cda3172032', 'type': 'insufficient_quota', 'code': 'insufficient_quota'}}
+[2026-06-22 19:59:22][INFO]   Qwen qwen3-vl-30b-a3b-instruct (cadangan1)
+[2026-06-22 19:59:28][INFO]   Qwen qwen3-vl-flash (emergency)
+[2026-06-22 19:59:46][INFO]   Qwen qwen3-vl-flash (direct prompt)
+[2026-06-22 19:59:53][INFO]   Gap 10 box, memulai retry bertarget...
+[2026-06-22 19:59:54][INFO]   Retry region y>=2912 (70%): 34 det → 3 baru
+[2026-06-22 19:59:55][INFO]   Retry region y>=3328 (80%): 4 det → 0 baru
+[2026-06-22 19:59:56][INFO]   Retry region y>=2496 (60%): 64 det → 3 baru
+[2026-06-22 19:59:56][INFO]   OpenCV: 157 kontur
+[2026-06-22 19:59:56][INFO]   OpenCV fallback region y>=2496: 149 baru
+[2026-06-22 19:59:56][INFO]   Retry berhasil: +155 box baru
+[2026-06-22 19:59:56][WARN]   jumlah kotak (228) > jumlah teks (83)
+[2026-06-22 19:59:56][INFO]   Output: D:\PROJECT-15\OUTPUT\PINYIN_JSON_REPLIT\KATERN 19\451.json | pinyin=83 null=0
+[2026-06-22 19:59:56][INFO] 
+[19/24] 452.png
+[2026-06-22 19:59:59][INFO]   Full image: 198 detections → 62 boxes
+[2026-06-22 19:59:59][INFO]   Jumlah <= 150, split region...
+[2026-06-22 20:00:02][INFO]   Split: 46 atas + 37 bawah → 76 after dedup
+[2026-06-22 20:00:02][INFO]   Rekognition: 76 kotak
+[2026-06-22 20:00:02][INFO]   Qwen qwen3-vl-235b-a22b-instruct (utama)
+[2026-06-22 20:00:04][WARN]   Error: Error code: 403 - {'error': {'message': 'The free tier of the model has been exhausted. If you wish to continue access the model on a paid basis, please disable the "use free tier only" mode in the management console.', 'id': '07bfd533-a069-9802-8862-ca5243fb7fe8', 'type': 'insufficient_quota', 'code': 'insufficient_quota'}}
+[2026-06-22 20:00:04][INFO]   Qwen qwen3-vl-30b-a3b-instruct (cadangan1)
+[2026-06-22 20:00:12][INFO]   Gap 14 box, memulai retry bertarget...
+[2026-06-22 20:00:14][INFO]   Retry region y>=2912 (70%): 30 det → 2 baru
+[2026-06-22 20:00:14][INFO]   Retry region y>=3328 (80%): 8 det → 0 baru
+[2026-06-22 20:00:15][INFO]   Retry region y>=2496 (60%): 66 det → 4 baru
+[2026-06-22 20:00:15][INFO]   OpenCV: 167 kontur
+[2026-06-22 20:00:15][INFO]   OpenCV fallback region y>=2496: 154 baru
+[2026-06-22 20:00:15][INFO]   Retry berhasil: +160 box baru
+[2026-06-22 20:00:15][WARN]   jumlah kotak (236) > jumlah teks (90)
+[2026-06-22 20:00:15][INFO]   Output: D:\PROJECT-15\OUTPUT\PINYIN_JSON_REPLIT\KATERN 19\452.json | pinyin=90 null=0
+[2026-06-22 20:00:15][INFO] 
+[20/24] 453.png
+[2026-06-22 20:00:18][INFO]   Full image: 198 detections → 60 boxes
+[2026-06-22 20:00:18][INFO]   Jumlah <= 150, split region...
+[2026-06-22 20:00:21][INFO]   Split: 44 atas + 40 bawah → 77 after dedup
+[2026-06-22 20:00:21][INFO]   Rekognition: 77 kotak
+[2026-06-22 20:00:21][INFO]   Qwen qwen3-vl-235b-a22b-instruct (utama)
+[2026-06-22 20:00:24][WARN]   Error: Error code: 403 - {'error': {'message': 'The free tier of the model has been exhausted. If you wish to continue access the model on a paid basis, please disable the "use free tier only" mode in the management console.', 'id': '40dad800-19e7-9d7d-9c90-94aa692202ab', 'type': 'insufficient_quota', 'code': 'insufficient_quota'}}
+[2026-06-22 20:00:24][INFO]   Qwen qwen3-vl-30b-a3b-instruct (cadangan1)
+[2026-06-22 20:00:30][INFO]   Gap 2 box, memulai retry bertarget...
+[2026-06-22 20:00:31][INFO]   Retry region y>=2912 (70%): 41 det → 1 baru
+[2026-06-22 20:00:32][INFO]   Retry region y>=3328 (80%): 13 det → 1 baru
+[2026-06-22 20:00:32][INFO]   Retry berhasil: +2 box baru
+[2026-06-22 20:00:32][INFO]   Merge 1:1 (79)
+[2026-06-22 20:00:32][INFO]   Output: D:\PROJECT-15\OUTPUT\PINYIN_JSON_REPLIT\KATERN 19\453.json | pinyin=79 null=0
+[2026-06-22 20:00:32][INFO] 
+[21/24] 454.png
+[2026-06-22 20:00:34][INFO]   Full image: 140 detections → 53 boxes
+[2026-06-22 20:00:34][INFO]   Jumlah <= 150, split region...
+[2026-06-22 20:00:36][INFO]   Split: 35 atas + 24 bawah → 53 after dedup
+[2026-06-22 20:00:36][INFO]   Rekognition: 53 kotak
+[2026-06-22 20:00:36][INFO]   Qwen qwen3-vl-235b-a22b-instruct (utama)
+[2026-06-22 20:00:38][WARN]   Error: Error code: 403 - {'error': {'message': 'The free tier of the model has been exhausted. If you wish to continue access the model on a paid basis, please disable the "use free tier only" mode in the management console.', 'id': '44409e81-1c21-9896-8ab6-609a0656b554', 'type': 'insufficient_quota', 'code': 'insufficient_quota'}}
+[2026-06-22 20:00:38][INFO]   Qwen qwen3-vl-30b-a3b-instruct (cadangan1)
+[2026-06-22 20:00:43][INFO]   Gap 8 box, memulai retry bertarget...
+[2026-06-22 20:00:44][INFO]   Retry region y>=2912 (70%): 29 det → 1 baru
+[2026-06-22 20:00:45][INFO]   Retry region y>=3328 (80%): 18 det → 0 baru
+[2026-06-22 20:00:46][INFO]   Retry region y>=2496 (60%): 39 det → 3 baru
+[2026-06-22 20:00:46][INFO]   OpenCV: 91 kontur
+[2026-06-22 20:00:46][INFO]   OpenCV fallback region y>=2496: 85 baru
+[2026-06-22 20:00:46][INFO]   Retry berhasil: +89 box baru
+[2026-06-22 20:00:46][WARN]   jumlah kotak (142) > jumlah teks (61)
+[2026-06-22 20:00:46][INFO]   Output: D:\PROJECT-15\OUTPUT\PINYIN_JSON_REPLIT\KATERN 19\454.json | pinyin=61 null=0
+[2026-06-22 20:00:46][INFO] 
+[22/24] 456.png
+[2026-06-22 20:00:48][INFO]   Full image: 200 detections → 61 boxes
+[2026-06-22 20:00:48][INFO]   Jumlah <= 150, split region...
+[2026-06-22 20:00:51][INFO]   Split: 49 atas + 38 bawah → 77 after dedup
+[2026-06-22 20:00:51][INFO]   Rekognition: 77 kotak
+[2026-06-22 20:00:51][INFO]   Qwen qwen3-vl-235b-a22b-instruct (utama)
+[2026-06-22 20:00:54][WARN]   Error: Error code: 403 - {'error': {'message': 'The free tier of the model has been exhausted. If you wish to continue access the model on a paid basis, please disable the "use free tier only" mode in the management console.', 'id': '7b75870c-6a0b-93ca-a9af-431889375055', 'type': 'insufficient_quota', 'code': 'insufficient_quota'}}
+[2026-06-22 20:00:54][INFO]   Qwen qwen3-vl-30b-a3b-instruct (cadangan1)
+[2026-06-22 20:01:01][WARN]   jumlah kotak (77) > jumlah teks (75)
+[2026-06-22 20:01:01][WARN]   Koreksi nonsensical ditemukan: ['KOREKSI_SAMA (before==after): fó (fó)']
+[2026-06-22 20:01:01][INFO]   Output: D:\PROJECT-15\OUTPUT\PINYIN_JSON_REPLIT\KATERN 19\456.json | pinyin=75 null=0
+[2026-06-22 20:01:01][INFO] 
+[23/24] 457.png
+[2026-06-22 20:01:04][INFO]   Full image: 197 detections → 64 boxes
+[2026-06-22 20:01:04][INFO]   Jumlah <= 150, split region...
+[2026-06-22 20:01:07][INFO]   Split: 38 atas + 32 bawah → 65 after dedup
+[2026-06-22 20:01:07][INFO]   Rekognition: 65 kotak
+[2026-06-22 20:01:07][INFO]   Qwen qwen3-vl-235b-a22b-instruct (utama)
+[2026-06-22 20:01:09][WARN]   Error: Error code: 403 - {'error': {'message': 'The free tier of the model has been exhausted. If you wish to continue access the model on a paid basis, please disable the "use free tier only" mode in the management console.', 'id': 'c0a09a7b-0249-9d40-809d-a9f146683fe3', 'type': 'insufficient_quota', 'code': 'insufficient_quota'}}
+[2026-06-22 20:01:09][INFO]   Qwen qwen3-vl-30b-a3b-instruct (cadangan1)
+[2026-06-22 20:01:15][INFO]   Gap 11 box, memulai retry bertarget...
+[2026-06-22 20:01:16][INFO]   Retry region y>=2912 (70%): 34 det → 0 baru
+[2026-06-22 20:01:17][INFO]   Retry region y>=3328 (80%): 16 det → 1 baru
+[2026-06-22 20:01:18][INFO]   Retry region y>=2496 (60%): 53 det → 3 baru
+[2026-06-22 20:01:18][INFO]   OpenCV: 130 kontur
+[2026-06-22 20:01:18][INFO]   OpenCV fallback region y>=2496: 126 baru
+[2026-06-22 20:01:18][INFO]   Retry berhasil: +130 box baru
+[2026-06-22 20:01:18][WARN]   jumlah kotak (195) > jumlah teks (76)
+[2026-06-22 20:01:18][INFO]   Output: D:\PROJECT-15\OUTPUT\PINYIN_JSON_REPLIT\KATERN 19\457.json | pinyin=76 null=0
+[2026-06-22 20:01:18][INFO] 
+[24/24] 458.png
+[2026-06-22 20:01:20][INFO]   Full image: 193 detections → 67 boxes
+[2026-06-22 20:01:20][INFO]   Jumlah <= 150, split region...
+[2026-06-22 20:01:23][INFO]   Split: 41 atas + 33 bawah → 67 after dedup
+[2026-06-22 20:01:23][INFO]   Rekognition: 67 kotak
+[2026-06-22 20:01:23][INFO]   Qwen qwen3-vl-235b-a22b-instruct (utama)
+[2026-06-22 20:01:26][WARN]   Error: Error code: 403 - {'error': {'message': 'The free tier of the model has been exhausted. If you wish to continue access the model on a paid basis, please disable the "use free tier only" mode in the management console.', 'id': 'fdbb8753-a709-9698-b061-e74f50988a7e', 'type': 'insufficient_quota', 'code': 'insufficient_quota'}}
+[2026-06-22 20:01:26][INFO]   Qwen qwen3-vl-30b-a3b-instruct (cadangan1)
+[2026-06-22 20:01:32][INFO]   Gap 11 box, memulai retry bertarget...
+[2026-06-22 20:01:33][INFO]   Retry region y>=2993 (70%): 32 det → 1 baru
+[2026-06-22 20:01:33][INFO]   Retry region y>=3420 (80%): 0 det → 0 baru
+[2026-06-22 20:01:34][INFO]   Retry region y>=2565 (60%): 52 det → 4 baru
+[2026-06-22 20:01:34][INFO]   OpenCV: 146 kontur
+[2026-06-22 20:01:34][INFO]   OpenCV fallback region y>=2565: 134 baru
+[2026-06-22 20:01:34][INFO]   Retry berhasil: +139 box baru
+[2026-06-22 20:01:34][WARN]   jumlah kotak (206) > jumlah teks (78)
+[2026-06-22 20:01:34][INFO]   Output: D:\PROJECT-15\OUTPUT\PINYIN_JSON_REPLIT\KATERN 19\458.json | pinyin=78 null=0
+[2026-06-22 20:01:34][INFO] 
+[KATERN 19] Selesai: 24 OK, 0 skip, 0 gagal
+[2026-06-22 20:01:34][INFO] JSON: D:\PROJECT-15\OUTPUT\PINYIN_JSON_REPLIT\KATERN 19
+[2026-06-29 01:17:04][INFO] Katern 'KATERN 19': 24 halaman
+[2026-06-29 01:17:04][INFO] AWS Rekognition OK
+[2026-06-29 01:17:05][INFO] [1/24] SKIP: 000.png
+[2026-06-29 01:17:05][INFO] [2/24] SKIP: 001.png
+[2026-06-29 01:17:05][INFO] [3/24] SKIP: 435.png
+[2026-06-29 01:17:05][INFO] [4/24] SKIP: 436.png
+[2026-06-29 01:17:05][INFO] [5/24] SKIP: 438.png
+[2026-06-29 01:17:05][INFO] [6/24] SKIP: 439.png
+[2026-06-29 01:17:05][INFO] [7/24] SKIP: 440.png
+[2026-06-29 01:17:05][INFO] [8/24] SKIP: 441.png
+[2026-06-29 01:17:05][INFO] [9/24] SKIP: 442.png
+[2026-06-29 01:17:05][INFO] [10/24] SKIP: 443.png
+[2026-06-29 01:17:05][INFO] [11/24] SKIP: 444.png
+[2026-06-29 01:17:05][INFO] [12/24] SKIP: 445.png
+[2026-06-29 01:17:05][INFO] [13/24] SKIP: 446.png
+[2026-06-29 01:17:05][INFO] [14/24] SKIP: 447.png
+[2026-06-29 01:17:05][INFO] [15/24] SKIP: 448.png
+[2026-06-29 01:17:05][INFO] [16/24] SKIP: 449.png
+[2026-06-29 01:17:05][INFO] [17/24] SKIP: 450.png
+[2026-06-29 01:17:05][INFO] [18/24] SKIP: 451.png
+[2026-06-29 01:17:05][INFO] [19/24] SKIP: 452.png
+[2026-06-29 01:17:05][INFO] [20/24] SKIP: 453.png
+[2026-06-29 01:17:05][INFO] [21/24] SKIP: 454.png
+[2026-06-29 01:17:05][INFO] [22/24] SKIP: 456.png
+[2026-06-29 01:17:05][INFO] [23/24] SKIP: 457.png
+[2026-06-29 01:17:05][INFO] [24/24] SKIP: 458.png
+[2026-06-29 01:17:05][INFO] 
+[KATERN 19] Selesai: 0 OK, 24 skip, 0 gagal
+[2026-06-29 01:17:05][INFO] JSON: D:\PROJECT-15\OUTPUT\PINYIN_JSON_REPLIT\KATERN 19
+[2026-06-29 02:11:30][INFO] Katern 'KATERN 19': 24 halaman
+[2026-06-29 02:11:31][INFO] AWS Rekognition OK
+[2026-06-29 02:11:31][INFO] [1/24] SKIP: 000.png
+[2026-06-29 02:11:31][INFO] [2/24] SKIP: 001.png
+[2026-06-29 02:11:31][INFO] [3/24] SKIP: 435.png
+[2026-06-29 02:11:31][INFO] [4/24] SKIP: 436.png
+[2026-06-29 02:11:31][INFO] [5/24] SKIP: 438.png
+[2026-06-29 02:11:31][INFO] [6/24] SKIP: 439.png
+[2026-06-29 02:11:31][INFO] [7/24] SKIP: 440.png
+[2026-06-29 02:11:31][INFO] [8/24] SKIP: 441.png
+[2026-06-29 02:11:31][INFO] [9/24] SKIP: 442.png
+[2026-06-29 02:11:31][INFO] [10/24] SKIP: 443.png
+[2026-06-29 02:11:31][INFO] [11/24] SKIP: 444.png
+[2026-06-29 02:11:31][INFO] [12/24] SKIP: 445.png
+[2026-06-29 02:11:31][INFO] [13/24] SKIP: 446.png
+[2026-06-29 02:11:31][INFO] [14/24] SKIP: 447.png
+[2026-06-29 02:11:31][INFO] [15/24] SKIP: 448.png
+[2026-06-29 02:11:31][INFO] [16/24] SKIP: 449.png
+[2026-06-29 02:11:31][INFO] [17/24] SKIP: 450.png
+[2026-06-29 02:11:31][INFO] [18/24] SKIP: 451.png
+[2026-06-29 02:11:31][INFO] [19/24] SKIP: 452.png
+[2026-06-29 02:11:31][INFO] [20/24] SKIP: 453.png
+[2026-06-29 02:11:31][INFO] [21/24] SKIP: 454.png
+[2026-06-29 02:11:31][INFO] [22/24] SKIP: 456.png
+[2026-06-29 02:11:31][INFO] [23/24] SKIP: 457.png
+[2026-06-29 02:11:31][INFO] [24/24] SKIP: 458.png
+[2026-06-29 02:11:31][INFO] 
+[KATERN 19] Selesai: 0 OK, 24 skip, 0 gagal
+[2026-06-29 02:11:31][INFO] JSON: D:\PROJECT-15\OUTPUT\PINYIN_JSON_REPLIT\KATERN 19
+[2026-06-29 05:25:36][INFO] Katern 'KATERN 19': 24 halaman
+[2026-06-29 05:25:37][INFO] AWS Rekognition OK
+[2026-06-29 05:25:37][INFO] [1/24] SKIP: 000.png
+[2026-06-29 05:25:37][INFO] [2/24] SKIP: 001.png
+[2026-06-29 05:25:37][INFO] [3/24] SKIP: 435.png
+[2026-06-29 05:25:37][INFO] [4/24] SKIP: 436.png
+[2026-06-29 05:25:37][INFO] [5/24] SKIP: 438.png
+[2026-06-29 05:25:37][INFO] [6/24] SKIP: 439.png
+[2026-06-29 05:25:37][INFO] [7/24] SKIP: 440.png
+[2026-06-29 05:25:37][INFO] [8/24] SKIP: 441.png
+[2026-06-29 05:25:37][INFO] [9/24] SKIP: 442.png
+[2026-06-29 05:25:37][INFO] [10/24] SKIP: 443.png
+[2026-06-29 05:25:37][INFO] [11/24] SKIP: 444.png
+[2026-06-29 05:25:37][INFO] [12/24] SKIP: 445.png
+[2026-06-29 05:25:37][INFO] [13/24] SKIP: 446.png
+[2026-06-29 05:25:37][INFO] [14/24] SKIP: 447.png
+[2026-06-29 05:25:37][INFO] [15/24] SKIP: 448.png
+[2026-06-29 05:25:37][INFO] [16/24] SKIP: 449.png
+[2026-06-29 05:25:37][INFO] [17/24] SKIP: 450.png
+[2026-06-29 05:25:37][INFO] [18/24] SKIP: 451.png
+[2026-06-29 05:25:37][INFO] [19/24] SKIP: 452.png
+[2026-06-29 05:25:37][INFO] [20/24] SKIP: 453.png
+[2026-06-29 05:25:37][INFO] [21/24] SKIP: 454.png
+[2026-06-29 05:25:37][INFO] [22/24] SKIP: 456.png
+[2026-06-29 05:25:37][INFO] [23/24] SKIP: 457.png
+[2026-06-29 05:25:37][INFO] [24/24] SKIP: 458.png
+[2026-06-29 05:25:37][INFO] 
+[KATERN 19] Selesai: 0 OK, 24 skip, 0 gagal
+[2026-06-29 05:25:37][INFO] JSON: D:\PROJECT-15\OUTPUT\PINYIN_JSON_REPLIT\KATERN 19

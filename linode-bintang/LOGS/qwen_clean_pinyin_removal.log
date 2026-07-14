@@ -1,0 +1,66 @@
+[2026-06-30 05:40:04] [QWEN_CLEAN] [INFO] ========================================
+[2026-06-30 05:40:04] [QWEN_CLEAN] [INFO] QWEN CLEAN - PINYIN REMOVAL SCRIPT
+[2026-06-30 05:40:04] [QWEN_CLEAN] [INFO] ========================================
+[2026-06-30 05:40:04] [QWEN_CLEAN] [INFO] ========================================
+[2026-06-30 05:40:04] [QWEN_CLEAN] [INFO] STARTING KATERN: KATERN 6
+[2026-06-30 05:40:04] [QWEN_CLEAN] [INFO] Files to process: 5
+[2026-06-30 05:40:04] [QWEN_CLEAN] [INFO] ========================================
+[2026-06-30 05:40:04] [QWEN_CLEAN] [INFO] Processing: KATERN 6/123.png
+[2026-06-30 05:40:04] [QWEN_CLEAN] [INFO] Image loaded: (3759, 2915, 3)
+[2026-06-30 05:40:05] [QWEN_CLEAN] [INFO] Calling Qwen-VL API for KATERN 6/123.png...
+[2026-06-30 05:40:06] [QWEN_CLEAN] [ERROR] Error in detect_pinyin_with_qwen: HTTPSConnectionPool(host='ws-4ljejcvn8v9wvmny.ap-southeast-1.maas.aliyuncs.com', port=443): Max retries exceeded with url: /compatible-mode/v1/chat/completions (Caused by SSLError(SSLEOFError(8, 'EOF occurred in violation of protocol (_ssl.c:2427)')))
+[2026-06-30 05:40:06] [QWEN_CLEAN] [ERROR] Detection failed - skipping file
+[2026-06-30 05:40:08] [QWEN_CLEAN] [INFO] ========================================
+[2026-06-30 05:40:08] [QWEN_CLEAN] [INFO] Processing: KATERN 6/124.png
+[2026-06-30 05:40:09] [QWEN_CLEAN] [INFO] Image loaded: (3597, 2822, 3)
+[2026-06-30 05:40:09] [QWEN_CLEAN] [INFO] Calling Qwen-VL API for KATERN 6/124.png...
+[2026-06-30 05:40:11] [QWEN_CLEAN] [ERROR] Error in detect_pinyin_with_qwen: HTTPSConnectionPool(host='ws-4ljejcvn8v9wvmny.ap-southeast-1.maas.aliyuncs.com', port=443): Max retries exceeded with url: /compatible-mode/v1/chat/completions (Caused by SSLError(SSLEOFError(8, 'EOF occurred in violation of protocol (_ssl.c:2427)')))
+[2026-06-30 05:40:11] [QWEN_CLEAN] [ERROR] Detection failed - skipping file
+[2026-06-30 05:40:13] [QWEN_CLEAN] [INFO] ========================================
+[2026-06-30 05:40:13] [QWEN_CLEAN] [INFO] Processing: KATERN 6/125.png
+[2026-06-30 05:40:13] [QWEN_CLEAN] [INFO] Image loaded: (3471, 2850, 3)
+[2026-06-30 05:40:13] [QWEN_CLEAN] [INFO] Calling Qwen-VL API for KATERN 6/125.png...
+[2026-06-30 05:40:15] [QWEN_CLEAN] [ERROR] Error in detect_pinyin_with_qwen: HTTPSConnectionPool(host='ws-4ljejcvn8v9wvmny.ap-southeast-1.maas.aliyuncs.com', port=443): Max retries exceeded with url: /compatible-mode/v1/chat/completions (Caused by SSLError(SSLEOFError(8, 'EOF occurred in violation of protocol (_ssl.c:2427)')))
+[2026-06-30 05:40:15] [QWEN_CLEAN] [ERROR] Detection failed - skipping file
+[2026-06-30 05:40:17] [QWEN_CLEAN] [INFO] ========================================
+[2026-06-30 05:40:17] [QWEN_CLEAN] [INFO] Processing: KATERN 6/126.png
+[2026-06-30 05:40:18] [QWEN_CLEAN] [INFO] Image loaded: (3858, 2820, 3)
+[2026-06-30 05:40:18] [QWEN_CLEAN] [INFO] Calling Qwen-VL API for KATERN 6/126.png...
+[2026-06-30 05:40:20] [QWEN_CLEAN] [ERROR] Error in detect_pinyin_with_qwen: HTTPSConnectionPool(host='ws-4ljejcvn8v9wvmny.ap-southeast-1.maas.aliyuncs.com', port=443): Max retries exceeded with url: /compatible-mode/v1/chat/completions (Caused by SSLError(SSLEOFError(8, 'EOF occurred in violation of protocol (_ssl.c:2427)')))
+[2026-06-30 05:40:20] [QWEN_CLEAN] [ERROR] Detection failed - skipping file
+[2026-06-30 05:40:22] [QWEN_CLEAN] [INFO] ========================================
+[2026-06-30 05:40:22] [QWEN_CLEAN] [INFO] Processing: KATERN 6/127.png
+[2026-06-30 05:40:22] [QWEN_CLEAN] [INFO] Image loaded: (4016, 2893, 3)
+[2026-06-30 05:40:22] [QWEN_CLEAN] [INFO] Calling Qwen-VL API for KATERN 6/127.png...
+[2026-06-30 05:40:24] [QWEN_CLEAN] [ERROR] Error in detect_pinyin_with_qwen: HTTPSConnectionPool(host='ws-4ljejcvn8v9wvmny.ap-southeast-1.maas.aliyuncs.com', port=443): Max retries exceeded with url: /compatible-mode/v1/chat/completions (Caused by SSLError(SSLEOFError(8, 'EOF occurred in violation of protocol (_ssl.c:2427)')))
+[2026-06-30 05:40:24] [QWEN_CLEAN] [ERROR] Detection failed - skipping file
+[2026-06-30 05:40:24] [QWEN_CLEAN] [INFO] ========================================
+[2026-06-30 05:40:24] [QWEN_CLEAN] [INFO] KATERN COMPLETE: KATERN 6
+[2026-06-30 05:40:24] [QWEN_CLEAN] [INFO] Results: 0 success, 5 failed
+[2026-06-30 05:40:24] [QWEN_CLEAN] [INFO] ========================================
+[2026-06-30 05:40:24] [QWEN_CLEAN] [INFO] ========================================
+[2026-06-30 05:40:24] [QWEN_CLEAN] [INFO] SCRIPT COMPLETE
+[2026-06-30 05:40:24] [QWEN_CLEAN] [INFO] Total: 0 success, 5 failed
+[2026-06-30 05:40:24] [QWEN_CLEAN] [INFO] ========================================
+[2026-06-30 05:40:43] [QWEN_CLEAN] [INFO] ========================================
+[2026-06-30 05:40:43] [QWEN_CLEAN] [INFO] QWEN CLEAN - PINYIN REMOVAL SCRIPT
+[2026-06-30 05:40:43] [QWEN_CLEAN] [INFO] ========================================
+[2026-06-30 05:40:43] [QWEN_CLEAN] [INFO] ========================================
+[2026-06-30 05:40:43] [QWEN_CLEAN] [INFO] STARTING KATERN: KATERN 6
+[2026-06-30 05:40:43] [QWEN_CLEAN] [INFO] Files to process: 5
+[2026-06-30 05:40:43] [QWEN_CLEAN] [INFO] ========================================
+[2026-06-30 05:40:43] [QWEN_CLEAN] [INFO] Processing: KATERN 6/123.png
+[2026-06-30 05:40:43] [QWEN_CLEAN] [INFO] Image loaded: (3759, 2915, 3)
+[2026-06-30 05:40:44] [QWEN_CLEAN] [INFO] Calling Qwen-VL API for KATERN 6/123.png...
+[2026-06-30 05:40:50] [QWEN_CLEAN] [ERROR] API error: 401 - {"error":{"message":"Incorrect API key provided. For details, see: https://help.aliyun.com/zh/model-studio/error-code#apikey-error","type":"invalid_request_error","param":null,"code":"invalid_api_key"},"request_id":"aa623adc-735d-9b2d-86e9-8777f400ef6a"}
+[2026-06-30 05:40:50] [QWEN_CLEAN] [ERROR] Detection failed - skipping file
+[2026-06-30 05:40:52] [QWEN_CLEAN] [INFO] ========================================
+[2026-06-30 05:40:52] [QWEN_CLEAN] [INFO] Processing: KATERN 6/124.png
+[2026-06-30 05:40:52] [QWEN_CLEAN] [INFO] Image loaded: (3597, 2822, 3)
+[2026-06-30 05:40:53] [QWEN_CLEAN] [INFO] Calling Qwen-VL API for KATERN 6/124.png...
+[2026-06-30 05:40:59] [QWEN_CLEAN] [ERROR] API error: 401 - {"error":{"message":"Incorrect API key provided. For details, see: https://help.aliyun.com/zh/model-studio/error-code#apikey-error","type":"invalid_request_error","param":null,"code":"invalid_api_key"},"request_id":"e2991ce4-bdb8-922f-8df8-84c4c2b02955"}
+[2026-06-30 05:40:59] [QWEN_CLEAN] [ERROR] Detection failed - skipping file
+[2026-06-30 05:41:01] [QWEN_CLEAN] [INFO] ========================================
+[2026-06-30 05:41:01] [QWEN_CLEAN] [INFO] Processing: KATERN 6/125.png
+[2026-06-30 05:41:02] [QWEN_CLEAN] [INFO] Image loaded: (3471, 2850, 3)
+[2026-06-30 05:41:02] [QWEN_CLEAN] [INFO] Calling Qwen-VL API for KATERN 6/125.png...

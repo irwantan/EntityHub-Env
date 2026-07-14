@@ -1,0 +1,29 @@
+Load gambar...
+Ukuran: (3232, 2212)
+Load RecognitionPredictor...
+Jalankan OCR full-page...
+Traceback (most recent call last):
+  File "/root/PROJECT-15/test_surya2.py", line 19, in <module>
+    results = predictor([image], full_page=True)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/PROJECT-15/venv/lib/python3.12/site-packages/surya/recognition/__init__.py", line 162, in __call__
+    return self._full_page_ocr(images, fallback_layout=layout_results)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/PROJECT-15/venv/lib/python3.12/site-packages/surya/recognition/__init__.py", line 283, in _full_page_ocr
+    outputs = manager.generate(batch)
+              ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/PROJECT-15/venv/lib/python3.12/site-packages/surya/inference/__init__.py", line 102, in generate
+    return self.backend.generate(batch)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/PROJECT-15/venv/lib/python3.12/site-packages/surya/inference/backends/llamacpp.py", line 199, in generate
+    self.start()
+  File "/root/PROJECT-15/venv/lib/python3.12/site-packages/surya/inference/backends/llamacpp.py", line 100, in start
+    binary = _resolve_llama_server_binary()
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/PROJECT-15/venv/lib/python3.12/site-packages/surya/inference/backends/llamacpp.py", line 40, in _resolve_llama_server_binary
+    raise SpawnError(
+surya.inference.backends.spawn.SpawnError: llama-server binary not found. Install with:
+  macOS:  brew install llama.cpp
+  Linux:  brew install llama.cpp  OR download from
+          https://github.com/ggml-org/llama.cpp/releases
+Or set LLAMA_CPP_BINARY in your env to the binary path.

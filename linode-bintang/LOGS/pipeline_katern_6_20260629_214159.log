@@ -1,0 +1,159 @@
+[21:41:59][INFO]   24 halaman ditemukan
+[21:41:59][INFO]   [S1] 123.png: OK: 203 kontur hanzi, black_ratio=0.088
+[21:41:59][INFO]   OCR: 123.png
+[21:42:03][INFO]     → 79 deteksi
+[21:42:03][INFO]   [S3] pinyin=60 fix=21 check=0
+[21:42:04][INFO]   [S4] masked 60 box pinyin
+[21:42:04][INFO]   [S5] OK: loss=0.8% (125→124 kontur)
+[21:42:05][INFO]   [S1] 124.png: OK: 212 kontur hanzi, black_ratio=0.095
+[21:42:05][INFO]   OCR: 124.png
+[21:42:07][INFO]     → 82 deteksi
+[21:42:07][INFO]   [S3] pinyin=67 fix=32 check=0
+[21:42:09][INFO]   [S4] masked 67 box pinyin
+[21:42:09][INFO]   [S5] OK: loss=3.4% (134→125 kontur)
+[21:42:09][INFO]   [S1] 125.png: OK: 164 kontur hanzi, black_ratio=0.078
+[21:42:09][INFO]   OCR: 125.png
+[21:42:12][INFO]     → 74 deteksi
+[21:42:12][INFO]     Qwen koreksi 3 kata needs_check: ['bi', '.xiang', 'zhan']
+[21:42:17][INFO]   [S3] pinyin=59 fix=16 check=0
+[21:42:18][INFO]   [S4] masked 59 box pinyin
+[21:42:19][INFO]   [S5] OK: loss=0.6% (112→112 kontur)
+[21:42:19][INFO]   [S1] 126.png: OK: 199 kontur hanzi, black_ratio=0.079
+[21:42:19][INFO]   OCR: 126.png
+[21:42:21][INFO]     → 87 deteksi
+[21:42:21][INFO]     Qwen koreksi 4 kata needs_check: ['zhuang', 'zhuang', 'zhuang', 'zhuang']
+[21:42:23][INFO]   [S3] pinyin=68 fix=29 check=0
+[21:42:24][INFO]   [S4] masked 68 box pinyin
+[21:42:24][INFO]   [S5] OK: loss=0.6% (127→127 kontur)
+[21:42:25][INFO]   [S1] 127.png: OK: 266 kontur hanzi, black_ratio=0.096
+[21:42:25][INFO]   OCR: 127.png
+[21:42:28][INFO]     → 89 deteksi
+[21:42:28][INFO]     Qwen koreksi 2 kata needs_check: ['gdu', 'fG']
+[21:42:29][INFO]   [S3] pinyin=62 fix=41 check=0
+[21:42:30][INFO]   [S4] masked 62 box pinyin
+[21:42:31][INFO]   [S5] OK: loss=1.5% (148→143 kontur)
+[21:42:31][INFO]   [S1] 128.png: OK: 222 kontur hanzi, black_ratio=0.086
+[21:42:32][INFO]   OCR: 128.png
+[21:42:34][INFO]     → 98 deteksi
+[21:42:34][INFO]     Qwen koreksi 5 kata needs_check: ['qi', 'tong', 'tong', 'tong', 'zhung']
+[21:42:36][INFO]   [S3] pinyin=69 fix=27 check=0
+[21:42:37][INFO]   [S4] masked 69 box pinyin
+[21:42:37][INFO]   [S5] OK: loss=4.2% (139→127 kontur)
+[21:42:38][INFO]   [S1] 129.png: OK: 236 kontur hanzi, black_ratio=0.096
+[21:42:38][INFO]   OCR: 129.png
+[21:42:45][INFO]     → 87 deteksi
+[21:42:45][INFO]     Qwen koreksi 9 kata needs_check: ['hai', '.xY', 'zhan', 'tong', 'xio', 'you', 'tong', 'huan', 'XY']
+[21:42:47][INFO]   [S3] pinyin=73 fix=28 check=0
+[21:42:48][INFO]   [S4] masked 73 box pinyin
+[21:42:48][INFO]   [S5] OK: loss=3.9% (152→139 kontur)
+[21:42:49][INFO]   [S1] 130.png: OK: 203 kontur hanzi, black_ratio=0.080
+[21:42:49][INFO]   OCR: 130.png
+[21:42:52][INFO]     → 70 deteksi
+[21:42:52][INFO]     Qwen koreksi 9 kata needs_check: ['yr', 'kai.', 'jia', 'yuan', 'bai', 'ding', 'ia', 'shng', 'yuan']
+[21:42:53][INFO]   [S3] pinyin=51 fix=26 check=0
+[21:42:54][INFO]   [S4] masked 51 box pinyin
+[21:42:55][INFO]   [S5] OK: loss=2.5% (131→129 kontur)
+[21:42:55][INFO]   [S1] 131.png: OK: 19 kontur hanzi, black_ratio=0.088
+[21:42:55][INFO]   OCR: 131.png
+[21:42:56][INFO]     → 8 deteksi
+[21:42:56][INFO]   [S3] pinyin=6 fix=0 check=0
+[21:42:56][INFO]   [S4] masked 6 box pinyin
+[21:42:56][INFO]   [S5] OK: loss=3.6% (13→12 kontur)
+[21:42:56][INFO]   [S1] 132.png: OK: 50 kontur hanzi, black_ratio=0.153
+[21:42:56][INFO]   OCR: 132.png
+[21:42:58][INFO]     → 2 deteksi
+[21:42:58][INFO]   [S3] pinyin=0 fix=0 check=0
+[21:42:59][INFO]   [S4] masked 0 box pinyin
+[21:43:00][INFO]   [S5] OK: loss=0.0% (47→47 kontur)
+[21:43:00][INFO]   [S1] 133.png: OK: 221 kontur hanzi, black_ratio=0.099
+[21:43:00][INFO]   OCR: 133.png
+[21:43:03][INFO]     → 70 deteksi
+[21:43:03][INFO]     Qwen koreksi 2 kata needs_check: ['zhi', 'gdu']
+[21:43:04][INFO]   [S3] pinyin=49 fix=19 check=0
+[21:43:05][INFO]   [S4] masked 49 box pinyin
+[21:43:06][INFO]   [S5] OK: loss=2.1% (143→135 kontur)
+[21:43:06][INFO]   [S1] 134.png: OK: 209 kontur hanzi, black_ratio=0.090
+[21:43:06][INFO]   OCR: 134.png
+[21:43:09][INFO]     → 76 deteksi
+[21:43:09][INFO]     Qwen koreksi 5 kata needs_check: ['bi', 'shuδ', 'zhi', '.hai', '.xi']
+[21:43:11][INFO]   [S3] pinyin=58 fix=26 check=0
+[21:43:12][INFO]   [S4] masked 58 box pinyin
+[21:43:12][INFO]   [S5] OK: loss=1.6% (126→123 kontur)
+[21:43:13][INFO]   [S1] 135.png: OK: 175 kontur hanzi, black_ratio=0.085
+[21:43:13][INFO]   OCR: 135.png
+[21:43:15][INFO]     → 71 deteksi
+[21:43:15][INFO]     Qwen koreksi 2 kata needs_check: ['deng', 'zai']
+[21:43:16][INFO]   [S3] pinyin=57 fix=16 check=0
+[21:43:17][INFO]   [S4] masked 57 box pinyin
+[21:43:17][INFO]   [S5] OK: loss=1.4% (113→111 kontur)
+[21:43:18][INFO]   [S1] 136.png: OK: 267 kontur hanzi, black_ratio=0.107
+[21:43:18][INFO]   OCR: 136.png
+[21:43:21][INFO]     → 85 deteksi
+[21:43:21][INFO]     Qwen koreksi 6 kata needs_check: ['ti', '.kuai', 'lai', 'yGn', '.xi', 'you']
+[21:43:22][INFO]   [S3] pinyin=67 fix=33 check=0
+[21:43:23][INFO]   [S4] masked 67 box pinyin
+[21:43:24][INFO]   [S5] OK: loss=1.4% (140→136 kontur)
+[21:43:24][INFO]   [S1] 137.png: OK: 219 kontur hanzi, black_ratio=0.089
+[21:43:24][INFO]   OCR: 137.png
+[21:43:27][INFO]     → 80 deteksi
+[21:43:27][INFO]     Qwen koreksi 3 kata needs_check: ['zang', 'shi', 'zang']
+[21:43:28][INFO]   [S3] pinyin=64 fix=26 check=0
+[21:43:29][INFO]   [S4] masked 64 box pinyin
+[21:43:30][INFO]   [S5] OK: loss=2.8% (123→115 kontur)
+[21:43:30][INFO]   [S1] 138.png: OK: 209 kontur hanzi, black_ratio=0.094
+[21:43:30][INFO]   OCR: 138.png
+[21:43:33][INFO]     → 79 deteksi
+[21:43:33][INFO]     Qwen koreksi 9 kata needs_check: ['chuang', 'chuang', 'chuang', 'liG', 'gdu', 'chuang', 'zai', 'chuang', 'ji']
+[21:43:34][INFO]   [S3] pinyin=58 fix=32 check=0
+[21:43:36][INFO]   [S4] masked 58 box pinyin
+[21:43:37][ERROR]   [S5] !! FAILSAFE ERROR: ERROR: loss=6.3% (147→130 kontur)
+[21:43:37][INFO]   [S1] 139.png: OK: 226 kontur hanzi, black_ratio=0.097
+[21:43:37][INFO]   OCR: 139.png
+[21:43:40][INFO]     → 100 deteksi
+[21:43:40][INFO]     Qwen koreksi 2 kata needs_check: ['gdu', 'ri']
+[21:43:41][INFO]   [S3] pinyin=85 fix=28 check=0
+[21:43:43][INFO]   [S4] masked 85 box pinyin
+[21:43:43][INFO]   [S5] OK: loss=1.7% (132→130 kontur)
+[21:43:43][INFO]   [S1] 140.png: OK: 225 kontur hanzi, black_ratio=0.088
+[21:43:44][INFO]   OCR: 140.png
+[21:43:46][INFO]     → 84 deteksi
+[21:43:46][INFO]     Qwen koreksi 11 kata needs_check: ['shuang', 'zhQ', 'ong', 'wei', 'rG', 'yuan', 'yuan', 'zhng', 'yuan', 'yuan', 'zhuang']
+[21:43:48][INFO]   [S3] pinyin=65 fix=31 check=0
+[21:43:50][INFO]   [S4] masked 65 box pinyin
+[21:43:50][INFO]   [S5] OK: loss=1.7% (131→126 kontur)
+[21:43:51][INFO]   [S1] 141.png: OK: 109 kontur hanzi, black_ratio=0.179
+[21:43:51][INFO]   OCR: 141.png
+[21:43:53][INFO]     → 19 deteksi
+[21:43:53][INFO]   [S3] pinyin=7 fix=1 check=0
+[21:43:55][INFO]   [S4] masked 7 box pinyin
+[21:43:55][INFO]   [S5] OK: loss=0.2% (58→56 kontur)
+[21:43:56][INFO]   [S1] 142.png: OK: 268 kontur hanzi, black_ratio=0.103
+[21:43:56][INFO]   OCR: 142.png
+[21:43:59][INFO]     → 101 deteksi
+[21:43:59][INFO]     Qwen koreksi 4 kata needs_check: ['wei', 'huan', 'zhuang', 'wei']
+[21:44:00][INFO]   [S3] pinyin=84 fix=37 check=0
+[21:44:02][INFO]   [S4] masked 84 box pinyin
+[21:44:03][INFO]   [S5] OK: loss=2.7% (149→140 kontur)
+[21:44:03][INFO]   [S1] 143.png: OK: 241 kontur hanzi, black_ratio=0.097
+[21:44:04][INFO]   OCR: 143.png
+[21:44:06][INFO]     → 102 deteksi
+[21:44:06][INFO]     Qwen koreksi 3 kata needs_check: ['gu', 'wei', 'yun']
+[21:44:08][INFO]   [S3] pinyin=80 fix=42 check=0
+[21:44:09][INFO]   [S4] masked 80 box pinyin
+[21:44:10][INFO]   [S5] OK: loss=0.8% (155→156 kontur)
+[21:44:10][INFO]   [S1] 144.png: OK: 254 kontur hanzi, black_ratio=0.100
+[21:44:10][INFO]   OCR: 144.png
+[21:44:13][INFO]     → 94 deteksi
+[21:44:13][INFO]     Qwen koreksi 1 kata needs_check: ['ZY']
+[21:44:15][INFO]   [S3] pinyin=73 fix=43 check=0
+[21:44:16][INFO]   [S4] masked 73 box pinyin
+[21:44:17][INFO]   [S5] OK: loss=2.4% (158→150 kontur)
+[21:44:17][INFO]   [S1] 145.png: OK: 251 kontur hanzi, black_ratio=0.092
+[21:44:17][INFO]   OCR: 145.png
+[21:44:20][INFO]     → 80 deteksi
+[21:44:20][INFO]     Qwen koreksi 2 kata needs_check: ['ZY', 'bi']
+[21:44:22][INFO]   [S3] pinyin=64 fix=22 check=0
+[21:44:23][INFO]   [S4] masked 64 box pinyin
+[21:44:23][INFO]   [S5] OK: loss=2.4% (162→156 kontur)
+[21:44:23][INFO]   [S1] 146.png: OK: 208 kontur hanzi, black_ratio=0.087
+[21:44:24][INFO]   OCR: 146.png

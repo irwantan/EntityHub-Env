@@ -1,0 +1,20 @@
+[21:27:16][INFO]   24 halaman ditemukan
+[21:27:16][INFO]   [S1] 123.png: OK: 203 kontur hanzi, black_ratio=0.088
+[21:27:17][INFO]   OCR: 123.png
+[21:27:19][INFO]     → 79 deteksi
+[21:27:19][INFO]   [S3] pinyin=60 fix=21 check=0
+[21:27:20][INFO]   [S4] masked 60 box pinyin
+[21:27:21][INFO]   [S5] OK: loss=0.8% (125→124 kontur)
+[21:27:21][INFO]   [S1] 124.png: OK: 212 kontur hanzi, black_ratio=0.095
+[21:27:21][INFO]   OCR: 124.png
+[21:27:24][INFO]     → 82 deteksi
+[21:27:24][INFO]   [S3] pinyin=67 fix=32 check=0
+[21:27:25][INFO]   [S4] masked 67 box pinyin
+[21:27:26][INFO]   [S5] OK: loss=3.4% (134→125 kontur)
+[21:27:26][INFO]   [S1] 125.png: OK: 164 kontur hanzi, black_ratio=0.078
+[21:27:26][INFO]   OCR: 125.png
+[21:27:28][INFO]     → 74 deteksi
+[21:27:28][INFO]     Qwen koreksi 3 kata needs_check: ['bi', '.xiang', 'zhan']
+[21:27:34][WARN]   Qwen error: Error code: 401 - {'error': {'message': 'Incorrect API key provided. For details, see: https://help.aliyun.com/zh/model-studio/error-code#apikey-error', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}, 'request_id': 'a3720427-f219-98f6-8d3a-8bb3164972d6'}
+[21:27:34][INFO]   [S3] pinyin=59 fix=13 check=3
+[21:27:35][INFO]   [S4] masked 59 box pinyin

@@ -1,0 +1,38 @@
+# Python virtual environment
+venv/
+
+# Folder data besar (simpan di server, bukan git)
+OUTPUT/
+ORIGINAL/
+IRWAN/INPUT/
+IRWAN/OUTPUT/
+LOGS/*.rar
+
+# Binary & media files
+*.png
+*.jpg
+*.jpeg
+*.tiff
+*.bmp
+*.pdf
+*.rar
+*.zip
+*.tar.gz
+*.so
+*.bin
+*.a
+*.ttf
+*.TTF
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# OS & editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp

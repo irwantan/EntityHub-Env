@@ -1,0 +1,5 @@
+
+[2026-06-22 14:21:42] collect_qc_reports.py
+  Disalin : 23 file
+  Skip    : 0
+  Error   : 0

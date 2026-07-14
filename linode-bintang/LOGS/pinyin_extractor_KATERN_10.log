@@ -1,0 +1,1209 @@
+[2026-06-22 15:39:24][INFO] [KATERN 10] 24 gambar akan diproses
+[2026-06-22 15:39:24][INFO]   SUMBER: D:\PROJECT-15\OUTPUT\DESKEW\KATERN 10  ← Rekognition + Qwen baca dari sini
+[2026-06-22 15:39:24][INFO]   JSON  : D:\PROJECT-15\OUTPUT\PINYIN_JSON\KATERN 10
+[2026-06-22 15:39:24][INFO]   Mode  : Rekognition + Qwen-VL
+[2026-06-22 15:39:25][INFO]   AWS Rekognition client OK
+[2026-06-22 15:39:27][INFO]   Qwen base URL: https://ws-ti8up1s96zt8mvq6.ap-southeast-1.maas.aliyuncs.com/compatible-mode/v1
+[2026-06-22 15:39:28][INFO]   Qwen-VL client OK (model: qwen3-vl-30b-a3b-instruct)
+[2026-06-22 15:39:28][INFO] 
+  [1/24] 000.png...
+[2026-06-22 15:39:28][INFO]   Split: ATAS 0–2340px | BAWAH 2017–4035px
+[2026-06-22 15:39:31][INFO]     [TOP] 4 raw → 0 pinyin
+[2026-06-22 15:39:32][INFO]     [BOT] 2 raw → 0 pinyin
+[2026-06-22 15:39:32][INFO]   Gabungan: 0 atas + 0 bawah → 0 setelah dedup → 0 sorted
+[2026-06-22 15:39:47][INFO]   Qwen-VL (qwen3-vl-30b-a3b-instruct): 75 raw → 75 valid
+[2026-06-22 15:39:47][INFO]   Merge: 0 Rekognition + 75 Qwen-VL
+[2026-06-22 15:39:47][INFO]   Merge by text match: 0/0 cocok (jumlah berbeda: R=0 Q=75)
+[2026-06-22 15:39:47][INFO]     OK: 0 rekog | 75 qwen | 0 final | model=hybrid
+[2026-06-22 15:39:47][INFO] 
+  [2/24] 219.png...
+[2026-06-22 15:39:47][INFO]   Split: ATAS 0–2347px | BAWAH 2024–4048px
+[2026-06-22 15:39:50][INFO]     [TOP] 140 raw → 69 pinyin
+[2026-06-22 15:39:53][INFO]     [BOT] 119 raw → 56 pinyin
+[2026-06-22 15:39:53][INFO]   Gabungan: 69 atas + 56 bawah → 116 setelah dedup → 116 sorted
+[2026-06-22 15:40:02][INFO]   Qwen-VL (qwen3-vl-30b-a3b-instruct): 100 raw → 97 valid
+[2026-06-22 15:40:02][INFO]   Merge: 116 Rekognition + 97 Qwen-VL
+[2026-06-22 15:40:02][INFO]   Merge by text match: 61/116 cocok (jumlah berbeda: R=116 Q=97)
+[2026-06-22 15:40:02][INFO]     OK: 116 rekog | 97 qwen | 116 final | model=hybrid
+[2026-06-22 15:40:02][INFO] 
+  [3/24] 220.png...
+[2026-06-22 15:40:02][INFO]   Split: ATAS 0–2387px | BAWAH 2058–4116px
+[2026-06-22 15:40:06][INFO]     [TOP] 131 raw → 65 pinyin
+[2026-06-22 15:40:08][INFO]     [BOT] 90 raw → 41 pinyin
+[2026-06-22 15:40:08][INFO]   Gabungan: 65 atas + 41 bawah → 101 setelah dedup → 101 sorted
+[2026-06-22 15:40:15][INFO]   Qwen-VL (qwen3-vl-30b-a3b-instruct): 107 raw → 104 valid
+[2026-06-22 15:40:15][INFO]   Merge: 101 Rekognition + 104 Qwen-VL
+[2026-06-22 15:40:15][INFO]   Merge by text match: 55/101 cocok (jumlah berbeda: R=101 Q=104)
+[2026-06-22 15:40:15][INFO]     OK: 101 rekog | 104 qwen | 101 final | model=hybrid
+[2026-06-22 15:40:15][INFO] 
+  [4/24] 221.png...
+[2026-06-22 15:40:15][INFO]   Split: ATAS 0–2331px | BAWAH 2010–4020px
+[2026-06-22 15:40:18][INFO]     [TOP] 134 raw → 61 pinyin
+[2026-06-22 15:40:20][INFO]     [BOT] 84 raw → 40 pinyin
+[2026-06-22 15:40:20][INFO]   Gabungan: 61 atas + 40 bawah → 96 setelah dedup → 96 sorted
+[2026-06-22 15:40:29][INFO]   Qwen-VL (qwen3-vl-30b-a3b-instruct): 104 raw → 101 valid
+[2026-06-22 15:40:29][INFO]   Merge: 96 Rekognition + 101 Qwen-VL
+[2026-06-22 15:40:29][INFO]   Merge by text match: 57/96 cocok (jumlah berbeda: R=96 Q=101)
+[2026-06-22 15:40:29][INFO]     OK: 96 rekog | 101 qwen | 96 final | model=hybrid
+[2026-06-22 15:40:29][INFO] 
+  [5/24] 222.png...
+[2026-06-22 15:40:30][INFO]   Split: ATAS 0–2323px | BAWAH 2003–4006px
+[2026-06-22 15:40:32][INFO]     [TOP] 99 raw → 44 pinyin
+[2026-06-22 15:40:34][INFO]     [BOT] 66 raw → 32 pinyin
+[2026-06-22 15:40:34][INFO]   Gabungan: 44 atas + 32 bawah → 70 setelah dedup → 70 sorted
+[2026-06-22 15:40:42][INFO]   Qwen-VL (qwen3-vl-30b-a3b-instruct): 80 raw → 79 valid
+[2026-06-22 15:40:42][INFO]   Merge: 70 Rekognition + 79 Qwen-VL
+[2026-06-22 15:40:42][INFO]   Merge by text match: 35/70 cocok (jumlah berbeda: R=70 Q=79)
+[2026-06-22 15:40:42][INFO]     OK: 70 rekog | 79 qwen | 70 final | model=hybrid
+[2026-06-22 15:40:42][INFO] 
+  [6/24] 224.png...
+[2026-06-22 15:40:42][INFO]   Split: ATAS 0–2364px | BAWAH 2038–4076px
+[2026-06-22 15:40:46][INFO]     [TOP] 144 raw → 70 pinyin
+[2026-06-22 15:40:50][INFO]     [BOT] 118 raw → 56 pinyin
+[2026-06-22 15:40:50][INFO]   Gabungan: 70 atas + 56 bawah → 112 setelah dedup → 112 sorted
+[2026-06-22 15:41:01][INFO]   Qwen-VL (qwen3-vl-30b-a3b-instruct): 129 raw → 125 valid
+[2026-06-22 15:41:01][INFO]   Merge: 112 Rekognition + 125 Qwen-VL
+[2026-06-22 15:41:01][INFO]   Merge by text match: 63/112 cocok (jumlah berbeda: R=112 Q=125)
+[2026-06-22 15:41:01][INFO]     OK: 112 rekog | 125 qwen | 112 final | model=hybrid
+[2026-06-22 15:41:01][INFO] 
+  [7/24] 225.png...
+[2026-06-22 15:41:01][INFO]   Split: ATAS 0–2326px | BAWAH 2005–4011px
+[2026-06-22 15:41:05][INFO]     [TOP] 143 raw → 68 pinyin
+[2026-06-22 15:41:08][INFO]     [BOT] 81 raw → 36 pinyin
+[2026-06-22 15:41:08][INFO]   Gabungan: 68 atas + 36 bawah → 99 setelah dedup → 99 sorted
+[2026-06-22 15:41:17][INFO]   Qwen-VL (qwen3-vl-30b-a3b-instruct): 94 raw → 91 valid
+[2026-06-22 15:41:17][INFO]   Merge: 99 Rekognition + 91 Qwen-VL
+[2026-06-22 15:41:17][INFO]   Merge by text match: 56/99 cocok (jumlah berbeda: R=99 Q=91)
+[2026-06-22 15:41:17][INFO]     OK: 99 rekog | 91 qwen | 99 final | model=hybrid
+[2026-06-22 15:41:17][INFO] 
+  [8/24] 226.png...
+[2026-06-22 15:41:17][INFO]   Split: ATAS 0–2355px | BAWAH 2031–4062px
+[2026-06-22 15:41:20][INFO]     [TOP] 140 raw → 67 pinyin
+[2026-06-22 15:41:22][INFO]     [BOT] 100 raw → 43 pinyin
+[2026-06-22 15:41:22][INFO]   Gabungan: 67 atas + 43 bawah → 104 setelah dedup → 104 sorted
+[2026-06-22 15:41:31][INFO]   Qwen-VL (qwen3-vl-30b-a3b-instruct): 112 raw → 109 valid
+[2026-06-22 15:41:31][INFO]   Merge: 104 Rekognition + 109 Qwen-VL
+[2026-06-22 15:41:31][INFO]   Merge by text match: 58/104 cocok (jumlah berbeda: R=104 Q=109)
+[2026-06-22 15:41:31][INFO]     OK: 104 rekog | 109 qwen | 104 final | model=hybrid
+[2026-06-22 15:41:31][INFO] 
+  [9/24] 227.png...
+[2026-06-22 15:41:32][INFO]   Split: ATAS 0–2346px | BAWAH 2023–4046px
+[2026-06-22 15:41:35][INFO]     [TOP] 144 raw → 66 pinyin
+[2026-06-22 15:41:37][INFO]     [BOT] 111 raw → 54 pinyin
+[2026-06-22 15:41:37][INFO]   Gabungan: 66 atas + 54 bawah → 107 setelah dedup → 107 sorted
+[2026-06-22 15:41:49][INFO]   Qwen-VL (qwen3-vl-30b-a3b-instruct): 135 raw → 131 valid
+[2026-06-22 15:41:49][INFO]   Merge: 107 Rekognition + 131 Qwen-VL
+[2026-06-22 15:41:49][INFO]   Merge by text match: 60/107 cocok (jumlah berbeda: R=107 Q=131)
+[2026-06-22 15:41:49][INFO]     OK: 107 rekog | 131 qwen | 107 final | model=hybrid
+[2026-06-22 15:41:49][INFO] 
+  [10/24] 228.png...
+[2026-06-22 15:41:50][INFO]   Split: ATAS 0–2336px | BAWAH 2014–4028px
+[2026-06-22 15:41:53][INFO]     [TOP] 141 raw → 69 pinyin
+[2026-06-22 15:41:55][INFO]     [BOT] 115 raw → 52 pinyin
+[2026-06-22 15:41:55][INFO]   Gabungan: 69 atas + 52 bawah → 111 setelah dedup → 111 sorted
+[2026-06-22 15:42:06][INFO]   Qwen-VL (qwen3-vl-30b-a3b-instruct): 120 raw → 117 valid
+[2026-06-22 15:42:06][INFO]   Merge: 111 Rekognition + 117 Qwen-VL
+[2026-06-22 15:42:06][INFO]   Merge by text match: 69/111 cocok (jumlah berbeda: R=111 Q=117)
+[2026-06-22 15:42:06][INFO]     OK: 111 rekog | 117 qwen | 111 final | model=hybrid
+[2026-06-22 15:42:06][INFO] 
+  [11/24] 229.png...
+[2026-06-22 15:42:06][INFO]   Split: ATAS 0–2331px | BAWAH 2010–4020px
+[2026-06-22 15:42:09][INFO]     [TOP] 144 raw → 67 pinyin
+[2026-06-22 15:42:12][INFO]     [BOT] 99 raw → 46 pinyin
+[2026-06-22 15:42:12][INFO]   Gabungan: 67 atas + 46 bawah → 107 setelah dedup → 107 sorted
+[2026-06-22 15:42:22][INFO]   Qwen-VL (qwen3-vl-30b-a3b-instruct): 111 raw → 107 valid
+[2026-06-22 15:42:22][INFO]   Merge: 107 Rekognition + 107 Qwen-VL
+[2026-06-22 15:42:22][INFO]   Merge 1:1 berhasil: 107 entri
+[2026-06-22 15:42:22][INFO]     OK: 107 rekog | 107 qwen | 107 final | model=hybrid
+[2026-06-22 15:42:22][INFO] 
+  [12/24] 230.png...
+[2026-06-22 15:42:23][INFO]   Split: ATAS 0–2334px | BAWAH 2012–4025px
+[2026-06-22 15:42:25][INFO]     [TOP] 141 raw → 67 pinyin
+[2026-06-22 15:42:28][INFO]     [BOT] 115 raw → 54 pinyin
+[2026-06-22 15:42:28][INFO]   Gabungan: 67 atas + 54 bawah → 114 setelah dedup → 114 sorted
+[2026-06-22 15:42:43][WARN]   Qwen-VL: gagal parse JSON dari response
+[2026-06-22 15:42:43][INFO]     OK: 114 rekog | 0 qwen | 114 final | model=rekognition
+[2026-06-22 15:42:43][INFO] 
+  [13/24] 231.png...
+[2026-06-22 15:42:43][INFO]   Split: ATAS 0–2334px | BAWAH 2012–4025px
+[2026-06-22 15:42:46][INFO]     [TOP] 134 raw → 69 pinyin
+[2026-06-22 15:42:47][INFO]     [BOT] 29 raw → 12 pinyin
+[2026-06-22 15:42:47][INFO]   Gabungan: 69 atas + 12 bawah → 74 setelah dedup → 74 sorted
+[2026-06-22 15:42:55][INFO]   Qwen-VL (qwen3-vl-30b-a3b-instruct): 76 raw → 75 valid
+[2026-06-22 15:42:55][INFO]   Merge: 74 Rekognition + 75 Qwen-VL
+[2026-06-22 15:42:55][INFO]   Merge by text match: 48/74 cocok (jumlah berbeda: R=74 Q=75)
+[2026-06-22 15:42:55][INFO]     OK: 74 rekog | 75 qwen | 74 final | model=hybrid
+[2026-06-22 15:42:55][INFO] 
+  [14/24] 232.png...
+[2026-06-22 15:42:55][INFO]   Split: ATAS 0–2331px | BAWAH 2010–4020px
+[2026-06-22 15:42:58][INFO]     [TOP] 138 raw → 68 pinyin
+[2026-06-22 15:43:00][INFO]     [BOT] 46 raw → 20 pinyin
+[2026-06-22 15:43:00][INFO]   Gabungan: 68 atas + 20 bawah → 85 setelah dedup → 85 sorted
+[2026-06-22 15:43:10][WARN]   Qwen-VL: gagal parse JSON dari response
+[2026-06-22 15:43:10][INFO]     OK: 85 rekog | 0 qwen | 85 final | model=rekognition
+[2026-06-22 15:43:10][INFO] 
+  [15/24] 233.png...
+[2026-06-22 15:43:10][INFO]   Split: ATAS 0–2336px | BAWAH 2014–4028px
+[2026-06-22 15:43:14][INFO]     [TOP] 145 raw → 74 pinyin
+[2026-06-22 15:43:16][INFO]     [BOT] 49 raw → 20 pinyin
+[2026-06-22 15:43:16][INFO]   Gabungan: 74 atas + 20 bawah → 83 setelah dedup → 83 sorted
+[2026-06-22 15:43:26][WARN]   Qwen-VL: gagal parse JSON dari response
+[2026-06-22 15:43:26][INFO]     OK: 83 rekog | 0 qwen | 83 final | model=rekognition
+[2026-06-22 15:43:26][INFO] 
+  [16/24] 234.png...
+[2026-06-22 15:43:26][INFO]   Split: ATAS 0–2346px | BAWAH 2023–4046px
+[2026-06-22 15:43:29][INFO]     [TOP] 146 raw → 74 pinyin
+[2026-06-22 15:43:31][INFO]     [BOT] 32 raw → 12 pinyin
+[2026-06-22 15:43:31][INFO]   Gabungan: 74 atas + 12 bawah → 81 setelah dedup → 81 sorted
+[2026-06-22 15:43:38][INFO]   Qwen-VL (qwen3-vl-30b-a3b-instruct): 76 raw → 76 valid
+[2026-06-22 15:43:38][INFO]   Merge: 81 Rekognition + 76 Qwen-VL
+[2026-06-22 15:43:38][INFO]   Merge by text match: 38/81 cocok (jumlah berbeda: R=81 Q=76)
+[2026-06-22 15:43:38][INFO]     OK: 81 rekog | 76 qwen | 81 final | model=hybrid
+[2026-06-22 15:43:38][INFO] 
+  [17/24] 235.png...
+[2026-06-22 15:43:38][INFO]   Split: ATAS 0–2355px | BAWAH 2031–4062px
+[2026-06-22 15:43:41][INFO]     [TOP] 142 raw → 73 pinyin
+[2026-06-22 15:43:43][INFO]     [BOT] 44 raw → 20 pinyin
+[2026-06-22 15:43:43][INFO]   Gabungan: 73 atas + 20 bawah → 89 setelah dedup → 89 sorted
+[2026-06-22 15:43:50][INFO]   Qwen-VL (qwen3-vl-30b-a3b-instruct): 90 raw → 89 valid
+[2026-06-22 15:43:50][INFO]   Merge: 89 Rekognition + 89 Qwen-VL
+[2026-06-22 15:43:50][INFO]   Merge 1:1 berhasil: 89 entri
+[2026-06-22 15:43:50][INFO]     OK: 89 rekog | 89 qwen | 89 final | model=hybrid
+[2026-06-22 15:43:50][INFO] 
+  [18/24] 236.png...
+[2026-06-22 15:43:50][INFO]   Split: ATAS 0–2326px | BAWAH 2005–4011px
+[2026-06-22 15:43:53][INFO]     [TOP] 141 raw → 68 pinyin
+[2026-06-22 15:43:55][INFO]     [BOT] 58 raw → 28 pinyin
+[2026-06-22 15:43:55][INFO]   Gabungan: 68 atas + 28 bawah → 89 setelah dedup → 89 sorted
+[2026-06-22 15:44:03][INFO]   Qwen-VL (qwen3-vl-30b-a3b-instruct): 94 raw → 94 valid
+[2026-06-22 15:44:03][INFO]   Merge: 89 Rekognition + 94 Qwen-VL
+[2026-06-22 15:44:03][INFO]   Merge by text match: 60/89 cocok (jumlah berbeda: R=89 Q=94)
+[2026-06-22 15:44:03][INFO]     OK: 89 rekog | 94 qwen | 89 final | model=hybrid
+[2026-06-22 15:44:03][INFO] 
+  [19/24] 237.png...
+[2026-06-22 15:44:03][INFO]   Split: ATAS 0–2364px | BAWAH 2038–4076px
+[2026-06-22 15:44:06][INFO]     [TOP] 144 raw → 71 pinyin
+[2026-06-22 15:44:07][INFO]     [BOT] 23 raw → 7 pinyin
+[2026-06-22 15:44:07][INFO]   Gabungan: 71 atas + 7 bawah → 73 setelah dedup → 73 sorted
+[2026-06-22 15:44:13][INFO]   Qwen-VL (qwen3-vl-30b-a3b-instruct): 73 raw → 73 valid
+[2026-06-22 15:44:13][INFO]   Merge: 73 Rekognition + 73 Qwen-VL
+[2026-06-22 15:44:13][INFO]   Merge 1:1 berhasil: 73 entri
+[2026-06-22 15:44:13][INFO]     OK: 73 rekog | 73 qwen | 73 final | model=hybrid
+[2026-06-22 15:44:13][INFO] 
+  [20/24] 238.png...
+[2026-06-22 15:44:13][INFO]   Split: ATAS 0–2224px | BAWAH 1917–3835px
+[2026-06-22 15:44:16][INFO]     [TOP] 132 raw → 60 pinyin
+[2026-06-22 15:44:18][INFO]     [BOT] 63 raw → 30 pinyin
+[2026-06-22 15:44:18][INFO]   Gabungan: 60 atas + 30 bawah → 83 setelah dedup → 83 sorted
+[2026-06-22 15:44:25][INFO]   Qwen-VL (qwen3-vl-30b-a3b-instruct): 94 raw → 94 valid
+[2026-06-22 15:44:25][INFO]   Merge: 83 Rekognition + 94 Qwen-VL
+[2026-06-22 15:44:25][INFO]   Merge by text match: 48/83 cocok (jumlah berbeda: R=83 Q=94)
+[2026-06-22 15:44:25][INFO]     OK: 83 rekog | 94 qwen | 83 final | model=hybrid
+[2026-06-22 15:44:25][INFO] 
+  [21/24] 239.png...
+[2026-06-22 15:44:25][INFO]   Split: ATAS 0–2323px | BAWAH 2003–4006px
+[2026-06-22 15:44:29][INFO]     [TOP] 137 raw → 72 pinyin
+[2026-06-22 15:44:30][INFO]     [BOT] 22 raw → 11 pinyin
+[2026-06-22 15:44:30][INFO]   Gabungan: 72 atas + 11 bawah → 80 setelah dedup → 80 sorted
+[2026-06-22 15:44:38][INFO]   Qwen-VL (qwen3-vl-30b-a3b-instruct): 91 raw → 91 valid
+[2026-06-22 15:44:38][INFO]   Merge: 80 Rekognition + 91 Qwen-VL
+[2026-06-22 15:44:38][INFO]   Merge by text match: 49/80 cocok (jumlah berbeda: R=80 Q=91)
+[2026-06-22 15:44:38][INFO]     OK: 80 rekog | 91 qwen | 80 final | model=hybrid
+[2026-06-22 15:44:38][INFO] 
+  [22/24] 240.png...
+[2026-06-22 15:44:38][INFO]   Split: ATAS 0–2331px | BAWAH 2010–4020px
+[2026-06-22 15:44:41][INFO]     [TOP] 137 raw → 71 pinyin
+[2026-06-22 15:44:42][INFO]     [BOT] 24 raw → 9 pinyin
+[2026-06-22 15:44:42][INFO]   Gabungan: 71 atas + 9 bawah → 75 setelah dedup → 75 sorted
+[2026-06-22 15:44:48][INFO]   Qwen-VL (qwen3-vl-30b-a3b-instruct): 90 raw → 90 valid
+[2026-06-22 15:44:48][INFO]   Merge: 75 Rekognition + 90 Qwen-VL
+[2026-06-22 15:44:48][INFO]   Merge by text match: 49/75 cocok (jumlah berbeda: R=75 Q=90)
+[2026-06-22 15:44:48][INFO]     OK: 75 rekog | 90 qwen | 75 final | model=hybrid
+[2026-06-22 15:44:48][INFO] 
+  [23/24] 241.png...
+[2026-06-22 15:44:48][INFO]   Split: ATAS 0–2387px | BAWAH 2058–4116px
+[2026-06-22 15:44:51][INFO]     [TOP] 137 raw → 69 pinyin
+[2026-06-22 15:44:52][INFO]     [BOT] 18 raw → 6 pinyin
+[2026-06-22 15:44:52][INFO]   Gabungan: 69 atas + 6 bawah → 73 setelah dedup → 73 sorted
+[2026-06-22 15:44:58][INFO]   Qwen-VL (qwen3-vl-30b-a3b-instruct): 73 raw → 73 valid
+[2026-06-22 15:44:58][INFO]   Merge: 73 Rekognition + 73 Qwen-VL
+[2026-06-22 15:44:58][INFO]   Merge 1:1 berhasil: 73 entri
+[2026-06-22 15:44:58][INFO]     OK: 73 rekog | 73 qwen | 73 final | model=hybrid
+[2026-06-22 15:44:58][INFO] 
+  [24/24] 242.png...
+[2026-06-22 15:44:58][INFO]   Split: ATAS 0–2347px | BAWAH 2024–4048px
+[2026-06-22 15:45:00][INFO]     [TOP] 94 raw → 42 pinyin
+[2026-06-22 15:45:02][INFO]     [BOT] 52 raw → 24 pinyin
+[2026-06-22 15:45:02][INFO]   Gabungan: 42 atas + 24 bawah → 60 setelah dedup → 60 sorted
+[2026-06-22 15:45:09][INFO]   Qwen-VL (qwen3-vl-30b-a3b-instruct): 68 raw → 68 valid
+[2026-06-22 15:45:09][INFO]   Merge: 60 Rekognition + 68 Qwen-VL
+[2026-06-22 15:45:09][INFO]   Merge by text match: 34/60 cocok (jumlah berbeda: R=60 Q=68)
+[2026-06-22 15:45:09][INFO]     OK: 60 rekog | 68 qwen | 60 final | model=hybrid
+[2026-06-22 15:45:09][INFO] 
+[KATERN 10] SELESAI: 24 OK | 0 skip | 0 gagal
+[2026-06-22 15:45:09][INFO]   JSON output: D:\PROJECT-15\OUTPUT\PINYIN_JSON\KATERN 10
+[2026-06-22 17:34:11][INFO] Mulai proses katern 'KATERN 10': 24 halaman
+[2026-06-22 17:34:12][INFO] AWS Rekognition client OK
+[2026-06-22 17:34:15][INFO] Qwen-VL client OK (host: https://ws-4ljejcvn8v9wvmny.ap-southeast-1.maas.aliyuncs.com/compatible-mode/v1)
+[2026-06-22 17:34:15][INFO] 
+[1/24] 000.png
+[2026-06-22 17:34:20][INFO]   Full image: 8 detections → 2 boxes
+[2026-06-22 17:34:20][INFO]   Jumlah <= 30, menjalankan split region...
+[2026-06-22 17:34:28][INFO]   Split result: 0 atas + 0 bawah → 0 after dedup
+[2026-06-22 17:34:28][INFO]   Rekognition: 0 kotak (setelah sort)
+[2026-06-22 17:34:28][INFO]   Mencoba Qwen-VL model: qwen3-vl-235b-a22b-instruct (utama)
+[2026-06-22 17:35:03][INFO]   Berhasil dengan qwen3-vl-235b-a22b-instruct: 0 pinyin, 0 koreksi
+[2026-06-22 17:35:03][INFO]   Qwen-VL: 0 teks, 0 koreksi
+[2026-06-22 17:35:03][INFO]   Merge 1:1 sempurna (0 entri)
+[2026-06-22 17:35:03][INFO]   Output: D:\PROJECT-15\OUTPUT\PINYIN_JSON\KATERN 10\000.json
+[2026-06-22 17:35:03][INFO] 
+[2/24] 219.png
+[2026-06-22 17:35:08][INFO]   Full image: 14 detections → 4 boxes
+[2026-06-22 17:35:08][INFO]   Jumlah <= 30, menjalankan split region...
+[2026-06-22 17:35:13][INFO]   Split result: 4 atas + 1 bawah → 5 after dedup
+[2026-06-22 17:35:13][INFO]   Rekognition: 5 kotak (setelah sort)
+[2026-06-22 17:35:13][INFO]   Mencoba Qwen-VL model: qwen3-vl-235b-a22b-instruct (utama)
+[2026-06-22 17:35:36][INFO]   Berhasil dengan qwen3-vl-235b-a22b-instruct: 121 pinyin, 19 koreksi
+[2026-06-22 17:35:36][INFO]   Qwen-VL: 121 teks, 19 koreksi
+[2026-06-22 17:35:36][WARN]   jumlah kotak (5) < jumlah teks (121), beberapa teks tanpa koordinat
+[2026-06-22 17:35:36][INFO]   Output: D:\PROJECT-15\OUTPUT\PINYIN_JSON\KATERN 10\219.json
+[2026-06-22 17:35:36][INFO] 
+[3/24] 220.png
+[2026-06-22 17:35:39][INFO]   Full image: 12 detections → 4 boxes
+[2026-06-22 17:35:39][INFO]   Jumlah <= 30, menjalankan split region...
+[2026-06-22 17:35:45][INFO]   Split result: 2 atas + 2 bawah → 4 after dedup
+[2026-06-22 17:35:45][INFO]   Rekognition: 4 kotak (setelah sort)
+[2026-06-22 17:35:45][INFO]   Mencoba Qwen-VL model: qwen3-vl-235b-a22b-instruct (utama)
+[2026-06-22 17:36:01][INFO]   Berhasil dengan qwen3-vl-235b-a22b-instruct: 104 pinyin, 6 koreksi
+[2026-06-22 17:36:01][INFO]   Qwen-VL: 104 teks, 6 koreksi
+[2026-06-22 17:36:01][WARN]   jumlah kotak (4) < jumlah teks (104), beberapa teks tanpa koordinat
+[2026-06-22 17:36:01][INFO]   Output: D:\PROJECT-15\OUTPUT\PINYIN_JSON\KATERN 10\220.json
+[2026-06-22 17:36:01][INFO] 
+[4/24] 221.png
+[2026-06-22 17:36:05][INFO]   Full image: 14 detections → 5 boxes
+[2026-06-22 17:36:05][INFO]   Jumlah <= 30, menjalankan split region...
+[2026-06-22 17:36:11][INFO]   Split result: 3 atas + 1 bawah → 4 after dedup
+[2026-06-22 17:36:11][INFO]   Rekognition: 4 kotak (setelah sort)
+[2026-06-22 17:36:11][INFO]   Mencoba Qwen-VL model: qwen3-vl-235b-a22b-instruct (utama)
+[2026-06-22 17:36:17][INFO]   Berhasil dengan qwen3-vl-235b-a22b-instruct: 0 pinyin, 0 koreksi
+[2026-06-22 17:36:17][INFO]   Qwen-VL: 0 teks, 0 koreksi
+[2026-06-22 17:36:17][WARN]   jumlah kotak (4) > jumlah teks (0), hanya 0 entri pertama yang dipetakan
+[2026-06-22 17:36:17][INFO]   Output: D:\PROJECT-15\OUTPUT\PINYIN_JSON\KATERN 10\221.json
+[2026-06-22 17:36:17][INFO] 
+[5/24] 222.png
+[2026-06-22 17:36:19][INFO]   Full image: 16 detections → 4 boxes
+[2026-06-22 17:36:19][INFO]   Jumlah <= 30, menjalankan split region...
+[2026-06-22 17:36:22][INFO]   Split result: 4 atas + 1 bawah → 5 after dedup
+[2026-06-22 17:36:22][INFO]   Rekognition: 5 kotak (setelah sort)
+[2026-06-22 17:36:22][INFO]   Mencoba Qwen-VL model: qwen3-vl-235b-a22b-instruct (utama)
+[2026-06-22 17:36:37][INFO]   Berhasil dengan qwen3-vl-235b-a22b-instruct: 80 pinyin, 2 koreksi
+[2026-06-22 17:36:37][INFO]   Qwen-VL: 80 teks, 2 koreksi
+[2026-06-22 17:36:37][WARN]   jumlah kotak (5) < jumlah teks (80), beberapa teks tanpa koordinat
+[2026-06-22 17:36:37][INFO]   Output: D:\PROJECT-15\OUTPUT\PINYIN_JSON\KATERN 10\222.json
+[2026-06-22 17:36:37][INFO] 
+[6/24] 224.png
+[2026-06-22 17:36:41][INFO]   Full image: 14 detections → 8 boxes
+[2026-06-22 17:36:41][INFO]   Jumlah <= 30, menjalankan split region...
+[2026-06-22 17:36:48][INFO]   Split result: 3 atas + 2 bawah → 5 after dedup
+[2026-06-22 17:36:48][INFO]   Rekognition: 5 kotak (setelah sort)
+[2026-06-22 17:36:48][INFO]   Mencoba Qwen-VL model: qwen3-vl-235b-a22b-instruct (utama)
+[2026-06-22 17:37:16][INFO]   Berhasil dengan qwen3-vl-235b-a22b-instruct: 0 pinyin, 0 koreksi
+[2026-06-22 17:37:16][INFO]   Qwen-VL: 0 teks, 0 koreksi
+[2026-06-22 17:37:16][WARN]   jumlah kotak (5) > jumlah teks (0), hanya 0 entri pertama yang dipetakan
+[2026-06-22 17:37:16][INFO]   Output: D:\PROJECT-15\OUTPUT\PINYIN_JSON\KATERN 10\224.json
+[2026-06-22 17:37:16][INFO] 
+[7/24] 225.png
+[2026-06-22 17:37:20][INFO]   Full image: 12 detections → 6 boxes
+[2026-06-22 17:37:20][INFO]   Jumlah <= 30, menjalankan split region...
+[2026-06-22 17:37:32][INFO]   Split result: 4 atas + 0 bawah → 4 after dedup
+[2026-06-22 17:37:32][INFO]   Rekognition: 4 kotak (setelah sort)
+[2026-06-22 17:37:32][INFO]   Mencoba Qwen-VL model: qwen3-vl-235b-a22b-instruct (utama)
+[2026-06-22 17:38:24][INFO]   Berhasil dengan qwen3-vl-235b-a22b-instruct: 98 pinyin, 23 koreksi
+[2026-06-22 17:38:24][INFO]   Qwen-VL: 98 teks, 23 koreksi
+[2026-06-22 17:38:24][WARN]   jumlah kotak (4) < jumlah teks (98), beberapa teks tanpa koordinat
+[2026-06-22 17:38:24][INFO]   Output: D:\PROJECT-15\OUTPUT\PINYIN_JSON\KATERN 10\225.json
+[2026-06-22 17:38:24][INFO] 
+[8/24] 226.png
+[2026-06-22 17:38:28][INFO]   Full image: 20 detections → 5 boxes
+[2026-06-22 17:38:28][INFO]   Jumlah <= 30, menjalankan split region...
+[2026-06-22 17:38:48][INFO]   Split result: 4 atas + 1 bawah → 5 after dedup
+[2026-06-22 17:38:48][INFO]   Rekognition: 5 kotak (setelah sort)
+[2026-06-22 17:38:48][INFO]   Mencoba Qwen-VL model: qwen3-vl-235b-a22b-instruct (utama)
+[2026-06-22 17:39:17][INFO]   Berhasil dengan qwen3-vl-235b-a22b-instruct: 116 pinyin, 12 koreksi
+[2026-06-22 17:39:17][INFO]   Qwen-VL: 116 teks, 12 koreksi
+[2026-06-22 17:39:17][WARN]   jumlah kotak (5) < jumlah teks (116), beberapa teks tanpa koordinat
+[2026-06-22 17:39:17][INFO]   Output: D:\PROJECT-15\OUTPUT\PINYIN_JSON\KATERN 10\226.json
+[2026-06-22 17:39:17][INFO] 
+[9/24] 227.png
+[2026-06-22 17:39:23][INFO]   Full image: 18 detections → 6 boxes
+[2026-06-22 17:39:23][INFO]   Jumlah <= 30, menjalankan split region...
+[2026-06-22 17:39:32][INFO]   Split result: 4 atas + 1 bawah → 5 after dedup
+[2026-06-22 17:39:32][INFO]   Rekognition: 5 kotak (setelah sort)
+[2026-06-22 17:39:32][INFO]   Mencoba Qwen-VL model: qwen3-vl-235b-a22b-instruct (utama)
+[2026-06-22 17:39:46][INFO]   Berhasil dengan qwen3-vl-235b-a22b-instruct: 101 pinyin, 7 koreksi
+[2026-06-22 17:39:46][INFO]   Qwen-VL: 101 teks, 7 koreksi
+[2026-06-22 17:39:46][WARN]   jumlah kotak (5) < jumlah teks (101), beberapa teks tanpa koordinat
+[2026-06-22 17:39:46][INFO]   Output: D:\PROJECT-15\OUTPUT\PINYIN_JSON\KATERN 10\227.json
+[2026-06-22 17:39:46][INFO] 
+[10/24] 228.png
+[2026-06-22 17:39:50][INFO]   Full image: 14 detections → 3 boxes
+[2026-06-22 17:39:50][INFO]   Jumlah <= 30, menjalankan split region...
+[2026-06-22 17:39:55][INFO]   Split result: 4 atas + 0 bawah → 4 after dedup
+[2026-06-22 17:39:55][INFO]   Rekognition: 4 kotak (setelah sort)
+[2026-06-22 17:39:55][INFO]   Mencoba Qwen-VL model: qwen3-vl-235b-a22b-instruct (utama)
+[2026-06-22 17:40:17][INFO]   Berhasil dengan qwen3-vl-235b-a22b-instruct: 119 pinyin, 39 koreksi
+[2026-06-22 17:40:17][INFO]   Qwen-VL: 119 teks, 39 koreksi
+[2026-06-22 17:40:17][WARN]   jumlah kotak (4) < jumlah teks (119), beberapa teks tanpa koordinat
+[2026-06-22 17:40:17][INFO]   Output: D:\PROJECT-15\OUTPUT\PINYIN_JSON\KATERN 10\228.json
+[2026-06-22 17:40:17][INFO] 
+[11/24] 229.png
+[2026-06-22 17:40:23][INFO]   Full image: 16 detections → 5 boxes
+[2026-06-22 17:40:23][INFO]   Jumlah <= 30, menjalankan split region...
+[2026-06-22 17:40:29][INFO]   Split result: 5 atas + 0 bawah → 5 after dedup
+[2026-06-22 17:40:29][INFO]   Rekognition: 5 kotak (setelah sort)
+[2026-06-22 17:40:29][INFO]   Mencoba Qwen-VL model: qwen3-vl-235b-a22b-instruct (utama)
+[2026-06-22 17:40:52][INFO]   Berhasil dengan qwen3-vl-235b-a22b-instruct: 113 pinyin, 29 koreksi
+[2026-06-22 17:40:52][INFO]   Qwen-VL: 113 teks, 29 koreksi
+[2026-06-22 17:40:52][WARN]   jumlah kotak (5) < jumlah teks (113), beberapa teks tanpa koordinat
+[2026-06-22 17:40:52][INFO]   Output: D:\PROJECT-15\OUTPUT\PINYIN_JSON\KATERN 10\229.json
+[2026-06-22 17:40:52][INFO] 
+[12/24] 230.png
+[2026-06-22 17:40:59][INFO]   Full image: 14 detections → 6 boxes
+[2026-06-22 17:40:59][INFO]   Jumlah <= 30, menjalankan split region...
+[2026-06-22 17:41:06][INFO]   Split result: 3 atas + 0 bawah → 3 after dedup
+[2026-06-22 17:41:06][INFO]   Rekognition: 3 kotak (setelah sort)
+[2026-06-22 17:41:06][INFO]   Mencoba Qwen-VL model: qwen3-vl-235b-a22b-instruct (utama)
+[2026-06-22 17:41:14][INFO]   Berhasil dengan qwen3-vl-235b-a22b-instruct: 0 pinyin, 0 koreksi
+[2026-06-22 17:41:14][INFO]   Qwen-VL: 0 teks, 0 koreksi
+[2026-06-22 17:41:14][WARN]   jumlah kotak (3) > jumlah teks (0), hanya 0 entri pertama yang dipetakan
+[2026-06-22 17:41:14][INFO]   Output: D:\PROJECT-15\OUTPUT\PINYIN_JSON\KATERN 10\230.json
+[2026-06-22 17:41:14][INFO] 
+[13/24] 231.png
+[2026-06-22 17:41:17][INFO]   Full image: 6 detections → 3 boxes
+[2026-06-22 17:41:17][INFO]   Jumlah <= 30, menjalankan split region...
+[2026-06-22 17:41:22][INFO]   Split result: 3 atas + 2 bawah → 4 after dedup
+[2026-06-22 17:41:22][INFO]   Rekognition: 4 kotak (setelah sort)
+[2026-06-22 17:41:22][INFO]   Mencoba Qwen-VL model: qwen3-vl-235b-a22b-instruct (utama)
+[2026-06-22 17:41:27][INFO]   Berhasil dengan qwen3-vl-235b-a22b-instruct: 0 pinyin, 0 koreksi
+[2026-06-22 17:41:27][INFO]   Qwen-VL: 0 teks, 0 koreksi
+[2026-06-22 17:41:27][WARN]   jumlah kotak (4) > jumlah teks (0), hanya 0 entri pertama yang dipetakan
+[2026-06-22 17:41:27][INFO]   Output: D:\PROJECT-15\OUTPUT\PINYIN_JSON\KATERN 10\231.json
+[2026-06-22 17:41:27][INFO] 
+[14/24] 232.png
+[2026-06-22 17:41:31][INFO]   Full image: 6 detections → 1 boxes
+[2026-06-22 17:41:31][INFO]   Jumlah <= 30, menjalankan split region...
+[2026-06-22 17:41:36][INFO]   Split result: 2 atas + 2 bawah → 4 after dedup
+[2026-06-22 17:41:36][INFO]   Rekognition: 4 kotak (setelah sort)
+[2026-06-22 17:41:36][INFO]   Mencoba Qwen-VL model: qwen3-vl-235b-a22b-instruct (utama)
+[2026-06-22 17:42:02][INFO]   Berhasil dengan qwen3-vl-235b-a22b-instruct: 88 pinyin, 54 koreksi
+[2026-06-22 17:42:02][INFO]   Qwen-VL: 88 teks, 54 koreksi
+[2026-06-22 17:42:02][WARN]   jumlah kotak (4) < jumlah teks (88), beberapa teks tanpa koordinat
+[2026-06-22 17:42:02][INFO]   Output: D:\PROJECT-15\OUTPUT\PINYIN_JSON\KATERN 10\232.json
+[2026-06-22 17:42:02][INFO] 
+[15/24] 233.png
+[2026-06-22 17:42:06][INFO]   Full image: 8 detections → 2 boxes
+[2026-06-22 17:42:06][INFO]   Jumlah <= 30, menjalankan split region...
+[2026-06-22 17:51:11][INFO] Katern 'KATERN 10': 24 halaman
+[2026-06-22 17:51:12][INFO] AWS Rekognition OK
+[2026-06-22 17:51:14][INFO] 
+[1/24] 000.png
+[2026-06-22 17:51:32][INFO]   Full image: 6 detections → 1 boxes
+[2026-06-22 17:51:32][INFO]   Jumlah <= 30, split region...
+[2026-06-22 17:51:45][INFO]   Split: 0 atas + 0 bawah → 0 after dedup
+[2026-06-22 17:51:45][INFO]   Rekognition: 0 kotak
+[2026-06-22 17:51:45][INFO]   OpenCV fallback: 213 kontur
+[2026-06-22 17:51:45][INFO]   Ganti dengan OpenCV: 213 kotak
+[2026-06-22 17:51:45][INFO]   Qwen qwen3-vl-235b-a22b-instruct (utama)
+[2026-06-22 17:52:08][WARN]   jumlah kotak (213) > jumlah teks (0)
+[2026-06-22 17:52:08][INFO]   Output: D:\PROJECT-15\OUTPUT\PINYIN_JSON_DS\KATERN 10\000.json
+[2026-06-22 17:52:08][INFO] 
+[2/24] 219.png
+[2026-06-22 17:52:14][INFO]   Full image: 198 detections → 69 boxes
+[2026-06-22 17:52:14][INFO]   Rekognition: 69 kotak
+[2026-06-22 17:52:14][INFO]   Qwen qwen3-vl-235b-a22b-instruct (utama)
+[2026-06-22 17:52:49][WARN]   jumlah kotak (69) < jumlah teks (120)
+[2026-06-22 17:52:49][INFO]   Output: D:\PROJECT-15\OUTPUT\PINYIN_JSON_DS\KATERN 10\219.json
+[2026-06-22 17:52:49][INFO] 
+[3/24] 220.png
+[2026-06-22 17:52:54][INFO]   Full image: 196 detections → 65 boxes
+[2026-06-22 17:52:54][INFO]   Rekognition: 65 kotak
+[2026-06-22 17:52:54][INFO]   Qwen qwen3-vl-235b-a22b-instruct (utama)
+[2026-06-22 17:53:12][WARN]   jumlah kotak (65) < jumlah teks (101)
+[2026-06-22 17:53:12][INFO]   Output: D:\PROJECT-15\OUTPUT\PINYIN_JSON_DS\KATERN 10\220.json
+[2026-06-22 17:53:12][INFO] 
+[4/24] 221.png
+[2026-06-22 17:53:19][INFO]   Full image: 197 detections → 68 boxes
+[2026-06-22 17:53:19][INFO]   Rekognition: 68 kotak
+[2026-06-22 17:53:19][INFO]   Qwen qwen3-vl-235b-a22b-instruct (utama)
+[2026-06-22 17:53:32][WARN]   jumlah kotak (68) < jumlah teks (105)
+[2026-06-22 17:53:32][INFO]   Output: D:\PROJECT-15\OUTPUT\PINYIN_JSON_DS\KATERN 10\221.json
+[2026-06-22 17:53:32][INFO] 
+[5/24] 222.png
+[2026-06-22 17:53:36][INFO]   Full image: 194 detections → 62 boxes
+[2026-06-22 17:53:36][INFO]   Rekognition: 62 kotak
+[2026-06-22 17:53:36][INFO]   Qwen qwen3-vl-235b-a22b-instruct (utama)
+[2026-06-22 17:53:46][WARN]   jumlah kotak (62) < jumlah teks (80)
+[2026-06-22 17:53:46][INFO]   Output: D:\PROJECT-15\OUTPUT\PINYIN_JSON_DS\KATERN 10\222.json
+[2026-06-22 17:53:46][INFO] 
+[6/24] 224.png
+[2026-06-22 17:53:50][INFO]   Full image: 185 detections → 66 boxes
+[2026-06-22 17:53:50][INFO]   Rekognition: 66 kotak
+[2026-06-22 17:53:50][INFO]   Qwen qwen3-vl-235b-a22b-instruct (utama)
+[2026-06-22 17:54:09][WARN]   jumlah kotak (66) < jumlah teks (119)
+[2026-06-22 17:54:09][INFO]   Output: D:\PROJECT-15\OUTPUT\PINYIN_JSON_DS\KATERN 10\224.json
+[2026-06-22 17:54:09][INFO] 
+[7/24] 225.png
+[2026-06-22 17:54:15][INFO]   Full image: 197 detections → 64 boxes
+[2026-06-22 17:54:15][INFO]   Rekognition: 64 kotak
+[2026-06-22 17:54:15][INFO]   Qwen qwen3-vl-235b-a22b-instruct (utama)
+[2026-06-22 17:54:36][WARN]   jumlah kotak (64) < jumlah teks (98)
+[2026-06-22 17:54:36][INFO]   Output: D:\PROJECT-15\OUTPUT\PINYIN_JSON_DS\KATERN 10\225.json
+[2026-06-22 17:54:36][INFO] 
+[8/24] 226.png
+[2026-06-22 17:54:41][INFO]   Full image: 198 detections → 60 boxes
+[2026-06-22 17:54:41][INFO]   Rekognition: 60 kotak
+[2026-06-22 17:54:41][INFO]   Qwen qwen3-vl-235b-a22b-instruct (utama)
+[2026-06-22 17:54:56][WARN]   jumlah kotak (60) < jumlah teks (116)
+[2026-06-22 17:54:56][INFO]   Output: D:\PROJECT-15\OUTPUT\PINYIN_JSON_DS\KATERN 10\226.json
+[2026-06-22 17:54:56][INFO] 
+[9/24] 227.png
+[2026-06-22 17:55:00][INFO]   Full image: 189 detections → 59 boxes
+[2026-06-22 17:55:00][INFO]   Rekognition: 59 kotak
+[2026-06-22 17:55:00][INFO]   Qwen qwen3-vl-235b-a22b-instruct (utama)
+[2026-06-22 17:55:20][WARN]   jumlah kotak (59) < jumlah teks (101)
+[2026-06-22 17:55:20][INFO]   Output: D:\PROJECT-15\OUTPUT\PINYIN_JSON_DS\KATERN 10\227.json
+[2026-06-22 17:55:20][INFO] 
+[10/24] 228.png
+[2026-06-22 17:55:24][INFO]   Full image: 194 detections → 70 boxes
+[2026-06-22 17:55:24][INFO]   Rekognition: 70 kotak
+[2026-06-22 17:55:24][INFO]   Qwen qwen3-vl-235b-a22b-instruct (utama)
+[2026-06-22 17:55:30][WARN]   jumlah kotak (70) > jumlah teks (0)
+[2026-06-22 17:55:30][INFO]   Output: D:\PROJECT-15\OUTPUT\PINYIN_JSON_DS\KATERN 10\228.json
+[2026-06-22 17:55:30][INFO] 
+[11/24] 229.png
+[2026-06-22 17:55:35][INFO]   Full image: 187 detections → 61 boxes
+[2026-06-22 17:55:35][INFO]   Rekognition: 61 kotak
+[2026-06-22 17:55:35][INFO]   Qwen qwen3-vl-235b-a22b-instruct (utama)
+[2026-06-22 17:55:54][WARN]   jumlah kotak (61) < jumlah teks (113)
+[2026-06-22 17:55:54][INFO]   Output: D:\PROJECT-15\OUTPUT\PINYIN_JSON_DS\KATERN 10\229.json
+[2026-06-22 17:55:54][INFO] 
+[12/24] 230.png
+[2026-06-22 17:56:05][INFO]   Full image: 194 detections → 71 boxes
+[2026-06-22 17:56:05][INFO]   Rekognition: 71 kotak
+[2026-06-22 17:56:05][INFO]   Qwen qwen3-vl-235b-a22b-instruct (utama)
+[2026-06-22 17:56:16][WARN]   jumlah kotak (71) > jumlah teks (0)
+[2026-06-22 17:56:16][INFO]   Output: D:\PROJECT-15\OUTPUT\PINYIN_JSON_DS\KATERN 10\230.json
+[2026-06-22 17:56:16][INFO] 
+[13/24] 231.png
+[2026-06-22 17:56:20][INFO]   Full image: 196 detections → 70 boxes
+[2026-06-22 17:56:20][INFO]   Rekognition: 70 kotak
+[2026-06-22 17:56:20][INFO]   Qwen qwen3-vl-235b-a22b-instruct (utama)
+[2026-06-22 17:56:33][WARN]   jumlah kotak (70) < jumlah teks (76)
+[2026-06-22 17:56:33][INFO]   Output: D:\PROJECT-15\OUTPUT\PINYIN_JSON_DS\KATERN 10\231.json
+[2026-06-22 17:56:33][INFO] 
+[14/24] 232.png
+[2026-06-22 17:56:37][INFO]   Full image: 197 detections → 66 boxes
+[2026-06-22 17:56:37][INFO]   Rekognition: 66 kotak
+[2026-06-22 17:56:37][INFO]   Qwen qwen3-vl-235b-a22b-instruct (utama)
+[2026-06-22 17:56:49][WARN]   jumlah kotak (66) < jumlah teks (88)
+[2026-06-22 17:56:49][INFO]   Output: D:\PROJECT-15\OUTPUT\PINYIN_JSON_DS\KATERN 10\232.json
+[2026-06-22 17:56:49][INFO] 
+[15/24] 233.png
+[2026-06-22 17:56:53][INFO]   Full image: 195 detections → 68 boxes
+[2026-06-22 17:56:53][INFO]   Rekognition: 68 kotak
+[2026-06-22 17:56:53][INFO]   Qwen qwen3-vl-235b-a22b-instruct (utama)
+[2026-06-22 17:57:06][WARN]   jumlah kotak (68) < jumlah teks (86)
+[2026-06-22 17:57:06][INFO]   Output: D:\PROJECT-15\OUTPUT\PINYIN_JSON_DS\KATERN 10\233.json
+[2026-06-22 17:57:06][INFO] 
+[16/24] 234.png
+[2026-06-22 17:57:13][INFO]   Full image: 197 detections → 73 boxes
+[2026-06-22 17:57:13][INFO]   Rekognition: 73 kotak
+[2026-06-22 17:57:13][INFO]   Qwen qwen3-vl-235b-a22b-instruct (utama)
+[2026-06-22 17:57:36][WARN]   jumlah kotak (73) < jumlah teks (80)
+[2026-06-22 17:57:36][INFO]   Output: D:\PROJECT-15\OUTPUT\PINYIN_JSON_DS\KATERN 10\234.json
+[2026-06-22 17:57:36][INFO] 
+[17/24] 235.png
+[2026-06-22 17:57:39][INFO]   Full image: 198 detections → 59 boxes
+[2026-06-22 17:57:39][INFO]   Rekognition: 59 kotak
+[2026-06-22 17:57:39][INFO]   Qwen qwen3-vl-235b-a22b-instruct (utama)
+[2026-06-22 17:57:54][WARN]   jumlah kotak (59) < jumlah teks (90)
+[2026-06-22 17:57:54][INFO]   Output: D:\PROJECT-15\OUTPUT\PINYIN_JSON_DS\KATERN 10\235.json
+[2026-06-22 17:57:54][INFO] 
+[18/24] 236.png
+[2026-06-22 17:58:02][INFO]   Full image: 199 detections → 68 boxes
+[2026-06-22 17:58:02][INFO]   Rekognition: 68 kotak
+[2026-06-22 17:58:02][INFO]   Qwen qwen3-vl-235b-a22b-instruct (utama)
+[2026-06-22 17:58:30][WARN]   jumlah kotak (68) < jumlah teks (94)
+[2026-06-22 17:58:30][INFO]   Output: D:\PROJECT-15\OUTPUT\PINYIN_JSON_DS\KATERN 10\236.json
+[2026-06-22 17:58:30][INFO] 
+[19/24] 237.png
+[2026-06-22 17:58:34][INFO]   Full image: 192 detections → 73 boxes
+[2026-06-22 17:58:34][INFO]   Rekognition: 73 kotak
+[2026-06-22 17:58:34][INFO]   Qwen qwen3-vl-235b-a22b-instruct (utama)
+[2026-06-22 17:58:46][WARN]   jumlah kotak (73) < jumlah teks (75)
+[2026-06-22 17:58:46][INFO]   Output: D:\PROJECT-15\OUTPUT\PINYIN_JSON_DS\KATERN 10\237.json
+[2026-06-22 17:58:46][INFO] 
+[20/24] 238.png
+[2026-06-22 17:58:49][INFO]   Full image: 198 detections → 62 boxes
+[2026-06-22 17:58:49][INFO]   Rekognition: 62 kotak
+[2026-06-22 17:58:49][INFO]   Qwen qwen3-vl-235b-a22b-instruct (utama)
+[2026-06-22 17:59:01][WARN]   jumlah kotak (62) < jumlah teks (94)
+[2026-06-22 17:59:01][INFO]   Output: D:\PROJECT-15\OUTPUT\PINYIN_JSON_DS\KATERN 10\238.json
+[2026-06-22 17:59:01][INFO] 
+[21/24] 239.png
+[2026-06-22 17:59:04][INFO]   Full image: 196 detections → 75 boxes
+[2026-06-22 17:59:04][INFO]   Rekognition: 75 kotak
+[2026-06-22 17:59:04][INFO]   Qwen qwen3-vl-235b-a22b-instruct (utama)
+[2026-06-22 17:59:21][WARN]   jumlah kotak (75) < jumlah teks (79)
+[2026-06-22 17:59:21][INFO]   Output: D:\PROJECT-15\OUTPUT\PINYIN_JSON_DS\KATERN 10\239.json
+[2026-06-22 17:59:21][INFO] 
+[22/24] 240.png
+[2026-06-22 17:59:24][INFO]   Full image: 197 detections → 69 boxes
+[2026-06-22 17:59:24][INFO]   Rekognition: 69 kotak
+[2026-06-22 17:59:24][INFO]   Qwen qwen3-vl-235b-a22b-instruct (utama)
+[2026-06-22 17:59:37][WARN]   jumlah kotak (69) < jumlah teks (77)
+[2026-06-22 17:59:37][INFO]   Output: D:\PROJECT-15\OUTPUT\PINYIN_JSON_DS\KATERN 10\240.json
+[2026-06-22 17:59:37][INFO] 
+[23/24] 241.png
+[2026-06-22 18:02:21][INFO] Katern 'KATERN 10': 24 halaman
+[2026-06-22 18:02:22][INFO] AWS Rekognition OK
+[2026-06-22 18:02:27][INFO] 
+[1/24] 000.png
+[2026-06-22 18:02:31][INFO]   Full image: 6 detections → 1 boxes
+[2026-06-22 18:02:31][INFO]   Jumlah <= 150, split region...
+[2026-06-22 18:02:39][INFO]   Split: 0 atas + 0 bawah → 0 after dedup
+[2026-06-22 18:02:39][INFO]   Rekognition: 0 kotak
+[2026-06-22 18:02:39][INFO]   OpenCV fallback: 213 kontur
+[2026-06-22 18:02:39][INFO]   Ganti dengan OpenCV: 213 kotak
+[2026-06-22 18:02:39][INFO]   Qwen qwen3-vl-235b-a22b-instruct (utama)
+[2026-06-22 18:03:04][WARN]   jumlah kotak (213) > jumlah teks (0)
+[2026-06-22 18:03:04][INFO]   Output: D:\PROJECT-15\OUTPUT\PINYIN_JSON_DS\KATERN 10\000.json
+[2026-06-22 18:03:04][INFO] 
+[2/24] 219.png
+[2026-06-22 18:03:08][INFO]   Full image: 198 detections → 69 boxes
+[2026-06-22 18:03:08][INFO]   Jumlah <= 150, split region...
+[2026-06-22 18:03:12][INFO]   Split: 69 atas + 48 bawah → 112 after dedup
+[2026-06-22 18:03:12][INFO]   Rekognition: 112 kotak
+[2026-06-22 18:03:12][INFO]   Qwen qwen3-vl-235b-a22b-instruct (utama)
+[2026-06-22 18:03:27][WARN]   jumlah kotak (112) < jumlah teks (121)
+[2026-06-22 18:03:27][INFO]   Output: D:\PROJECT-15\OUTPUT\PINYIN_JSON_DS\KATERN 10\219.json
+[2026-06-22 18:03:27][INFO] 
+[3/24] 220.png
+[2026-06-22 18:03:31][INFO]   Full image: 196 detections → 65 boxes
+[2026-06-22 18:03:31][INFO]   Jumlah <= 150, split region...
+[2026-06-22 18:03:35][INFO]   Split: 64 atas + 37 bawah → 97 after dedup
+[2026-06-22 18:03:35][INFO]   Rekognition: 97 kotak
+[2026-06-22 18:03:35][INFO]   Qwen qwen3-vl-235b-a22b-instruct (utama)
+[2026-06-22 18:03:52][WARN]   jumlah kotak (97) < jumlah teks (101)
+[2026-06-22 18:03:52][INFO]   Output: D:\PROJECT-15\OUTPUT\PINYIN_JSON_DS\KATERN 10\220.json
+[2026-06-22 18:03:52][INFO] 
+[4/24] 221.png
+[2026-06-22 18:03:55][INFO]   Full image: 197 detections → 68 boxes
+[2026-06-22 18:03:55][INFO]   Jumlah <= 150, split region...
+[2026-06-22 18:03:59][INFO]   Split: 71 atas + 37 bawah → 103 after dedup
+[2026-06-22 18:03:59][INFO]   Rekognition: 103 kotak
+[2026-06-22 18:03:59][INFO]   Qwen qwen3-vl-235b-a22b-instruct (utama)
+[2026-06-22 18:04:14][WARN]   jumlah kotak (103) < jumlah teks (105)
+[2026-06-22 18:04:15][INFO]   Output: D:\PROJECT-15\OUTPUT\PINYIN_JSON_DS\KATERN 10\221.json
+[2026-06-22 18:04:15][INFO] 
+[5/24] 222.png
+[2026-06-22 18:04:17][INFO]   Full image: 194 detections → 62 boxes
+[2026-06-22 18:04:17][INFO]   Jumlah <= 150, split region...
+[2026-06-22 18:04:21][INFO]   Split: 43 atas + 28 bawah → 66 after dedup
+[2026-06-22 18:04:21][INFO]   Rekognition: 66 kotak
+[2026-06-22 18:04:21][INFO]   Qwen qwen3-vl-235b-a22b-instruct (utama)
+[2026-06-22 18:04:31][WARN]   jumlah kotak (66) < jumlah teks (80)
+[2026-06-22 18:04:31][INFO]   Output: D:\PROJECT-15\OUTPUT\PINYIN_JSON_DS\KATERN 10\222.json
+[2026-06-22 18:04:31][INFO] 
+[6/24] 224.png
+[2026-06-22 18:04:35][INFO]   Full image: 185 detections → 66 boxes
+[2026-06-22 18:04:35][INFO]   Jumlah <= 150, split region...
+[2026-06-22 18:04:40][INFO]   Split: 66 atas + 48 bawah → 111 after dedup
+[2026-06-22 18:04:40][INFO]   Rekognition: 111 kotak
+[2026-06-22 18:04:40][INFO]   Qwen qwen3-vl-235b-a22b-instruct (utama)
+[2026-06-22 18:04:46][WARN]   jumlah kotak (111) > jumlah teks (0)
+[2026-06-22 18:04:46][INFO]   Output: D:\PROJECT-15\OUTPUT\PINYIN_JSON_DS\KATERN 10\224.json
+[2026-06-22 18:04:46][INFO] 
+[7/24] 225.png
+[2026-06-22 18:04:49][INFO]   Full image: 197 detections → 64 boxes
+[2026-06-22 18:04:49][INFO]   Jumlah <= 150, split region...
+[2026-06-22 18:04:53][INFO]   Split: 63 atas + 30 bawah → 93 after dedup
+[2026-06-22 18:04:53][INFO]   Rekognition: 93 kotak
+[2026-06-22 18:04:53][INFO]   Qwen qwen3-vl-235b-a22b-instruct (utama)
+[2026-06-22 18:05:07][WARN]   jumlah kotak (93) < jumlah teks (98)
+[2026-06-22 18:05:07][INFO]   Output: D:\PROJECT-15\OUTPUT\PINYIN_JSON_DS\KATERN 10\225.json
+[2026-06-22 18:05:07][INFO] 
+[8/24] 226.png
+[2026-06-22 18:05:11][INFO]   Full image: 198 detections → 60 boxes
+[2026-06-22 18:05:11][INFO]   Jumlah <= 150, split region...
+[2026-06-22 18:05:15][INFO]   Split: 59 atas + 36 bawah → 95 after dedup
+[2026-06-22 18:05:15][INFO]   Rekognition: 95 kotak
+[2026-06-22 18:05:15][INFO]   Qwen qwen3-vl-235b-a22b-instruct (utama)
+[2026-06-22 18:05:29][WARN]   jumlah kotak (95) < jumlah teks (116)
+[2026-06-22 18:05:29][INFO]   Output: D:\PROJECT-15\OUTPUT\PINYIN_JSON_DS\KATERN 10\226.json
+[2026-06-22 18:05:29][INFO] 
+[9/24] 227.png
+[2026-06-22 18:05:32][INFO]   Full image: 189 detections → 59 boxes
+[2026-06-22 18:05:32][INFO]   Jumlah <= 150, split region...
+[2026-06-22 18:05:36][INFO]   Split: 64 atas + 52 bawah → 113 after dedup
+[2026-06-22 18:05:36][INFO]   Rekognition: 113 kotak
+[2026-06-22 18:05:36][INFO]   Qwen qwen3-vl-235b-a22b-instruct (utama)
+[2026-06-22 18:05:54][WARN]   jumlah kotak (113) < jumlah teks (116)
+[2026-06-22 18:05:54][INFO]   Output: D:\PROJECT-15\OUTPUT\PINYIN_JSON_DS\KATERN 10\227.json
+[2026-06-22 18:05:54][INFO] 
+[10/24] 228.png
+[2026-06-22 18:05:57][INFO]   Full image: 194 detections → 70 boxes
+[2026-06-22 18:05:57][INFO]   Jumlah <= 150, split region...
+[2026-06-22 18:06:01][INFO]   Split: 65 atas + 44 bawah → 109 after dedup
+[2026-06-22 18:06:01][INFO]   Rekognition: 109 kotak
+[2026-06-22 18:06:02][INFO]   Qwen qwen3-vl-235b-a22b-instruct (utama)
+[2026-06-22 18:06:16][WARN]   jumlah kotak (109) < jumlah teks (119)
+[2026-06-22 18:06:16][INFO]   Output: D:\PROJECT-15\OUTPUT\PINYIN_JSON_DS\KATERN 10\228.json
+[2026-06-22 18:06:16][INFO] 
+[11/24] 229.png
+[2026-06-22 18:06:23][INFO]   Full image: 187 detections → 61 boxes
+[2026-06-22 18:06:23][INFO]   Jumlah <= 150, split region...
+[2026-06-22 18:06:29][INFO]   Split: 61 atas + 40 bawah → 101 after dedup
+[2026-06-22 18:06:29][INFO]   Rekognition: 101 kotak
+[2026-06-22 18:06:29][INFO]   Qwen qwen3-vl-235b-a22b-instruct (utama)
+[2026-06-22 18:06:46][WARN]   jumlah kotak (101) < jumlah teks (113)
+[2026-06-22 18:06:46][INFO]   Output: D:\PROJECT-15\OUTPUT\PINYIN_JSON_DS\KATERN 10\229.json
+[2026-06-22 18:06:46][INFO] 
+[12/24] 230.png
+[2026-06-22 18:06:50][INFO]   Full image: 194 detections → 71 boxes
+[2026-06-22 18:06:50][INFO]   Jumlah <= 150, split region...
+[2026-06-22 18:06:54][INFO]   Split: 72 atas + 47 bawah → 116 after dedup
+[2026-06-22 18:06:54][INFO]   Rekognition: 116 kotak
+[2026-06-22 18:06:54][INFO]   Qwen qwen3-vl-235b-a22b-instruct (utama)
+[2026-06-22 18:07:00][WARN]   jumlah kotak (116) > jumlah teks (0)
+[2026-06-22 18:07:00][INFO]   Output: D:\PROJECT-15\OUTPUT\PINYIN_JSON_DS\KATERN 10\230.json
+[2026-06-22 18:07:00][INFO] 
+[13/24] 231.png
+[2026-06-22 18:07:04][INFO]   Full image: 196 detections → 70 boxes
+[2026-06-22 18:07:04][INFO]   Jumlah <= 150, split region...
+[2026-06-22 18:07:07][INFO]   Split: 63 atas + 11 bawah → 74 after dedup
+[2026-06-22 18:07:07][INFO]   Rekognition: 74 kotak
+[2026-06-22 18:07:07][INFO]   Qwen qwen3-vl-235b-a22b-instruct (utama)
+[2026-06-22 18:07:18][WARN]   jumlah kotak (74) < jumlah teks (76)
+[2026-06-22 18:07:18][INFO]   Output: D:\PROJECT-15\OUTPUT\PINYIN_JSON_DS\KATERN 10\231.json
+[2026-06-22 18:07:18][INFO] 
+[14/24] 232.png
+[2026-06-22 18:07:21][INFO]   Full image: 197 detections → 66 boxes
+[2026-06-22 18:07:21][INFO]   Jumlah <= 150, split region...
+[2026-06-22 18:07:25][INFO]   Split: 74 atas + 14 bawah → 88 after dedup
+[2026-06-22 18:07:25][INFO]   Rekognition: 88 kotak
+[2026-06-22 18:07:25][INFO]   Qwen qwen3-vl-235b-a22b-instruct (utama)
+[2026-06-22 18:07:38][INFO]   Merge 1:1 (88)
+[2026-06-22 18:07:38][INFO]   Output: D:\PROJECT-15\OUTPUT\PINYIN_JSON_DS\KATERN 10\232.json
+[2026-06-22 18:07:38][INFO] 
+[15/24] 233.png
+[2026-06-22 18:07:41][INFO]   Full image: 195 detections → 68 boxes
+[2026-06-22 18:07:41][INFO]   Jumlah <= 150, split region...
+[2026-06-22 18:07:45][INFO]   Split: 69 atas + 16 bawah → 85 after dedup
+[2026-06-22 18:07:45][INFO]   Rekognition: 85 kotak
+[2026-06-22 18:07:45][INFO]   Qwen qwen3-vl-235b-a22b-instruct (utama)
+[2026-06-22 18:07:56][WARN]   jumlah kotak (85) < jumlah teks (86)
+[2026-06-22 18:07:56][INFO]   Output: D:\PROJECT-15\OUTPUT\PINYIN_JSON_DS\KATERN 10\233.json
+[2026-06-22 18:07:56][INFO] 
+[16/24] 234.png
+[2026-06-22 18:07:59][INFO]   Full image: 197 detections → 73 boxes
+[2026-06-22 18:07:59][INFO]   Jumlah <= 150, split region...
+[2026-06-22 18:08:03][INFO]   Split: 71 atas + 10 bawah → 79 after dedup
+[2026-06-22 18:08:03][INFO]   Rekognition: 79 kotak
+[2026-06-22 18:08:03][INFO]   Qwen qwen3-vl-235b-a22b-instruct (utama)
+[2026-06-22 18:08:19][WARN]   jumlah kotak (79) < jumlah teks (80)
+[2026-06-22 18:08:19][INFO]   Output: D:\PROJECT-15\OUTPUT\PINYIN_JSON_DS\KATERN 10\234.json
+[2026-06-22 18:08:19][INFO] 
+[17/24] 235.png
+[2026-06-22 18:08:23][INFO]   Full image: 198 detections → 59 boxes
+[2026-06-22 18:08:23][INFO]   Jumlah <= 150, split region...
+[2026-06-22 18:08:27][INFO]   Split: 61 atas + 17 bawah → 78 after dedup
+[2026-06-22 18:08:27][INFO]   Rekognition: 78 kotak
+[2026-06-22 18:08:27][INFO]   Qwen qwen3-vl-235b-a22b-instruct (utama)
+[2026-06-22 18:08:42][WARN]   jumlah kotak (78) < jumlah teks (90)
+[2026-06-22 18:08:42][INFO]   Output: D:\PROJECT-15\OUTPUT\PINYIN_JSON_DS\KATERN 10\235.json
+[2026-06-22 18:08:42][INFO] 
+[18/24] 236.png
+[2026-06-22 18:08:45][INFO]   Full image: 199 detections → 68 boxes
+[2026-06-22 18:08:45][INFO]   Jumlah <= 150, split region...
+[2026-06-22 18:08:49][INFO]   Split: 75 atas + 25 bawah → 100 after dedup
+[2026-06-22 18:08:49][INFO]   Rekognition: 100 kotak
+[2026-06-22 18:08:49][INFO]   Qwen qwen3-vl-235b-a22b-instruct (utama)
+[2026-06-22 18:09:03][WARN]   jumlah kotak (100) > jumlah teks (94)
+[2026-06-22 18:09:03][INFO]   Output: D:\PROJECT-15\OUTPUT\PINYIN_JSON_DS\KATERN 10\236.json
+[2026-06-22 18:09:03][INFO] 
+[19/24] 237.png
+[2026-06-22 18:09:06][INFO]   Full image: 192 detections → 73 boxes
+[2026-06-22 18:09:06][INFO]   Jumlah <= 150, split region...
+[2026-06-22 18:09:09][INFO]   Split: 72 atas + 5 bawah → 77 after dedup
+[2026-06-22 18:09:09][INFO]   Rekognition: 77 kotak
+[2026-06-22 18:09:09][INFO]   Qwen qwen3-vl-235b-a22b-instruct (utama)
+[2026-06-22 18:09:20][WARN]   jumlah kotak (77) > jumlah teks (75)
+[2026-06-22 18:09:20][INFO]   Output: D:\PROJECT-15\OUTPUT\PINYIN_JSON_DS\KATERN 10\237.json
+[2026-06-22 18:09:20][INFO] 
+[20/24] 238.png
+[2026-06-22 18:09:23][INFO]   Full image: 198 detections → 62 boxes
+[2026-06-22 18:09:23][INFO]   Jumlah <= 150, split region...
+[2026-06-22 18:09:27][INFO]   Split: 70 atas + 27 bawah → 96 after dedup
+[2026-06-22 18:09:27][INFO]   Rekognition: 96 kotak
+[2026-06-22 18:09:27][INFO]   Qwen qwen3-vl-235b-a22b-instruct (utama)
+[2026-06-22 18:09:40][WARN]   jumlah kotak (96) > jumlah teks (94)
+[2026-06-22 18:09:40][INFO]   Output: D:\PROJECT-15\OUTPUT\PINYIN_JSON_DS\KATERN 10\238.json
+[2026-06-22 18:09:40][INFO] 
+[21/24] 239.png
+[2026-06-22 18:09:43][INFO]   Full image: 196 detections → 75 boxes
+[2026-06-22 18:09:43][INFO]   Jumlah <= 150, split region...
+[2026-06-22 18:09:47][INFO]   Split: 73 atas + 7 bawah → 80 after dedup
+[2026-06-22 18:09:47][INFO]   Rekognition: 80 kotak
+[2026-06-22 18:09:47][INFO]   Qwen qwen3-vl-235b-a22b-instruct (utama)
+[2026-06-22 18:10:02][WARN]   jumlah kotak (80) > jumlah teks (79)
+[2026-06-22 18:10:02][INFO]   Output: D:\PROJECT-15\OUTPUT\PINYIN_JSON_DS\KATERN 10\239.json
+[2026-06-22 18:10:02][INFO] 
+[22/24] 240.png
+[2026-06-22 18:10:06][INFO]   Full image: 197 detections → 69 boxes
+[2026-06-22 18:10:06][INFO]   Jumlah <= 150, split region...
+[2026-06-22 18:10:09][INFO]   Split: 67 atas + 10 bawah → 77 after dedup
+[2026-06-22 18:10:09][INFO]   Rekognition: 77 kotak
+[2026-06-22 18:10:09][INFO]   Qwen qwen3-vl-235b-a22b-instruct (utama)
+[2026-06-22 18:10:23][INFO]   Merge 1:1 (77)
+[2026-06-22 18:10:23][INFO]   Output: D:\PROJECT-15\OUTPUT\PINYIN_JSON_DS\KATERN 10\240.json
+[2026-06-22 18:10:23][INFO] 
+[23/24] 241.png
+[2026-06-22 18:10:26][INFO]   Full image: 197 detections → 73 boxes
+[2026-06-22 18:10:26][INFO]   Jumlah <= 150, split region...
+[2026-06-22 18:10:30][INFO]   Split: 73 atas + 4 bawah → 77 after dedup
+[2026-06-22 18:10:30][INFO]   Rekognition: 77 kotak
+[2026-06-22 18:10:30][INFO]   Qwen qwen3-vl-235b-a22b-instruct (utama)
+[2026-06-22 18:10:50][WARN]   jumlah kotak (77) > jumlah teks (74)
+[2026-06-22 18:10:50][INFO]   Output: D:\PROJECT-15\OUTPUT\PINYIN_JSON_DS\KATERN 10\241.json
+[2026-06-22 18:10:50][INFO] 
+[24/24] 242.png
+[2026-06-22 18:10:52][INFO]   Full image: 161 detections → 56 boxes
+[2026-06-22 18:10:52][INFO]   Jumlah <= 150, split region...
+[2026-06-22 18:10:56][INFO]   Split: 41 atas + 21 bawah → 59 after dedup
+[2026-06-22 18:10:56][INFO]   Rekognition: 59 kotak
+[2026-06-22 18:10:56][INFO]   Qwen qwen3-vl-235b-a22b-instruct (utama)
+[2026-06-22 18:11:11][WARN]   jumlah kotak (59) < jumlah teks (69)
+[2026-06-22 18:11:11][INFO]   Output: D:\PROJECT-15\OUTPUT\PINYIN_JSON_DS\KATERN 10\242.json
+[2026-06-22 18:11:11][INFO] 
+[KATERN 10] Selesai: 24 OK, 0 skip, 0 gagal
+[2026-06-22 18:11:11][INFO] JSON: D:\PROJECT-15\OUTPUT\PINYIN_JSON_DS\KATERN 10
+[2026-06-22 18:39:08][INFO] Katern 'KATERN 10': 24 halaman
+[2026-06-22 18:39:09][INFO] AWS Rekognition OK
+[2026-06-22 18:39:12][INFO] 
+[1/24] 000.png
+[2026-06-22 18:39:15][INFO]   Full image: 6 detections → 1 boxes
+[2026-06-22 18:39:15][INFO]   Jumlah <= 150, split region...
+[2026-06-22 18:39:18][INFO]   Split: 0 atas + 0 bawah → 0 after dedup
+[2026-06-22 18:39:18][INFO]   Rekognition: 0 kotak
+[2026-06-22 18:39:18][INFO]   OpenCV: 213 kontur
+[2026-06-22 18:39:18][INFO]   Ganti dengan OpenCV global: 213 kotak
+[2026-06-22 18:39:18][INFO]   Qwen qwen3-vl-235b-a22b-instruct (utama)
+[2026-06-22 18:39:31][WARN]   jumlah kotak (213) > jumlah teks (0)
+[2026-06-22 18:39:31][INFO]   Output: D:\PROJECT-15\OUTPUT\PINYIN_JSON_REPLIT\KATERN 10\000.json | pinyin=0 null=0
+[2026-06-22 18:39:31][INFO] 
+[2/24] 219.png
+[2026-06-22 18:39:38][INFO]   Full image: 198 detections → 69 boxes
+[2026-06-22 18:39:38][INFO]   Jumlah <= 150, split region...
+[2026-06-22 18:39:45][INFO]   Split: 69 atas + 48 bawah → 112 after dedup
+[2026-06-22 18:39:45][INFO]   Rekognition: 112 kotak
+[2026-06-22 18:39:45][INFO]   Qwen qwen3-vl-235b-a22b-instruct (utama)
+[2026-06-22 18:40:11][INFO]   Gap 8 box, memulai retry bertarget...
+[2026-06-22 18:40:18][INFO]   Retry region y>=2833 (70%): 80 det → 7 baru
+[2026-06-22 18:40:19][INFO]   Retry region y>=3238 (80%): 35 det → 1 baru
+[2026-06-22 18:40:19][INFO]   Retry berhasil: +8 box baru
+[2026-06-22 18:40:19][INFO]   Merge 1:1 (120)
+[2026-06-22 18:40:19][WARN]   Koreksi nonsensical ditemukan: ['KOREKSI_SAMA (before==after): wú (wú)', 'KOREKSI_SAMA (before==after): zhǒng (zhǒng)', 'KOREKSI_SAMA (before==after): chuàng (chuàng)', 'KOREKSI_SAMA (before==after): shì (shì)', 'KOREKSI_SAMA (before==after): jiè (jiè)', 'KOREKSI_SAMA (before==after): míng (míng)', 'KOREKSI_SAMA (before==after): shàng (shàng)', 'KOREKSI_SAMA (before==after): shǒu (shǒu)', 'KOREKSI_SAMA (before==after): rú (rú)', 'KOREKSI_SAMA (before==after): lái (lái)', 'KOREKSI_SAMA (before==after): pǐ (pǐ)', 'KOREKSI_SAMA (before==after): shòu (shòu)', 'KOREKSI_SAMA (before==after): na (na)', 'KOREKSI_SAMA (before==after): luó (luó)', 'KOREKSI_SAMA (before==after): zhàng (zhàng)', 'KOREKSI_SAMA (before==after): ài (ài)', 'KOREKSI_SAMA (before==after): fā (fā)', 'KOREKSI_SAMA (before==after): pú (pú)', 'KOREKSI_SAMA (before==after): sà (sà)', 'KOREKSI_SAMA (before==after): ā (ā)', 'KOREKSI_SAMA (before==after): nòu (nòu)', 'KOREKSI_SAMA (before==after): duō (duō)', 'KOREKSI_SAMA (before==after): sān (sān)', 'KOREKSI_SAMA (before==after): miào (miào)', 'KOREKSI_SAMA (before==after): tí (tí)', 'KOREKSI_SAMA (before==after): jì (jì)', 'KOREKSI_SAMA (before==after): yán (yán)', 'KOREKSI_SAMA (before==after): shí (shí)', 'KOREKSI_SAMA (before==after): fāng (fāng)', 'KOREKSI_SAMA (before==after): chēng (chēng)', 'KOREKSI_SAMA (before==after): fó (fó)', 'KOREKSI_SAMA (before==after): huá (huá)', 'KOREKSI_SAMA (before==after): chéng (chéng)', 'KOREKSI_SAMA (before==after): jiù (jiù)', 'KOREKSI_SAMA (before==after): shèng (shèng)', 'KOREKSI_SAMA (before==after): quē (quē)', 'KOREKSI_SAMA (before==after): fèn (fèn)', 'KOREKSI_SAMA (before==after): xùn (xùn)', 'KOREKSI_SAMA (before==after): zēng (zēng)', 'KOREKSI_SAMA (before==after): wáng (wáng)', 'KOREKSI_SAMA (before==after): bǎo (bǎo)', 'KOREKSI_SAMA (before==after): huǒ (huǒ)']
+[2026-06-22 18:40:19][INFO]   Output: D:\PROJECT-15\OUTPUT\PINYIN_JSON_REPLIT\KATERN 10\219.json | pinyin=120 null=0
+[2026-06-22 18:40:19][INFO] 
+[3/24] 220.png
+[2026-06-22 18:40:23][INFO]   Full image: 196 detections → 65 boxes
+[2026-06-22 18:40:23][INFO]   Jumlah <= 150, split region...
+[2026-06-22 18:40:26][INFO]   Split: 64 atas + 37 bawah → 97 after dedup
+[2026-06-22 18:40:26][INFO]   Rekognition: 97 kotak
+[2026-06-22 18:40:26][INFO]   Qwen qwen3-vl-235b-a22b-instruct (utama)
+[2026-06-22 18:40:37][INFO]   Gap 5 box, memulai retry bertarget...
+[2026-06-22 18:40:39][INFO]   Retry region y>=2881 (70%): 56 det → 5 baru
+[2026-06-22 18:40:39][INFO]   Retry berhasil: +5 box baru
+[2026-06-22 18:40:39][INFO]   Merge 1:1 (102)
+[2026-06-22 18:40:39][INFO]   Output: D:\PROJECT-15\OUTPUT\PINYIN_JSON_REPLIT\KATERN 10\220.json | pinyin=102 null=0
+[2026-06-22 18:40:39][INFO] 
+[4/24] 221.png
+[2026-06-22 18:40:43][INFO]   Full image: 197 detections → 68 boxes
+[2026-06-22 18:40:43][INFO]   Jumlah <= 150, split region...
+[2026-06-22 18:40:49][INFO]   Split: 71 atas + 37 bawah → 103 after dedup
+[2026-06-22 18:40:49][INFO]   Rekognition: 103 kotak
+[2026-06-22 18:40:49][INFO]   Qwen qwen3-vl-235b-a22b-instruct (utama)
+[2026-06-22 18:41:12][INFO]   Gap 2 box, memulai retry bertarget...
+[2026-06-22 18:41:13][INFO]   Retry region y>=2814 (70%): 69 det → 4 baru
+[2026-06-22 18:41:13][INFO]   Retry berhasil: +4 box baru
+[2026-06-22 18:41:13][WARN]   jumlah kotak (107) > jumlah teks (105)
+[2026-06-22 18:41:13][INFO]   Output: D:\PROJECT-15\OUTPUT\PINYIN_JSON_REPLIT\KATERN 10\221.json | pinyin=105 null=0
+[2026-06-22 18:41:13][INFO] 
+[5/24] 222.png
+[2026-06-22 18:41:16][INFO]   Full image: 194 detections → 62 boxes
+[2026-06-22 18:41:16][INFO]   Jumlah <= 150, split region...
+[2026-06-22 18:41:20][INFO]   Split: 43 atas + 28 bawah → 66 after dedup
+[2026-06-22 18:41:20][INFO]   Rekognition: 66 kotak
+[2026-06-22 18:41:20][INFO]   Qwen qwen3-vl-235b-a22b-instruct (utama)
+[2026-06-22 18:41:31][INFO]   Gap 14 box, memulai retry bertarget...
+[2026-06-22 18:41:33][INFO]   Retry region y>=2804 (70%): 48 det → 2 baru
+[2026-06-22 18:41:35][INFO]   Retry region y>=3204 (80%): 26 det → 0 baru
+[2026-06-22 18:41:36][INFO]   Retry region y>=2403 (60%): 67 det → 1 baru
+[2026-06-22 18:41:36][INFO]   OpenCV: 128 kontur
+[2026-06-22 18:41:36][INFO]   OpenCV fallback region y>=2403: 125 baru
+[2026-06-22 18:41:36][INFO]   Retry berhasil: +128 box baru
+[2026-06-22 18:41:36][WARN]   jumlah kotak (194) > jumlah teks (80)
+[2026-06-22 18:41:36][INFO]   Output: D:\PROJECT-15\OUTPUT\PINYIN_JSON_REPLIT\KATERN 10\222.json | pinyin=80 null=0
+[2026-06-22 18:41:36][INFO] 
+[6/24] 224.png
+[2026-06-22 18:41:42][INFO]   Full image: 185 detections → 66 boxes
+[2026-06-22 18:41:42][INFO]   Jumlah <= 150, split region...
+[2026-06-22 18:41:48][INFO]   Split: 66 atas + 48 bawah → 111 after dedup
+[2026-06-22 18:41:48][INFO]   Rekognition: 111 kotak
+[2026-06-22 18:41:48][INFO]   Qwen qwen3-vl-235b-a22b-instruct (utama)
+[2026-06-22 18:42:11][INFO]   Gap 8 box, memulai retry bertarget...
+[2026-06-22 18:42:12][INFO]   Retry region y>=2853 (70%): 78 det → 4 baru
+[2026-06-22 18:42:13][INFO]   Retry region y>=3260 (80%): 47 det → 2 baru
+[2026-06-22 18:42:16][INFO]   Retry region y>=2445 (60%): 117 det → 5 baru
+[2026-06-22 18:42:16][INFO]   Retry berhasil: +11 box baru
+[2026-06-22 18:42:16][WARN]   jumlah kotak (122) > jumlah teks (119)
+[2026-06-22 18:42:16][INFO]   Output: D:\PROJECT-15\OUTPUT\PINYIN_JSON_REPLIT\KATERN 10\224.json | pinyin=119 null=0
+[2026-06-22 18:42:16][INFO] 
+[7/24] 225.png
+[2026-06-22 18:42:20][INFO]   Full image: 197 detections → 64 boxes
+[2026-06-22 18:42:20][INFO]   Jumlah <= 150, split region...
+[2026-06-22 18:42:24][INFO]   Split: 63 atas + 30 bawah → 93 after dedup
+[2026-06-22 18:42:24][INFO]   Rekognition: 93 kotak
+[2026-06-22 18:42:24][INFO]   Qwen qwen3-vl-235b-a22b-instruct (utama)
+[2026-06-22 18:42:38][INFO]   Gap 5 box, memulai retry bertarget...
+[2026-06-22 18:42:39][INFO]   Retry region y>=2807 (70%): 50 det → 6 baru
+[2026-06-22 18:42:39][INFO]   Retry berhasil: +6 box baru
+[2026-06-22 18:42:39][WARN]   jumlah kotak (99) > jumlah teks (98)
+[2026-06-22 18:42:39][WARN]   Koreksi nonsensical ditemukan: ['KOREKSI_SAMA (before==after): wú (wú)', 'KOREKSI_SAMA (before==after): rú (rú)', 'KOREKSI_SAMA (before==after): lái (lái)', 'KOREKSI_SAMA (before==after): shòu (shòu)', 'KOREKSI_SAMA (before==after): míng (míng)', 'KOREKSI_SAMA (before==after): sàn (sàn)', 'KOREKSI_SAMA (before==after): huá (huá)', 'KOREKSI_SAMA (before==after): pú (pú)', 'KOREKSI_SAMA (before==after): shàn (shàn)', 'KOREKSI_SAMA (before==after): zhù (zhù)', 'KOREKSI_SAMA (before==after): bǎo (bǎo)', 'KOREKSI_SAMA (before==after): jù (jù)', 'KOREKSI_SAMA (before==after): yào (yào)', 'KOREKSI_SAMA (before==after): wáng (wáng)', 'KOREKSI_SAMA (before==after): xiāng (xiāng)', 'KOREKSI_SAMA (before==after): guāng (guāng)', 'KOREKSI_SAMA (before==after): suō (suō)', 'KOREKSI_SAMA (before==after): zì (zì)', 'KOREKSI_SAMA (before==after): zài (zài)', 'KOREKSI_SAMA (before==after): shèng (shèng)', 'KOREKSI_SAMA (before==after): huì (huì)']
+[2026-06-22 18:42:39][INFO]   Output: D:\PROJECT-15\OUTPUT\PINYIN_JSON_REPLIT\KATERN 10\225.json | pinyin=98 null=0
+[2026-06-22 18:42:39][INFO] 
+[8/24] 226.png
+[2026-06-22 18:42:42][INFO]   Full image: 198 detections → 60 boxes
+[2026-06-22 18:42:42][INFO]   Jumlah <= 150, split region...
+[2026-06-22 18:42:46][INFO]   Split: 59 atas + 36 bawah → 95 after dedup
+[2026-06-22 18:42:46][INFO]   Rekognition: 95 kotak
+[2026-06-22 18:42:46][INFO]   Qwen qwen3-vl-235b-a22b-instruct (utama)
+[2026-06-22 18:42:59][INFO]   Gap 21 box, memulai retry bertarget...
+[2026-06-22 18:43:00][INFO]   Retry region y>=2843 (70%): 55 det → 4 baru
+[2026-06-22 18:43:01][INFO]   Retry region y>=3249 (80%): 39 det → 2 baru
+[2026-06-22 18:43:02][INFO]   Retry region y>=2437 (60%): 84 det → 1 baru
+[2026-06-22 18:43:02][INFO]   OpenCV: 172 kontur
+[2026-06-22 18:43:02][INFO]   OpenCV fallback region y>=2437: 168 baru
+[2026-06-22 18:43:02][INFO]   Retry berhasil: +175 box baru
+[2026-06-22 18:43:02][WARN]   jumlah kotak (270) > jumlah teks (116)
+[2026-06-22 18:43:02][WARN]   Koreksi nonsensical ditemukan: ['KOREKSI_SAMA (before==after): wú (wú)']
+[2026-06-22 18:43:02][INFO]   Output: D:\PROJECT-15\OUTPUT\PINYIN_JSON_REPLIT\KATERN 10\226.json | pinyin=116 null=0
+[2026-06-22 18:43:02][INFO] 
+[9/24] 227.png
+[2026-06-22 18:43:07][INFO]   Full image: 189 detections → 59 boxes
+[2026-06-22 18:43:07][INFO]   Jumlah <= 150, split region...
+[2026-06-22 18:43:12][INFO]   Split: 64 atas + 52 bawah → 113 after dedup
+[2026-06-22 18:43:12][INFO]   Rekognition: 113 kotak
+[2026-06-22 18:43:12][INFO]   Qwen qwen3-vl-235b-a22b-instruct (utama)
+[2026-06-22 18:43:26][WARN]   jumlah kotak (113) > jumlah teks (102)
+[2026-06-22 18:43:26][INFO]   Output: D:\PROJECT-15\OUTPUT\PINYIN_JSON_REPLIT\KATERN 10\227.json | pinyin=102 null=0
+[2026-06-22 18:43:26][INFO] 
+[10/24] 228.png
+[2026-06-22 18:43:29][INFO]   Full image: 194 detections → 70 boxes
+[2026-06-22 18:43:29][INFO]   Jumlah <= 150, split region...
+[2026-06-22 18:43:34][INFO]   Split: 65 atas + 44 bawah → 109 after dedup
+[2026-06-22 18:43:34][INFO]   Rekognition: 109 kotak
+[2026-06-22 18:43:34][INFO]   Qwen qwen3-vl-235b-a22b-instruct (utama)
+[2026-06-22 18:43:53][INFO]   Gap 10 box, memulai retry bertarget...
+[2026-06-22 18:43:55][INFO]   Retry region y>=2819 (70%): 83 det → 5 baru
+[2026-06-22 18:43:56][INFO]   Retry region y>=3222 (80%): 47 det → 1 baru
+[2026-06-22 18:43:59][INFO]   Retry region y>=2416 (60%): 123 det → 3 baru
+[2026-06-22 18:43:59][INFO]   OpenCV: 213 kontur
+[2026-06-22 18:43:59][INFO]   OpenCV fallback region y>=2416: 210 baru
+[2026-06-22 18:43:59][INFO]   Retry berhasil: +219 box baru
+[2026-06-22 18:43:59][WARN]   jumlah kotak (328) > jumlah teks (119)
+[2026-06-22 18:43:59][INFO]   Output: D:\PROJECT-15\OUTPUT\PINYIN_JSON_REPLIT\KATERN 10\228.json | pinyin=119 null=0
+[2026-06-22 18:43:59][INFO] 
+[11/24] 229.png
+[2026-06-22 18:44:03][INFO]   Full image: 187 detections → 61 boxes
+[2026-06-22 18:44:03][INFO]   Jumlah <= 150, split region...
+[2026-06-22 18:44:08][INFO]   Split: 61 atas + 40 bawah → 101 after dedup
+[2026-06-22 18:44:08][INFO]   Rekognition: 101 kotak
+[2026-06-22 18:44:08][INFO]   Qwen qwen3-vl-235b-a22b-instruct (utama)
+[2026-06-22 18:44:15][WARN]   jumlah kotak (101) > jumlah teks (0)
+[2026-06-22 18:44:15][INFO]   Output: D:\PROJECT-15\OUTPUT\PINYIN_JSON_REPLIT\KATERN 10\229.json | pinyin=0 null=0
+[2026-06-22 18:44:15][INFO] 
+[12/24] 230.png
+[2026-06-22 18:44:18][INFO]   Full image: 194 detections → 71 boxes
+[2026-06-22 18:44:19][INFO]   Jumlah <= 150, split region...
+[2026-06-22 18:44:23][INFO]   Split: 72 atas + 47 bawah → 116 after dedup
+[2026-06-22 18:44:23][INFO]   Rekognition: 116 kotak
+[2026-06-22 18:44:23][INFO]   Qwen qwen3-vl-235b-a22b-instruct (utama)
+[2026-06-22 18:44:38][INFO]   Gap 6 box, memulai retry bertarget...
+[2026-06-22 18:44:40][INFO]   Retry region y>=2817 (70%): 75 det → 4 baru
+[2026-06-22 18:44:40][INFO]   Retry region y>=3220 (80%): 46 det → 2 baru
+[2026-06-22 18:44:40][INFO]   Retry berhasil: +6 box baru
+[2026-06-22 18:44:40][INFO]   Merge 1:1 (122)
+[2026-06-22 18:44:41][INFO]   Output: D:\PROJECT-15\OUTPUT\PINYIN_JSON_REPLIT\KATERN 10\230.json | pinyin=122 null=0
+[2026-06-22 18:44:41][INFO] 
+[13/24] 231.png
+[2026-06-22 18:44:44][INFO]   Full image: 196 detections → 70 boxes
+[2026-06-22 18:44:44][INFO]   Jumlah <= 150, split region...
+[2026-06-22 18:44:47][INFO]   Split: 63 atas + 11 bawah → 74 after dedup
+[2026-06-22 18:44:47][INFO]   Rekognition: 74 kotak
+[2026-06-22 18:44:47][INFO]   Qwen qwen3-vl-235b-a22b-instruct (utama)
+[2026-06-22 18:44:57][INFO]   Gap 2 box, memulai retry bertarget...
+[2026-06-22 18:44:58][INFO]   Retry region y>=2817 (70%): 0 det → 0 baru
+[2026-06-22 18:44:58][INFO]   Retry region y>=3220 (80%): 0 det → 0 baru
+[2026-06-22 18:44:59][INFO]   Retry region y>=2415 (60%): 8 det → 0 baru
+[2026-06-22 18:44:59][INFO]   OpenCV: 15 kontur
+[2026-06-22 18:44:59][INFO]   OpenCV fallback region y>=2415: 15 baru
+[2026-06-22 18:44:59][INFO]   Retry berhasil: +15 box baru
+[2026-06-22 18:44:59][WARN]   jumlah kotak (89) > jumlah teks (76)
+[2026-06-22 18:44:59][INFO]   Output: D:\PROJECT-15\OUTPUT\PINYIN_JSON_REPLIT\KATERN 10\231.json | pinyin=76 null=0
+[2026-06-22 18:44:59][INFO] 
+[14/24] 232.png
+[2026-06-22 18:45:03][INFO]   Full image: 197 detections → 66 boxes
+[2026-06-22 18:45:03][INFO]   Jumlah <= 150, split region...
+[2026-06-22 18:45:07][INFO]   Split: 74 atas + 14 bawah → 88 after dedup
+[2026-06-22 18:45:07][INFO]   Rekognition: 88 kotak
+[2026-06-22 18:45:07][INFO]   Qwen qwen3-vl-235b-a22b-instruct (utama)
+[2026-06-22 18:45:20][INFO]   Merge 1:1 (88)
+[2026-06-22 18:45:20][WARN]   Koreksi nonsensical ditemukan: ['KOREKSI_SAMA (before==after): wú (wú)', 'KOREKSI_SAMA (before==after): fó (fó)']
+[2026-06-22 18:45:20][INFO]   Output: D:\PROJECT-15\OUTPUT\PINYIN_JSON_REPLIT\KATERN 10\232.json | pinyin=88 null=0
+[2026-06-22 18:45:20][INFO] 
+[15/24] 233.png
+[2026-06-22 18:45:23][INFO]   Full image: 195 detections → 68 boxes
+[2026-06-22 18:45:23][INFO]   Jumlah <= 150, split region...
+[2026-06-22 18:45:27][INFO]   Split: 69 atas + 16 bawah → 85 after dedup
+[2026-06-22 18:45:27][INFO]   Rekognition: 85 kotak
+[2026-06-22 18:45:27][INFO]   Qwen qwen3-vl-235b-a22b-instruct (utama)
+[2026-06-22 18:45:38][INFO]   Gap 1 box, memulai retry bertarget...
+[2026-06-22 18:45:40][INFO]   Retry region y>=2819 (70%): 6 det → 0 baru
+[2026-06-22 18:45:40][INFO]   Retry region y>=3222 (80%): 0 det → 0 baru
+[2026-06-22 18:45:41][INFO]   Retry region y>=2416 (60%): 12 det → 1 baru
+[2026-06-22 18:45:41][INFO]   Retry berhasil: +1 box baru
+[2026-06-22 18:45:41][INFO]   Merge 1:1 (86)
+[2026-06-22 18:45:41][INFO]   Output: D:\PROJECT-15\OUTPUT\PINYIN_JSON_REPLIT\KATERN 10\233.json | pinyin=86 null=0
+[2026-06-22 18:45:41][INFO] 
+[16/24] 234.png
+[2026-06-22 18:45:44][INFO]   Full image: 197 detections → 73 boxes
+[2026-06-22 18:45:44][INFO]   Jumlah <= 150, split region...
+[2026-06-22 18:45:48][INFO]   Split: 71 atas + 10 bawah → 79 after dedup
+[2026-06-22 18:45:48][INFO]   Rekognition: 79 kotak
+[2026-06-22 18:45:48][INFO]   Qwen qwen3-vl-235b-a22b-instruct (utama)
+[2026-06-22 18:46:04][INFO]   Gap 1 box, memulai retry bertarget...
+[2026-06-22 18:46:04][INFO]   Retry region y>=2832 (70%): 8 det → 0 baru
+[2026-06-22 18:46:05][INFO]   Retry region y>=3236 (80%): 2 det → 0 baru
+[2026-06-22 18:46:06][INFO]   Retry region y>=2427 (60%): 12 det → 2 baru
+[2026-06-22 18:46:06][INFO]   Retry berhasil: +2 box baru
+[2026-06-22 18:46:06][WARN]   jumlah kotak (81) > jumlah teks (80)
+[2026-06-22 18:46:06][WARN]   Koreksi nonsensical ditemukan: ['KOREKSI_SAMA (before==after): wú (wú)', 'KOREKSI_SAMA (before==after): liàng (liàng)', 'KOREKSI_SAMA (before==after): guāng (guāng)', 'KOREKSI_SAMA (before==after): míng (míng)', 'KOREKSI_SAMA (before==after): yún (yún)', 'KOREKSI_SAMA (before==after): xiāng (xiāng)', 'KOREKSI_SAMA (before==after): liú (liú)', 'KOREKSI_SAMA (before==after): fó (fó)', 'KOREKSI_SAMA (before==after): cháng (cháng)', 'KOREKSI_SAMA (before==after): zhuāng (zhuāng)', 'KOREKSI_SAMA (before==after): yán (yán)', 'KOREKSI_SAMA (before==after): nán (nán)', 'KOREKSI_SAMA (before==after): nǚ (nǚ)', 'KOREKSI_SAMA (before==after): chén (chén)', 'KOREKSI_SAMA (before==after): shuǐ (shuǐ)', 'KOREKSI_SAMA (before==after): shàng (shàng)', 'KOREKSI_SAMA (before==after): shèng (shèng)', 'KOREKSI_SAMA (before==after): zhǒng (zhǒng)', 'KOREKSI_SAMA (before==after): huá (huá)', 'KOREKSI_SAMA (before==after): gài (gài)', 'KOREKSI_SAMA (before==after): biān (biān)', 'KOREKSI_SAMA (before==after): zhì (zhì)', 'KOREKSI_SAMA (before==after): zhān (zhān)', 'KOREKSI_SAMA (before==after): tán (tán)', 'KOREKSI_SAMA (before==after): bǎo (bǎo)', 'KOREKSI_SAMA (before==after): wáng (wáng)']
+[2026-06-22 18:46:06][INFO]   Output: D:\PROJECT-15\OUTPUT\PINYIN_JSON_REPLIT\KATERN 10\234.json | pinyin=80 null=0
+[2026-06-22 18:46:06][INFO] 
+[17/24] 235.png
+[2026-06-22 18:46:09][INFO]   Full image: 198 detections → 59 boxes
+[2026-06-22 18:46:09][INFO]   Jumlah <= 150, split region...
+[2026-06-22 18:46:12][INFO]   Split: 61 atas + 17 bawah → 78 after dedup
+[2026-06-22 18:46:12][INFO]   Rekognition: 78 kotak
+[2026-06-22 18:46:12][INFO]   Qwen qwen3-vl-235b-a22b-instruct (utama)
+[2026-06-22 18:46:24][INFO]   Gap 12 box, memulai retry bertarget...
+[2026-06-22 18:46:25][INFO]   Retry region y>=2843 (70%): 16 det → 2 baru
+[2026-06-22 18:46:25][INFO]   Retry region y>=3249 (80%): 10 det → 0 baru
+[2026-06-22 18:46:26][INFO]   Retry region y>=2437 (60%): 33 det → 2 baru
+[2026-06-22 18:46:26][INFO]   OpenCV: 55 kontur
+[2026-06-22 18:46:26][INFO]   OpenCV fallback region y>=2437: 53 baru
+[2026-06-22 18:46:26][INFO]   Retry berhasil: +57 box baru
+[2026-06-22 18:46:26][WARN]   jumlah kotak (135) > jumlah teks (90)
+[2026-06-22 18:46:26][INFO]   Output: D:\PROJECT-15\OUTPUT\PINYIN_JSON_REPLIT\KATERN 10\235.json | pinyin=90 null=0
+[2026-06-22 18:46:26][INFO] 
+[18/24] 236.png
+[2026-06-22 18:46:30][INFO]   Full image: 199 detections → 68 boxes
+[2026-06-22 18:46:30][INFO]   Jumlah <= 150, split region...
+[2026-06-22 18:46:34][INFO]   Split: 75 atas + 25 bawah → 100 after dedup
+[2026-06-22 18:46:34][INFO]   Rekognition: 100 kotak
+[2026-06-22 18:46:34][INFO]   Qwen qwen3-vl-235b-a22b-instruct (utama)
+[2026-06-22 18:46:46][WARN]   jumlah kotak (100) > jumlah teks (94)
+[2026-06-22 18:46:46][INFO]   Output: D:\PROJECT-15\OUTPUT\PINYIN_JSON_REPLIT\KATERN 10\236.json | pinyin=94 null=0
+[2026-06-22 18:46:46][INFO] 
+[19/24] 237.png
+[2026-06-22 18:46:49][INFO]   Full image: 192 detections → 73 boxes
+[2026-06-22 18:46:49][INFO]   Jumlah <= 150, split region...
+[2026-06-22 18:46:52][INFO]   Split: 72 atas + 5 bawah → 77 after dedup
+[2026-06-22 18:46:52][INFO]   Rekognition: 77 kotak
+[2026-06-22 18:46:52][INFO]   Qwen qwen3-vl-235b-a22b-instruct (utama)
+[2026-06-22 18:47:02][WARN]   jumlah kotak (77) > jumlah teks (75)
+[2026-06-22 18:47:02][WARN]   Koreksi nonsensical ditemukan: ['KOREKSI_SAMA (before==after): mó (mó)', 'KOREKSI_SAMA (before==after): wú (wú)']
+[2026-06-22 18:47:02][INFO]   Output: D:\PROJECT-15\OUTPUT\PINYIN_JSON_REPLIT\KATERN 10\237.json | pinyin=75 null=0
+[2026-06-22 18:47:02][INFO] 
+[20/24] 238.png
+[2026-06-22 18:47:06][INFO]   Full image: 198 detections → 62 boxes
+[2026-06-22 18:47:06][INFO]   Jumlah <= 150, split region...
+[2026-06-22 18:47:10][INFO]   Split: 70 atas + 27 bawah → 96 after dedup
+[2026-06-22 18:47:10][INFO]   Rekognition: 96 kotak
+[2026-06-22 18:47:10][INFO]   Qwen qwen3-vl-235b-a22b-instruct (utama)
+[2026-06-22 18:47:25][WARN]   jumlah kotak (96) > jumlah teks (94)
+[2026-06-22 18:47:25][WARN]   Koreksi nonsensical ditemukan: ['KOREKSI_SAMA (before==after): wú (wú)']
+[2026-06-22 18:47:25][INFO]   Output: D:\PROJECT-15\OUTPUT\PINYIN_JSON_REPLIT\KATERN 10\238.json | pinyin=94 null=0
+[2026-06-22 18:47:25][INFO] 
+[21/24] 239.png
+[2026-06-22 18:47:28][INFO]   Full image: 196 detections → 75 boxes
+[2026-06-22 18:47:28][INFO]   Jumlah <= 150, split region...
+[2026-06-22 18:47:32][INFO]   Split: 73 atas + 7 bawah → 80 after dedup
+[2026-06-22 18:47:32][INFO]   Rekognition: 80 kotak
+[2026-06-22 18:47:32][INFO]   Qwen qwen3-vl-235b-a22b-instruct (utama)
+[2026-06-22 18:47:47][WARN]   jumlah kotak (80) > jumlah teks (79)
+[2026-06-22 18:47:47][WARN]   Koreksi nonsensical ditemukan: ['KOREKSI_SAMA (before==after): wú (wú)', 'KOREKSI_SAMA (before==after): bù (bù)', 'KOREKSI_SAMA (before==after): yōu (yōu)', 'KOREKSI_SAMA (before==after): bō (bō)', 'KOREKSI_SAMA (before==after): luó (luó)', 'KOREKSI_SAMA (before==after): shì (shì)', 'KOREKSI_SAMA (before==after): jiè (jiè)', 'KOREKSI_SAMA (before==after): tóu (tóu)', 'KOREKSI_SAMA (before==after): shèng (shèng)', 'KOREKSI_SAMA (before==after): fó (fó)', 'KOREKSI_SAMA (before==after): huá (huá)', 'KOREKSI_SAMA (before==after): chéng (chéng)', 'KOREKSI_SAMA (before==after): jiù (jiù)', 'KOREKSI_SAMA (before==after): tiān (tiān)', 'KOREKSI_SAMA (before==after): jiān (jiān)', 'KOREKSI_SAMA (before==after): gù (gù)', 'KOREKSI_SAMA (before==after): zhòng (zhòng)', 'KOREKSI_SAMA (before==after): shēng (shēng)', 'KOREKSI_SAMA (before==after): guāng (guāng)', 'KOREKSI_SAMA (before==after): míng (míng)', 'KOREKSI_SAMA (before==after): zhì (zhì)', 'KOREKSI_SAMA (before==after): guī (guī)', 'KOREKSI_SAMA (before==after): mìng (mìng)', 'KOREKSI_SAMA (before==after): rú (rú)', 'KOREKSI_SAMA (before==after): děng (děng)', 'KOREKSI_SAMA (before==after): liàng (liàng)', 'KOREKSI_SAMA (before==after): biān (biān)', 'KOREKSI_SAMA (before==after): zhū (zhū)', 'KOREKSI_SAMA (before==after): yīng (yīng)', 'KOREKSI_SAMA (before==after): zhī (zhī)']
+[2026-06-22 18:47:47][INFO]   Output: D:\PROJECT-15\OUTPUT\PINYIN_JSON_REPLIT\KATERN 10\239.json | pinyin=79 null=0
+[2026-06-22 18:47:47][INFO] 
+[22/24] 240.png
+[2026-06-22 18:47:50][INFO]   Full image: 197 detections → 69 boxes
+[2026-06-22 18:47:50][INFO]   Jumlah <= 150, split region...
+[2026-06-22 18:47:53][INFO]   Split: 67 atas + 10 bawah → 77 after dedup
+[2026-06-22 18:47:53][INFO]   Rekognition: 77 kotak
+[2026-06-22 18:47:53][INFO]   Qwen qwen3-vl-235b-a22b-instruct (utama)
+[2026-06-22 18:48:04][INFO]   Merge 1:1 (77)
+[2026-06-22 18:48:04][WARN]   Koreksi nonsensical ditemukan: ['KOREKSI_SAMA (before==after): mó (mó)', 'KOREKSI_SAMA (before==after): wú (wú)', 'KOREKSI_SAMA (before==after): bǐ (bǐ)']
+[2026-06-22 18:48:04][INFO]   Output: D:\PROJECT-15\OUTPUT\PINYIN_JSON_REPLIT\KATERN 10\240.json | pinyin=77 null=0
+[2026-06-22 18:48:04][INFO] 
+[23/24] 241.png
+[2026-06-22 18:48:07][INFO]   Full image: 197 detections → 73 boxes
+[2026-06-22 18:48:07][INFO]   Jumlah <= 150, split region...
+[2026-06-22 18:48:11][INFO]   Split: 73 atas + 4 bawah → 77 after dedup
+[2026-06-22 18:48:11][INFO]   Rekognition: 77 kotak
+[2026-06-22 18:48:11][INFO]   Qwen qwen3-vl-235b-a22b-instruct (utama)
+[2026-06-22 18:48:25][WARN]   jumlah kotak (77) > jumlah teks (74)
+[2026-06-22 18:48:25][WARN]   Koreksi nonsensical ditemukan: ['KOREKSI_SAMA (before==after): wú (wú)', 'KOREKSI_SAMA (before==after): shàn (shàn)', 'KOREKSI_SAMA (before==after): zhù (zhù)', 'KOREKSI_SAMA (before==after): lì (lì)', 'KOREKSI_SAMA (before==after): wáng (wáng)', 'KOREKSI_SAMA (before==after): fó (fó)', 'KOREKSI_SAMA (before==after): shí (shí)', 'KOREKSI_SAMA (before==after): fāng (fāng)', 'KOREKSI_SAMA (before==after): shàng (shàng)', 'KOREKSI_SAMA (before==after): shǒu (shǒu)', 'KOREKSI_SAMA (before==after): chāo (chāo)', 'KOREKSI_SAMA (before==after): yuè (yuè)', 'KOREKSI_SAMA (before==after): guāng (guāng)', 'KOREKSI_SAMA (before==after): lóng (lóng)', 'KOREKSI_SAMA (before==after): guī (guī)', 'KOREKSI_SAMA (before==after): mìng (mìng)', 'KOREKSI_SAMA (before==after): rú (rú)', 'KOREKSI_SAMA (before==after): děng (děng)', 'KOREKSI_SAMA (before==after): liàng (liàng)', 'KOREKSI_SAMA (before==after): biān (biān)', 'KOREKSI_SAMA (before==after): zhū (zhū)', 'KOREKSI_SAMA (before==after): yīng (yīng)', 'KOREKSI_SAMA (before==after): zhī (zhī)', 'KOREKSI_SAMA (before==after): gāo (gāo)', 'KOREKSI_SAMA (before==after): jù (jù)', 'KOREKSI_SAMA (before==after): bù (bù)', 'KOREKSI_SAMA (before==after): wèi (wèi)', 'KOREKSI_SAMA (before==after): zuò (zuò)', 'KOREKSI_SAMA (before==after): chēng (chēng)', 'KOREKSI_SAMA (before==after): ài (ài)', 'KOREKSI_SAMA (before==after): xiāng (xiāng)', 'KOREKSI_SAMA (before==after): duàn (duàn)', 'KOREKSI_SAMA (before==after): nán (nán)']
+[2026-06-22 18:48:25][INFO]   Output: D:\PROJECT-15\OUTPUT\PINYIN_JSON_REPLIT\KATERN 10\241.json | pinyin=74 null=0
+[2026-06-22 18:48:25][INFO] 
+[24/24] 242.png
+[2026-06-22 18:48:27][INFO]   Full image: 161 detections → 56 boxes
+[2026-06-22 18:48:27][INFO]   Jumlah <= 150, split region...
+[2026-06-22 18:48:31][INFO]   Split: 41 atas + 21 bawah → 59 after dedup
+[2026-06-22 18:48:31][INFO]   Rekognition: 59 kotak
+[2026-06-22 18:48:31][INFO]   Qwen qwen3-vl-235b-a22b-instruct (utama)
+[2026-06-22 18:48:40][INFO]   Gap 9 box, memulai retry bertarget...
+[2026-06-22 18:48:41][INFO]   Retry region y>=2833 (70%): 29 det → 2 baru
+[2026-06-22 18:48:42][INFO]   Retry region y>=3238 (80%): 17 det → 1 baru
+[2026-06-22 18:48:43][INFO]   Retry region y>=2428 (60%): 43 det → 1 baru
+[2026-06-22 18:48:43][INFO]   OpenCV: 92 kontur
+[2026-06-22 18:48:43][INFO]   OpenCV fallback region y>=2428: 89 baru
+[2026-06-22 18:48:43][INFO]   Retry berhasil: +93 box baru
+[2026-06-22 18:48:43][WARN]   jumlah kotak (152) > jumlah teks (68)
+[2026-06-22 18:48:43][WARN]   Koreksi nonsensical ditemukan: ['KOREKSI_SAMA (before==after): mó (mó)']
+[2026-06-22 18:48:43][INFO]   Output: D:\PROJECT-15\OUTPUT\PINYIN_JSON_REPLIT\KATERN 10\242.json | pinyin=68 null=0
+[2026-06-22 18:48:43][INFO] 
+[KATERN 10] Selesai: 24 OK, 0 skip, 0 gagal
+[2026-06-22 18:48:43][INFO] JSON: D:\PROJECT-15\OUTPUT\PINYIN_JSON_REPLIT\KATERN 10
+[2026-06-29 01:16:51][INFO] Katern 'KATERN 10': 24 halaman
+[2026-06-29 01:16:52][INFO] AWS Rekognition OK
+[2026-06-29 01:16:56][INFO] [1/24] SKIP: 000.png
+[2026-06-29 01:16:56][INFO] [2/24] SKIP: 219.png
+[2026-06-29 01:16:56][INFO] [3/24] SKIP: 220.png
+[2026-06-29 01:16:56][INFO] [4/24] SKIP: 221.png
+[2026-06-29 01:16:56][INFO] [5/24] SKIP: 222.png
+[2026-06-29 01:16:56][INFO] [6/24] SKIP: 224.png
+[2026-06-29 01:16:56][INFO] [7/24] SKIP: 225.png
+[2026-06-29 01:16:56][INFO] [8/24] SKIP: 226.png
+[2026-06-29 01:16:56][INFO] [9/24] SKIP: 227.png
+[2026-06-29 01:16:56][INFO] [10/24] SKIP: 228.png
+[2026-06-29 01:16:56][INFO] [11/24] SKIP: 229.png
+[2026-06-29 01:16:56][INFO] [12/24] SKIP: 230.png
+[2026-06-29 01:16:56][INFO] [13/24] SKIP: 231.png
+[2026-06-29 01:16:56][INFO] [14/24] SKIP: 232.png
+[2026-06-29 01:16:56][INFO] [15/24] SKIP: 233.png
+[2026-06-29 01:16:56][INFO] [16/24] SKIP: 234.png
+[2026-06-29 01:16:56][INFO] [17/24] SKIP: 235.png
+[2026-06-29 01:16:56][INFO] [18/24] SKIP: 236.png
+[2026-06-29 01:16:56][INFO] [19/24] SKIP: 237.png
+[2026-06-29 01:16:56][INFO] [20/24] SKIP: 238.png
+[2026-06-29 01:16:56][INFO] [21/24] SKIP: 239.png
+[2026-06-29 01:16:56][INFO] [22/24] SKIP: 240.png
+[2026-06-29 01:16:56][INFO] [23/24] SKIP: 241.png
+[2026-06-29 01:16:56][INFO] [24/24] SKIP: 242.png
+[2026-06-29 01:16:56][INFO] 
+[KATERN 10] Selesai: 0 OK, 24 skip, 0 gagal
+[2026-06-29 01:16:56][INFO] JSON: D:\PROJECT-15\OUTPUT\PINYIN_JSON_REPLIT\KATERN 10
+[2026-06-29 02:11:15][INFO] Katern 'KATERN 10': 24 halaman
+[2026-06-29 02:11:16][INFO] AWS Rekognition OK
+[2026-06-29 02:11:21][INFO] [1/24] SKIP: 000.png
+[2026-06-29 02:11:21][INFO] [2/24] SKIP: 219.png
+[2026-06-29 02:11:21][INFO] [3/24] SKIP: 220.png
+[2026-06-29 02:11:21][INFO] [4/24] SKIP: 221.png
+[2026-06-29 02:11:21][INFO] [5/24] SKIP: 222.png
+[2026-06-29 02:11:21][INFO] [6/24] SKIP: 224.png
+[2026-06-29 02:11:21][INFO] [7/24] SKIP: 225.png
+[2026-06-29 02:11:21][INFO] [8/24] SKIP: 226.png
+[2026-06-29 02:11:21][INFO] [9/24] SKIP: 227.png
+[2026-06-29 02:11:21][INFO] [10/24] SKIP: 228.png
+[2026-06-29 02:11:21][INFO] [11/24] SKIP: 229.png
+[2026-06-29 02:11:21][INFO] [12/24] SKIP: 230.png
+[2026-06-29 02:11:21][INFO] [13/24] SKIP: 231.png
+[2026-06-29 02:11:21][INFO] [14/24] SKIP: 232.png
+[2026-06-29 02:11:21][INFO] [15/24] SKIP: 233.png
+[2026-06-29 02:11:21][INFO] [16/24] SKIP: 234.png
+[2026-06-29 02:11:21][INFO] [17/24] SKIP: 235.png
+[2026-06-29 02:11:21][INFO] [18/24] SKIP: 236.png
+[2026-06-29 02:11:21][INFO] [19/24] SKIP: 237.png
+[2026-06-29 02:11:21][INFO] [20/24] SKIP: 238.png
+[2026-06-29 02:11:21][INFO] [21/24] SKIP: 239.png
+[2026-06-29 02:11:21][INFO] [22/24] SKIP: 240.png
+[2026-06-29 02:11:21][INFO] [23/24] SKIP: 241.png
+[2026-06-29 02:11:21][INFO] [24/24] SKIP: 242.png
+[2026-06-29 02:11:21][INFO] 
+[KATERN 10] Selesai: 0 OK, 24 skip, 0 gagal
+[2026-06-29 02:11:21][INFO] JSON: D:\PROJECT-15\OUTPUT\PINYIN_JSON_REPLIT\KATERN 10
+[2026-06-29 05:25:20][INFO] Katern 'KATERN 10': 24 halaman
+[2026-06-29 05:25:21][INFO] AWS Rekognition OK
+[2026-06-29 05:25:27][INFO] [1/24] SKIP: 000.png
+[2026-06-29 05:25:27][INFO] [2/24] SKIP: 219.png
+[2026-06-29 05:25:27][INFO] [3/24] SKIP: 220.png
+[2026-06-29 05:25:27][INFO] [4/24] SKIP: 221.png
+[2026-06-29 05:25:27][INFO] [5/24] SKIP: 222.png
+[2026-06-29 05:25:27][INFO] [6/24] SKIP: 224.png
+[2026-06-29 05:25:27][INFO] [7/24] SKIP: 225.png
+[2026-06-29 05:25:27][INFO] [8/24] SKIP: 226.png
+[2026-06-29 05:25:27][INFO] [9/24] SKIP: 227.png
+[2026-06-29 05:25:27][INFO] [10/24] SKIP: 228.png
+[2026-06-29 05:25:27][INFO] [11/24] SKIP: 229.png
+[2026-06-29 05:25:27][INFO] [12/24] SKIP: 230.png
+[2026-06-29 05:25:27][INFO] [13/24] SKIP: 231.png
+[2026-06-29 05:25:27][INFO] [14/24] SKIP: 232.png
+[2026-06-29 05:25:27][INFO] [15/24] SKIP: 233.png
+[2026-06-29 05:25:27][INFO] [16/24] SKIP: 234.png
+[2026-06-29 05:25:27][INFO] [17/24] SKIP: 235.png
+[2026-06-29 05:25:27][INFO] [18/24] SKIP: 236.png
+[2026-06-29 05:25:27][INFO] [19/24] SKIP: 237.png
+[2026-06-29 05:25:27][INFO] [20/24] SKIP: 238.png
+[2026-06-29 05:25:27][INFO] [21/24] SKIP: 239.png
+[2026-06-29 05:25:27][INFO] [22/24] SKIP: 240.png
+[2026-06-29 05:25:27][INFO] [23/24] SKIP: 241.png
+[2026-06-29 05:25:27][INFO] [24/24] SKIP: 242.png
+[2026-06-29 05:25:27][INFO] 
+[KATERN 10] Selesai: 0 OK, 24 skip, 0 gagal
+[2026-06-29 05:25:27][INFO] JSON: D:\PROJECT-15\OUTPUT\PINYIN_JSON_REPLIT\KATERN 10
+[2026-06-29 05:47:41][INFO] Mode PAGES: ['000.png', '229.png']
+[2026-06-29 05:47:41][INFO] Katern 'KATERN 10': 2 halaman diproses (0 di-skip, 0 rerun-zero) | 4 worker
+[2026-06-29 05:47:45][INFO] AWS Rekognition OK
+[2026-06-29 05:47:47][INFO]   Full image: 6 detections → 1 boxes
+[2026-06-29 05:47:47][INFO]   Jumlah <= 150, split region...
+[2026-06-29 05:47:49][INFO]   Full image: 187 detections → 61 boxes
+[2026-06-29 05:47:49][INFO]   Jumlah <= 150, split region...
+[2026-06-29 05:47:49][INFO]   Split: 0 atas + 0 bawah → 0 after dedup
+[2026-06-29 05:47:49][INFO]   Rekognition: 0 kotak
+[2026-06-29 05:47:49][INFO]   OpenCV: 213 kontur
+[2026-06-29 05:47:49][INFO]   Ganti dengan OpenCV global: 213 kotak
+[2026-06-29 05:47:49][INFO]   Qwen qwen3-vl-30b-a3b-thinking (utama)
+[2026-06-29 05:47:52][INFO]   Split: 61 atas + 40 bawah → 101 after dedup
+[2026-06-29 05:47:52][INFO]   Rekognition: 101 kotak
+[2026-06-29 05:47:52][INFO]   Qwen qwen3-vl-30b-a3b-thinking (utama)
+[2026-06-29 05:48:46][WARN]   jumlah kotak (213) > jumlah teks (69)
+[2026-06-29 05:48:46][INFO]   Output: D:\PROJECT-15\OUTPUT\PINYIN_JSON_REPLIT\KATERN 10\000.json | pinyin=69 null=0
+[2026-06-29 05:48:46][INFO]   [1/2] selesai: 000.png → OK
+[2026-06-29 05:49:19][WARN]   jumlah kotak (101) > jumlah teks (80)
+[2026-06-29 05:49:19][INFO]   Output: D:\PROJECT-15\OUTPUT\PINYIN_JSON_REPLIT\KATERN 10\229.json | pinyin=80 null=0
+[2026-06-29 05:49:19][INFO]   [2/2] selesai: 229.png → OK
+[2026-06-29 05:49:19][INFO] 
+[KATERN 10] Selesai: 2 OK, 0 skip, 0 rerun-zero, 0 gagal
+[2026-06-29 05:49:19][INFO] JSON: D:\PROJECT-15\OUTPUT\PINYIN_JSON_REPLIT\KATERN 10
